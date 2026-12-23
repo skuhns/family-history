@@ -78,6 +78,16 @@
         "SRC-tree",
         "SRC-fag-orwin",
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/peter-kuhns-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/peter-kuhns-2.jpg"
+        }
       ]
     },
     {
@@ -95,6 +105,12 @@
       "sourceRefs": [
         "SRC-tree",
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/grace-walter-1.jpg"
+        }
       ]
     },
     {
@@ -115,6 +131,12 @@
         "SRC-fag-orwin",
         "SRC-montgomery",
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/orwin-kuhns-1.jpg"
+        }
       ]
     },
     {
@@ -135,6 +157,12 @@
         "SRC-fag-orwin",
         "SRC-montgomery",
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/anna-wisser-1.jpg"
+        }
       ]
     },
     {
@@ -218,6 +246,16 @@
         "SRC-montgomery",
         "SRC-jordanluth",
         "SRC-tree"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/elias-kuhns-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/elias-kuhns-2.jpg"
+        }
       ]
     },
     {
@@ -235,6 +273,16 @@
       "sourceRefs": [
         "SRC-montgomery",
         "SRC-fag-orwin"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/lydia-tagert-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/lydia-tagert-2.jpg"
+        }
       ]
     },
     {
@@ -257,6 +305,16 @@
         "SRC-tax1863",
         "SRC-lehigh",
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jonathan-kuhns-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jonathan-kuhns-2.jpg"
+        }
       ]
     },
     {
@@ -274,6 +332,16 @@
       "sourceRefs": [
         "SRC-montgomery",
         "SRC-jordanluth"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/judith-lichtenwalner-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/judith-lichtenwalner-2.jpg"
+        }
       ]
     },
     {
@@ -337,6 +405,20 @@
       "notes": "Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery.",
       "sourceRefs": [
         "SRC-ramon-obit"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/ramon-mobley-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/ramon-mobley-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/ramon-mobley-3.jpg"
+        }
       ]
     },
     {
@@ -354,6 +436,12 @@
       "sourceRefs": [
         "SRC-ramon-obit",
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/martha-osborn-1.jpg"
+        }
       ]
     },
     {
@@ -372,6 +460,12 @@
       "sourceRefs": [
         "SRC-ramon-obit",
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/irvin-mobley-1.jpg"
+        }
       ]
     },
     {
@@ -389,6 +483,12 @@
       "sourceRefs": [
         "SRC-ramon-obit",
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/virgal-galbraith-1.jpg"
+        }
       ]
     },
     {
@@ -405,6 +505,16 @@
       "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.",
       "sourceRefs": [
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jacob-mobley-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jacob-mobley-2.jpg"
+        }
       ]
     },
     {
@@ -421,6 +531,20 @@
       "notes": "Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576.",
       "sourceRefs": [
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jennie-bottorff-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jennie-bottorff-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jennie-bottorff-3.jpg"
+        }
       ]
     },
     {
@@ -437,6 +561,12 @@
       "notes": "Jacob's father. FG #49399328.",
       "sourceRefs": [
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/jesse-mobley-1.jpg"
+        }
       ]
     },
     {
@@ -469,6 +599,16 @@
       "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790.",
       "sourceRefs": [
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/milton-bottorff-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/milton-bottorff-2.jpg"
+        }
       ]
     },
     {
@@ -485,6 +625,12 @@
       "notes": "Jennie's mother; maiden Wilson. FG #42516060.",
       "sourceRefs": [
         "SRC-fg-mobley"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/sarah-wilson-1.jpg"
+        }
       ]
     },
     {

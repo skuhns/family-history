@@ -22,6 +22,9 @@ def person_js(p):
     if lv is True or lv=="likely": parts.append('living:"y"')
     elif lv=="unknown": parts.append('living:"?"')
     if p.get("collateral"): parts.append('collateral:true')
+    if p.get("media"):
+        m=[{"type":x["type"],"file":"../"+x["file"]} for x in p["media"]]
+        parts.append("media:"+json.dumps(m))
     if p.get("notes"): parts.append(f'notes:{J(p["notes"])}')
     return f'  {J(p["id"])}:{{{",".join(parts)}}}'
 
@@ -42,8 +45,8 @@ psrc_items=[f'{J(p["id"])}:{J(srcs(p))}' for p in tree["persons"] if p.get("sour
 PS="const PSRC={" + ",".join(psrc_items).replace('"oral"','"oral"') + "};"
 
 html=re.sub(r"const P=\{.*?\n\};", lambda m: P, html, count=1, flags=re.S)
-# LINKS block, then inject SPOUSES right after it
-html=re.sub(r"const LINKS=\[.*?\n\];", lambda m: L+"\n"+S, html, count=1, flags=re.S)
+# LINKS block (+ any SPOUSES already injected after it), then re-inject SPOUSES — idempotent
+html=re.sub(r"const LINKS=\[.*?\n\];(?:\s*const SPOUSES=\[.*?\];)?", lambda m: L+"\n"+S, html, count=1, flags=re.S)
 html=re.sub(r"const PSRC=\{.*?\};", lambda m: PS, html, count=1, flags=re.S)
 open(html_path,"w").write(html)
 print(f"board rebuilt: {len(tree['persons'])} persons, {len(links)} parent-child links, {len(sp)} spouses")
