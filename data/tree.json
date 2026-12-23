@@ -2,101 +2,64 @@
   "meta": {
     "project": "Family History — Kuhns (paternal) & Mobley (maternal)",
     "updated": "2026-12-23",
-    "notes": "Source of truth. Evidence ratings: proven | likely | weak | stated(oral, undocumented). Living/possibly-living people are flagged and must NOT be published without Sam's permission."
+    "evidenceScale": "proven | likely | tree-claim (unverified Ancestry tree) | weak | stated (oral)",
+    "notes": "Source of truth. Living / possibly-living people flagged; do NOT publish them without Sam's permission. Paternal line beyond Robert is TREE-CLAIM until records confirm it."
   },
   "persons": [
-    {
-      "id": "sam-kuhns",
-      "name": "Samuel Kuhns",
-      "sex": "M",
-      "role": "context anchor only — NOT the subject of the book",
-      "living": true,
-      "birth": { "date": "1996", "place": "West Lafayette, Indiana" },
-      "death": { "date": "", "place": "" },
-      "notes": "Source person; everything is told from the ancestors' side, not his.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "kevin-kuhns",
-      "name": "Kevin Kuhns",
-      "sex": "M",
-      "living": "unknown",
-      "birth": { "date": "", "place": "Pennsylvania" },
-      "death": { "date": "", "place": "" },
-      "notes": "Sam's father. Birth year unknown.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "robert-kuhns",
-      "name": "Robert Kuhns",
-      "sex": "M",
-      "living": "unknown",
-      "birth": { "date": "", "place": "Pennsylvania" },
-      "death": { "date": "", "place": "" },
-      "notes": "Sam's paternal grandfather. Need birth year + PA county/town to search records.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "jean-kuhns",
-      "name": "Jean Kuhns",
-      "sex": "F",
-      "living": "unknown",
-      "birth": { "date": "", "place": "Pennsylvania" },
-      "death": { "date": "", "place": "" },
-      "notes": "Sam's paternal grandmother. Maiden name unknown — needed for her line.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "ramona-mobley",
-      "name": "Ramona Mobley",
-      "sex": "F",
-      "living": "unknown",
-      "birth": { "date": "", "place": "" },
-      "death": { "date": "", "place": "" },
-      "notes": "Read as Sam's MOTHER (needs confirmation — could be grandmother). 'Mobley' may be a maiden name.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "martha-mobley",
-      "name": "Martha Mobley",
-      "sex": "F",
-      "living": "unknown",
-      "birth": { "date": "", "place": "" },
-      "death": { "date": "", "place": "" },
-      "notes": "Ramona's mother. No dates/places yet.",
-      "sourceRefs": ["oral-2026-12-23"]
-    },
-    {
-      "id": "mgf-unknown",
-      "name": "[maternal grandfather — name not yet recalled]",
-      "sex": "M",
-      "living": "unknown",
-      "birth": { "date": "", "place": "" },
-      "death": { "date": "", "place": "" },
-      "notes": "Martha's husband / Ramona's father, per current reading. Name pending from Sam.",
-      "sourceRefs": []
-    }
+    { "id": "sam-kuhns", "name": "Samuel Kuhns", "sex": "M", "role": "context anchor, not the subject", "living": true, "birth": { "date": "1996", "place": "West Lafayette, Indiana" }, "sourceRefs": ["oral-2026-12-23"] },
+
+    { "id": "kevin-kuhns", "name": "Kevin Robert Kuhns", "sex": "M", "living": "likely", "birth": { "place": "Pennsylvania" }, "notes": "Sam's father. Siblings (per tree): Timothy Edwin Kuhns, Douglas Allen Kuhns.", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+
+    { "id": "robert-kuhns", "name": "Robert Frank Kuhns", "sex": "M", "living": true, "birth": { "date": "1935", "place": "Pennsylvania" }, "notes": "Sam's paternal grandfather; shown 'Living' on the tree.", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+    { "id": "jean-miller", "name": "Jean Fay Miller", "sex": "F", "living": "unknown", "notes": "Sam's paternal grandmother; maiden name Miller. m. Robert Frank Kuhns.", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+
+    { "id": "peter-kuhns", "name": "Peter Frank Kuhns", "sex": "M", "living": false, "birth": { "date": "1908" }, "death": { "date": "1997" }, "sourceRefs": ["SRC-tree"] },
+    { "id": "grace-walter", "name": "Grace Sarah Walter", "sex": "F", "living": false, "birth": { "date": "1915" }, "death": { "date": "2004" }, "sourceRefs": ["SRC-tree"] },
+
+    { "id": "orwin-kuhns", "name": "Orwin Elias Kuhns", "sex": "M", "living": false, "birth": { "date": "1868" }, "death": { "date": "1940" }, "sourceRefs": ["SRC-tree"] },
+    { "id": "anna-wisser", "name": "Anna Maria M. Wisser", "sex": "F", "living": false, "birth": { "date": "1871" }, "death": { "date": "1951" }, "sourceRefs": ["SRC-tree"] },
+
+    { "id": "elias-kuhns", "name": "Elias Kuhns", "sex": "M", "living": false, "birth": { "date": "1829" }, "death": { "date": "1912" }, "notes": "Lehigh County, PA. A Jonathan Kuhns (likely his father) appears in the 1863 Upper Macungie tax list.", "sourceRefs": ["SRC-tree"] },
+    { "id": "lydia-fagert", "name": "Lydia Fagert", "sex": "F", "living": false, "birth": { "date": "1835" }, "death": { "date": "1925" }, "sourceRefs": ["SRC-tree"] },
+
+    { "id": "jonathan-kuhns", "name": "Jonathan George Kuhns", "sex": "M", "living": false, "notes": "A 'Jonathan Kuhns' is taxed in Upper Macungie Twp. in 1863 (SRC-tax1863, income $46) — consistent with the tree but parentage of Elias not yet documented.", "sourceRefs": ["SRC-tree", "SRC-tax1863"] },
+    { "id": "jonathan-wife", "name": "[Lichtenwalter?] Kuhns", "sex": "F", "living": false, "notes": "Tree labels Elias's mother 'Lichtenwalter Kuhns' — likely a Lichtenwalter maiden name; uncertain.", "sourceRefs": ["SRC-tree"] },
+
+    { "id": "john-phillip-kuntz", "name": "John Phillip Kuntz", "sex": "M", "living": false, "birth": { "date": "1762" }, "death": { "date": "1832" }, "notes": "Deepest ancestor the tree claims. Kuntz→Kuhns spelling. NOT yet tied to the documented immigrant John Jacob Kuntz (1692) — see research/kuntz-origin.md.", "sourceRefs": ["SRC-tree"] },
+    { "id": "maria-steininger", "name": "Maria C. Steininger", "sex": "F", "living": false, "birth": { "date": "1765" }, "death": { "date": "1836" }, "sourceRefs": ["SRC-tree"] },
+
+    { "id": "ramona-mobley", "name": "Ramona Mobley", "sex": "F", "living": "likely", "notes": "Sam's MOTHER (confirmed). 'Mobley' likely maiden name.", "sourceRefs": ["oral-2026-12-23"] },
+    { "id": "martha-mobley", "name": "Martha Mobley", "sex": "F", "living": "unknown", "notes": "Ramona's mother. No dates/places yet.", "sourceRefs": ["oral-2026-12-23"] },
+    { "id": "mgf-unknown", "name": "[maternal grandfather — name pending]", "sex": "M", "living": "unknown", "notes": "Martha's husband / Ramona's father. Name not yet recalled.", "sourceRefs": [] }
   ],
   "relationships": [
-    { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; confirm with a vital record." },
-    { "type": "parent-child", "parent": "robert-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; undocumented." },
-    { "type": "parent-child", "parent": "jean-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; undocumented." },
-    { "type": "parent-child", "parent": "ramona-mobley", "child": "sam-kuhns", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Depends on reading Ramona as mother — UNCONFIRMED." },
-    { "type": "parent-child", "parent": "martha-mobley", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Oral; no records yet. WEAKEST LINK." },
-    { "type": "parent-child", "parent": "mgf-unknown", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": [], "notes": "Grandfather unidentified." }
+    { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
+    { "type": "parent-child", "parent": "ramona-mobley", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
+
+    { "type": "parent-child", "parent": "robert-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+    { "type": "parent-child", "parent": "jean-miller", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+
+    { "type": "parent-child", "parent": "peter-kuhns", "child": "robert-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "grace-walter", "child": "robert-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "orwin-kuhns", "child": "peter-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "anna-wisser", "child": "peter-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "elias-kuhns", "child": "orwin-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "lydia-fagert", "child": "orwin-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "jonathan-kuhns", "child": "elias-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"], "notes": "Supported in time/place by SRC-tax1863 but not proven." },
+    { "type": "parent-child", "parent": "jonathan-wife", "child": "elias-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+    { "type": "parent-child", "parent": "john-phillip-kuntz", "child": "jonathan-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"], "notes": "WEAKEST paternal link — deep, undocumented." },
+    { "type": "parent-child", "parent": "maria-steininger", "child": "jonathan-kuhns", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+
+    { "type": "spouse", "a": "robert-kuhns", "b": "jean-miller", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
+    { "type": "spouse", "a": "john-phillip-kuntz", "b": "maria-steininger", "evidence": "tree-claim", "sourceRefs": ["SRC-tree"] },
+
+    { "type": "parent-child", "parent": "martha-mobley", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Oral only; maternal line weakest overall." },
+    { "type": "parent-child", "parent": "mgf-unknown", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": [] }
   ],
   "sources": [
-    {
-      "id": "oral-2026-12-23",
-      "type": "oral testimony",
-      "title": "Family facts given by Samuel Kuhns",
-      "citation": "Samuel Kuhns, personal statement, 2026-12-23",
-      "url": "",
-      "localFile": "",
-      "repository": "",
-      "pages": "",
-      "rights": "private",
-      "notes": "Starting testimony. Not a document; to be corroborated with records."
-    }
+    { "id": "oral-2026-12-23", "type": "oral testimony", "title": "Family facts from Samuel Kuhns", "citation": "Samuel Kuhns, personal statement, 2026-12-23", "rights": "private" },
+    { "id": "SRC-tree", "type": "user family tree", "title": "Ancestry.com tree screenshot (Sam's)", "localFile": "sources/kuhns-paternal/ancestry-tree-screenshot.jpg", "rights": "private", "notes": "CLAIMS not proof." },
+    { "id": "SRC-tax1863", "type": "tax assessment list", "title": "1863 U.S. Internal Revenue tax assessment, Upper Macungie Twp., Lehigh Co., PA", "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg", "repository": "National Archives (NARA)", "pages": "image 70 of 374", "rights": "public domain (US federal record)", "notes": "Primary. Exact NARA roll/district TBD." },
+    { "id": "SRC-lehigh", "type": "county history", "title": "History of Lehigh County, Pennsylvania — 'Kuntz Family'", "localFile": "sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf", "pages": "759-760 + Henry Kuntz portrait", "repository": "Google Books / Internet Archive", "rights": "public domain (pre-1929)", "notes": "Secondary. Full citation TBD." }
   ]
 }
