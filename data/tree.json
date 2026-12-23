@@ -30,9 +30,17 @@
 
     { "id": "ramona-mobley", "name": "Ramona (Mobley) Kuhns", "sex": "F", "living": "likely", "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley.", "sourceRefs": ["oral-2026-12-23", "SRC-ramon-obit"] },
     { "id": "ramon-mobley", "name": "Ramon L. \"Ray\" Mobley", "sex": "M", "living": false, "birth": { "date": "1928-12-15", "place": "Southport (Indianapolis), Indiana" }, "death": { "date": "2005-09-02", "place": "Indianapolis, Indiana" }, "notes": "Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery.", "sourceRefs": ["SRC-ramon-obit"] },
-    { "id": "martha-osborn", "name": "Martha (Osborn) Mobley", "sex": "F", "living": "unknown", "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis. m. Ramon Mobley July 3, 1953. Living as of 2005.", "sourceRefs": ["SRC-ramon-obit", "oral-2026-12-23"] },
-    { "id": "irvin-mobley", "name": "Irvin Mobley", "sex": "M", "living": false, "birth": { "place": "Indiana" }, "notes": "Ramon's father (per obituary). Southport, Indianapolis area.", "sourceRefs": ["SRC-ramon-obit"] },
-    { "id": "virgil-mobley", "name": "Virgil Mobley", "sex": "F", "living": false, "notes": "Ramon's mother (per obituary, 'born... to Irvin and Virgil Mobley'). Given name 'Virgil' as printed — gender/role and maiden name need verification.", "sourceRefs": ["SRC-ramon-obit"] }
+    { "id": "martha-osborn", "name": "Martha (Osborn) Mobley", "sex": "F", "living": false, "birth": { "date": "1932" }, "death": { "date": "2011" }, "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
+    { "id": "irvin-mobley", "name": "Irvin Eugene Mobley", "sex": "M", "living": false, "birth": { "date": "1898", "place": "Indiana" }, "death": { "date": "1976" }, "notes": "Ramon's father. Southport/Indianapolis. Find A Grave #140747201.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
+    { "id": "virgal-galbraith", "name": "Virgal E. (Galbraith) Mobley", "sex": "F", "living": false, "birth": { "date": "1900" }, "death": { "date": "1973" }, "notes": "Ramon's mother (obituary's 'Virgil' = Virgal); maiden name Galbraith. Parents not yet identified. FG #140747268.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
+    { "id": "jacob-mobley", "name": "Jacob A. Mobley", "sex": "M", "living": false, "birth": { "date": "1865" }, "death": { "date": "1929" }, "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "jennie-bottorff", "name": "Jennie Florence (Bottorff) Mobley", "sex": "F", "living": false, "birth": { "date": "1867" }, "death": { "date": "1944" }, "notes": "Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "jesse-mobley", "name": "Jesse Ralph Mobley", "sex": "M", "living": false, "birth": { "date": "1818" }, "death": { "date": "1895" }, "notes": "Jacob's father. FG #49399328.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "elnora-mcfall", "name": "Elnora \"Nellie\" (McFall) Mobley", "sex": "F", "living": false, "birth": { "date": "1823" }, "death": { "date": "1898" }, "notes": "Jacob's mother; maiden McFall. FG #49399407.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "milton-bottorff", "name": "Sgt Milton Smyser Bottorff", "sex": "M", "living": false, "birth": { "date": "1826" }, "death": { "date": "1926" }, "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "sarah-wilson", "name": "Sarah Ann (Wilson) Bottorff", "sex": "F", "living": false, "birth": { "date": "1829" }, "death": { "date": "1915" }, "notes": "Jennie's mother; maiden Wilson. FG #42516060.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "johnlewis-mobley", "name": "John Lewis Mobley", "sex": "M", "living": false, "birth": { "date": "1790" }, "death": { "date": "1842" }, "notes": "Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana.", "sourceRefs": ["SRC-fg-mobley"] },
+    { "id": "ruth-mobley", "name": "Ruth (Elder?) Mobley", "sex": "F", "living": false, "birth": { "date": "1796" }, "death": { "date": "1883" }, "notes": "Jesse Ralph's mother; FG name 'Ruth Davage Elder' — maiden name uncertain.", "sourceRefs": ["SRC-fg-mobley"] }
   ],
   "relationships": [
     { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
@@ -56,8 +64,20 @@
     { "type": "parent-child", "parent": "ramon-mobley", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "Obituary names Ramona Kuhns as Ramon's daughter." },
     { "type": "parent-child", "parent": "martha-osborn", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
     { "type": "parent-child", "parent": "irvin-mobley", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
-    { "type": "parent-child", "parent": "virgil-mobley", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
-    { "type": "spouse", "a": "ramon-mobley", "b": "martha-osborn", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "m. July 3, 1953." }
+    { "type": "parent-child", "parent": "virgal-galbraith", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
+    { "type": "spouse", "a": "ramon-mobley", "b": "martha-osborn", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "m. July 3, 1953." },
+    { "type": "parent-child", "parent": "jacob-mobley", "child": "irvin-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "parent-child", "parent": "jennie-bottorff", "child": "irvin-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "spouse", "a": "irvin-mobley", "b": "virgal-galbraith", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "parent-child", "parent": "jesse-mobley", "child": "jacob-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "parent-child", "parent": "elnora-mcfall", "child": "jacob-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "spouse", "a": "jacob-mobley", "b": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"], "notes": "m. 1886." },
+    { "type": "parent-child", "parent": "milton-bottorff", "child": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "parent-child", "parent": "sarah-wilson", "child": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "spouse", "a": "milton-bottorff", "b": "sarah-wilson", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"], "notes": "m. 1848." },
+    { "type": "parent-child", "parent": "johnlewis-mobley", "child": "jesse-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "parent-child", "parent": "ruth-mobley", "child": "jesse-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
+    { "type": "spouse", "a": "johnlewis-mobley", "b": "ruth-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] }
   ],
   "sources": [
     { "id": "oral-2026-12-23", "type": "oral testimony", "title": "Family facts from Samuel Kuhns", "citation": "Samuel Kuhns, personal statement, 2026-12-23", "rights": "private" },
@@ -68,6 +88,7 @@
     { "id": "SRC-lehigh", "type": "county history", "title": "Roberts et al., History of Lehigh County, PA (1914), vol. II, 'Kuntz Family', pp.759-761", "localFile": "sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf", "url": "https://archive.org/details/historyoflehighc02robe", "pages": "759-761", "repository": "Internet Archive", "rights": "public domain", "notes": "Documents the Henry-Kuntz/Slatington immigrant branch — NOT Sam's Upper Macungie line. Mentions Jonathan & Judith Kuhns only incidentally." },
     { "id": "SRC-shaub", "type": "published genealogy", "title": "Shaub, Kuhns Genealogy (1910)", "localFile": "sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf", "url": "https://archive.org/details/kuhnsgenealogy00shau", "rights": "public domain", "notes": "Western-PA Kuhns branch; search for any Upper Macungie tie." },
     { "id": "SRC-tax1863", "type": "tax assessment list", "title": "1863 U.S. IRS assessment list, Upper Macungie Twp., Lehigh Co., PA", "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg", "repository": "NARA M787, RG58; PA District 6 (Lehigh & Montgomery); 1863 annual list, Roll 29", "url": "https://www.familysearch.org/search/collection/2075263", "rights": "public domain (US federal record)" },
-    { "id": "SRC-ramon-obit", "type": "obituary", "title": "Obituary of Ramon L. 'Ray' Mobley, Indianapolis Star, Sep 4 2005", "localFile": "sources/mobley-maternal/ramon-mobley-obituary-2005.txt", "url": "https://www.legacy.com/us/obituaries/indystar/name/ramon-mobley-obituary?id=48697383", "rights": "news obituary; cite, don't republish in full", "notes": "Unlocks the whole maternal Mobley line (Indianapolis/Southport, IN)." }
+    { "id": "SRC-ramon-obit", "type": "obituary", "title": "Obituary of Ramon L. 'Ray' Mobley, Indianapolis Star, Sep 4 2005", "localFile": "sources/mobley-maternal/ramon-mobley-obituary-2005.txt", "url": "https://www.legacy.com/us/obituaries/indystar/name/ramon-mobley-obituary?id=48697383", "rights": "news obituary; cite, don't republish in full", "notes": "Unlocks the whole maternal Mobley line (Indianapolis/Southport, IN)." },
+    { "id": "SRC-fg-mobley", "type": "cemetery memorial set", "title": "Find A Grave memorials, Mobley/Bottorff family, Crown Hill & Indiana", "localFile": "research/findings-mobley-maternal.md", "url": "https://www.findagrave.com/memorial/45969173/ramon-leroy-mobley", "rights": "headstone dates reliable; parent-child links are contributor-maintained", "notes": "Memorials: Ramon 45969173, Martha 196455677, Irvin 140747201, Virgal 140747268, Jacob 8208569, Jennie 8208576, Jesse 49399328, Elnora 49399407, Milton 33397790, Sarah 42516060. Captures: findagrave-ramon-mobley.png, findagrave-jacob-mobley.png." }
   ]
 }
