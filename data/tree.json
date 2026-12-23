@@ -441,6 +441,10 @@
         {
           "type": "grave",
           "file": "sources/mobley-maternal/graves/martha-osborn-1.jpg"
+        },
+        {
+          "type": "census",
+          "file": "sources/mobley-maternal/census/martha-osborn-2.png"
         }
       ]
     },
@@ -488,6 +492,10 @@
         {
           "type": "grave",
           "file": "sources/mobley-maternal/graves/virgal-galbraith-1.jpg"
+        },
+        {
+          "type": "census",
+          "file": "sources/mobley-maternal/census/virgal-galbraith-2.png"
         }
       ]
     },
@@ -1682,6 +1690,12 @@
       "notes": "Virgal's father. 1910 census: head of household, Clay Twp., Decatur Co., IN.",
       "sourceRefs": [
         "SRC-census"
+      ],
+      "media": [
+        {
+          "type": "census",
+          "file": "sources/mobley-maternal/census/james-galbraith-1.png"
+        }
       ]
     },
     {
@@ -1720,6 +1734,109 @@
       },
       "living": false,
       "notes": "James T. Galbraith's mother; a widow heading the household in the 1880 census (Hendricks Co., IN). His father had died by 1880.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "stephen-osborn",
+      "name": "Stephen B. Osborn",
+      "sex": "M",
+      "birth": {
+        "date": "abt 1858"
+      },
+      "living": false,
+      "notes": "Merritt's father; a widower in the 1910 census (Indianapolis Ward 9, Marion Co., IN). Family came from Kansas.",
+      "sourceRefs": [
+        "SRC-census"
+      ],
+      "media": [
+        {
+          "type": "census",
+          "file": "sources/mobley-maternal/census/stephen-osborn-1.png"
+        }
+      ]
+    },
+    {
+      "id": "harriet-osborn",
+      "name": "Harriet Osborn",
+      "sex": "F",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1890"
+      },
+      "living": false,
+      "notes": "Merritt's sister (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "belle-osborn",
+      "name": "Belle Osborn",
+      "sex": "F",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1891"
+      },
+      "living": false,
+      "notes": "Merritt's sister (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "joyce-osborn",
+      "name": "Joyce Osborn",
+      "sex": "F",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1894"
+      },
+      "living": false,
+      "notes": "Merritt's sister (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "elias-osborn",
+      "name": "Elias Osborn",
+      "sex": "M",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1896"
+      },
+      "living": false,
+      "notes": "Merritt's brother (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "margery-osborn",
+      "name": "Margery Osborn",
+      "sex": "F",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1899"
+      },
+      "living": false,
+      "notes": "Merritt's sister (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "silas-osborn",
+      "name": "Silas Osborn",
+      "sex": "M",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1901"
+      },
+      "living": false,
+      "notes": "Merritt's brother (1910 census).",
       "sourceRefs": [
         "SRC-census"
       ]
@@ -3307,6 +3424,69 @@
       "parent": "rebecca-galbraith",
       "child": "james-galbraith",
       "evidence": "likely",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "merritt-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "harriet-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "belle-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "joyce-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "elias-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "margery-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "stephen-osborn",
+      "child": "silas-osborn",
+      "evidence": "proven",
       "sourceRefs": [
         "SRC-census"
       ]
