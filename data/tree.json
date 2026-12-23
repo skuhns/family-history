@@ -6,101 +6,3271 @@
     "notes": "Source of truth. Living/possibly-living people flagged; do NOT publish without Sam's permission. Siblings & collaterals are kept in research/*.md, not here (this file is the direct spine). The paternal line is DOCUMENTED back to Jonathan Kuhns & Judith Lichtenwalner; above them it is unproven — see research/findings-deep-spine-kuntz-bridge.md."
   },
   "persons": [
-    { "id": "sam-kuhns", "name": "Samuel Kuhns", "sex": "M", "role": "context anchor, not the subject", "living": true, "birth": { "date": "1996", "place": "West Lafayette, Indiana" }, "sourceRefs": ["oral-2026-12-23"] },
-
-    { "id": "kevin-kuhns", "name": "Kevin Robert Kuhns", "sex": "M", "living": "likely", "birth": { "place": "Pennsylvania" }, "notes": "Sam's father. Siblings (per tree): Timothy Edwin, Douglas Allen.", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-
-    { "id": "robert-kuhns", "name": "Robert Frank Kuhns", "sex": "M", "living": true, "birth": { "date": "1935", "place": "Pennsylvania" }, "notes": "Sam's paternal grandfather.", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-    { "id": "jean-miller", "name": "Jean Fay Miller", "sex": "F", "living": "unknown", "notes": "Sam's paternal grandmother (maiden: Miller).", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-
-    { "id": "peter-kuhns", "name": "Peter Frank Kuhns", "sex": "M", "living": false, "birth": { "date": "1908-06-28", "place": "Chapman, Northampton Co., PA" }, "death": { "date": "1997-08-20", "place": "Coudersport, Potter Co., PA" }, "notes": "Son of Orwin & Anna. Bur. Jordan Lutheran Cem., Orefield. FG #206157503.", "sourceRefs": ["SRC-tree", "SRC-fag-orwin", "SRC-fag-kuhns"] },
-    { "id": "grace-walter", "name": "Grace Sarah Walter", "sex": "F", "living": false, "birth": { "date": "1915-03-20" }, "death": { "date": "2004-07-11" }, "notes": "VERIFIED via Find A Grave (#218617647) as 'Grace S. Kuhns', dau. of Thomas Shearman Walter. Bur. Zions Evangelical Lutheran Cem., Old Zionsville, Lehigh Co. Her marriage to Peter is family-sourced (FG links no spouse).", "sourceRefs": ["SRC-tree", "SRC-fag-kuhns"] },
-
-    { "id": "orwin-kuhns", "name": "Orwin Elias Kuhns", "sex": "M", "living": false, "birth": { "date": "1868-11-28", "place": "Lehigh County, PA" }, "death": { "date": "1940-12-01" }, "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.)", "sourceRefs": ["SRC-tree", "SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"] },
-    { "id": "anna-wisser", "name": "Anna Maria M. Wisser", "sex": "F", "living": false, "birth": { "date": "1871-04-14", "place": "North Whitehall Twp., Lehigh Co., PA" }, "death": { "date": "1951-01-18", "place": "Allentown, PA" }, "notes": "Orwin's wife; Peter's mother. Dau. of Jesse & Malinda Wisser. Bur. Jordan Lutheran. FG #79319788.", "sourceRefs": ["SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"] },
-    { "id": "jesse-wisser", "name": "Jesse Wisser", "sex": "M", "living": false, "birth": { "date": "1829" }, "death": { "date": "1911" }, "notes": "Anna Wisser's father.", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "id": "malinda-muthhard", "name": "Malinda (Muthhard) Wisser", "sex": "F", "living": false, "birth": { "date": "1833" }, "death": { "date": "1904" }, "notes": "Anna Wisser's mother; maiden Muthhard/Muthard.", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "id": "thomas-walter", "name": "Thomas Shearman Walter", "sex": "M", "living": false, "birth": { "date": "1880" }, "death": { "date": "1937" }, "notes": "Grace's father.", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "id": "helen-miller-walter", "name": "Helen May (Miller) Walter", "sex": "F", "living": false, "birth": { "date": "1888" }, "death": { "date": "1918" }, "notes": "Grace's mother; maiden Miller. Died 1918 when Grace was 3.", "sourceRefs": ["SRC-fag-kuhns"] },
-
-    { "id": "elias-kuhns", "name": "Elias Kuhns", "sex": "M", "living": false, "birth": { "date": "1829-01-12", "place": "Upper Macungie Twp., Lehigh Co., PA" }, "death": { "date": "1912" }, "notes": "Son of Jonathan. Shoemaker then farmer; bought his father's 122-acre Upper Macungie farm. Member, Jordan Lutheran. m1 Hettie Roth; m2 Lydia Tagert (Orwin's mother).", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth", "SRC-tree"] },
-    { "id": "lydia-tagert", "name": "Lydia Tagert", "sex": "F", "living": false, "birth": { "date": "1835" }, "death": { "date": "1925" }, "notes": "Maiden name Tagert/Taggert (CORRECTED from tree's 'Fagert'). Likely sister of James B. Tagert (1832–1911).", "sourceRefs": ["SRC-montgomery", "SRC-fag-orwin"] },
-
-    { "id": "jonathan-kuhns", "name": "Jonathan Kuhns", "sex": "M", "living": false, "birth": { "date": "1795", "place": "Fogelsville, Lehigh Co., PA" }, "death": { "date": "1881-06-26", "place": "Upper Macungie Twp., Lehigh Co., PA" }, "notes": "Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. m. Judith Lichtenwalner; 14 children incl. Elias. Tree's middle name 'George' unsupported. Appears (income $46) in the 1863 tax list. FindAGrave lists father John Phillip Kuntz (likely); no mother listed.", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth", "SRC-tax1863", "SRC-lehigh", "SRC-fag-kuhns"] },
-    { "id": "judith-lichtenwalner", "name": "Judith Lichtenwalner", "sex": "F", "living": false, "birth": { "date": "1801-04-02" }, "death": { "date": "1876-01-25" }, "notes": "Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card).", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth"] },
-
-    { "id": "john-phillip-kuntz", "name": "John Phillip Kuntz", "sex": "M", "living": false, "birth": { "date": "1762" }, "death": { "date": "1832" }, "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA).", "sourceRefs": ["SRC-jordanluth", "SRC-tree", "SRC-fag-kuhns"] },
-    { "id": "maria-steininger", "name": "Maria C. Steininger", "sex": "F", "living": false, "birth": { "date": "1765?" }, "death": { "date": "1836?" }, "notes": "Claimed wife of Philip Kuntz — UNSUPPORTED and contradicted: the cemetery names Philip's wife as 'Eva' (1788–1854). Retained only as an unverified tree claim.", "sourceRefs": ["SRC-tree"] },
-
-    { "id": "ramona-mobley", "name": "Ramona (Mobley) Kuhns", "sex": "F", "living": "likely", "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley.", "sourceRefs": ["oral-2026-12-23", "SRC-ramon-obit"] },
-    { "id": "ramon-mobley", "name": "Ramon L. \"Ray\" Mobley", "sex": "M", "living": false, "birth": { "date": "1928-12-15", "place": "Southport (Indianapolis), Indiana" }, "death": { "date": "2005-09-02", "place": "Indianapolis, Indiana" }, "notes": "Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery.", "sourceRefs": ["SRC-ramon-obit"] },
-    { "id": "martha-osborn", "name": "Martha (Osborn) Mobley", "sex": "F", "living": false, "birth": { "date": "1932" }, "death": { "date": "2011" }, "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
-    { "id": "irvin-mobley", "name": "Irvin Eugene Mobley", "sex": "M", "living": false, "birth": { "date": "1898", "place": "Indiana" }, "death": { "date": "1976" }, "notes": "Ramon's father. Southport/Indianapolis. Find A Grave #140747201.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
-    { "id": "virgal-galbraith", "name": "Virgal E. (Galbraith) Mobley", "sex": "F", "living": false, "birth": { "date": "1900" }, "death": { "date": "1973" }, "notes": "Ramon's mother (obituary's 'Virgil' = Virgal); maiden name Galbraith. Parents not yet identified. FG #140747268.", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
-    { "id": "jacob-mobley", "name": "Jacob A. Mobley", "sex": "M", "living": false, "birth": { "date": "1865" }, "death": { "date": "1929" }, "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "jennie-bottorff", "name": "Jennie Florence (Bottorff) Mobley", "sex": "F", "living": false, "birth": { "date": "1867" }, "death": { "date": "1944" }, "notes": "Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "jesse-mobley", "name": "Jesse Ralph Mobley", "sex": "M", "living": false, "birth": { "date": "1818" }, "death": { "date": "1895" }, "notes": "Jacob's father. FG #49399328.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "elnora-mcfall", "name": "Elnora \"Nellie\" (McFall) Mobley", "sex": "F", "living": false, "birth": { "date": "1823" }, "death": { "date": "1898" }, "notes": "Jacob's mother; maiden McFall. FG #49399407.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "milton-bottorff", "name": "Sgt Milton Smyser Bottorff", "sex": "M", "living": false, "birth": { "date": "1826" }, "death": { "date": "1926" }, "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "sarah-wilson", "name": "Sarah Ann (Wilson) Bottorff", "sex": "F", "living": false, "birth": { "date": "1829" }, "death": { "date": "1915" }, "notes": "Jennie's mother; maiden Wilson. FG #42516060.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "johnlewis-mobley", "name": "John Lewis Mobley", "sex": "M", "living": false, "birth": { "date": "1790" }, "death": { "date": "1842" }, "notes": "Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana.", "sourceRefs": ["SRC-fg-mobley"] },
-    { "id": "ruth-mobley", "name": "Ruth (Elder?) Mobley", "sex": "F", "living": false, "birth": { "date": "1796" }, "death": { "date": "1883" }, "notes": "Jesse Ralph's mother; FG name 'Ruth Davage Elder' — maiden name uncertain.", "sourceRefs": ["SRC-fg-mobley"] }
+    {
+      "id": "sam-kuhns",
+      "name": "Samuel Kuhns",
+      "sex": "M",
+      "role": "context anchor, not the subject",
+      "living": true,
+      "birth": {
+        "date": "1996",
+        "place": "West Lafayette, Indiana"
+      },
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "kevin-kuhns",
+      "name": "Kevin Robert Kuhns",
+      "sex": "M",
+      "living": "likely",
+      "birth": {
+        "place": "Pennsylvania"
+      },
+      "notes": "Sam's father. Siblings (per tree): Timothy Edwin, Douglas Allen.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "id": "robert-kuhns",
+      "name": "Robert Frank Kuhns",
+      "sex": "M",
+      "living": true,
+      "birth": {
+        "date": "1935",
+        "place": "Pennsylvania"
+      },
+      "notes": "Sam's paternal grandfather.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "id": "jean-miller",
+      "name": "Jean Fay Miller",
+      "sex": "F",
+      "living": "unknown",
+      "notes": "Sam's paternal grandmother (maiden: Miller).",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "id": "peter-kuhns",
+      "name": "Peter Frank Kuhns",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1908-06-28",
+        "place": "Chapman, Northampton Co., PA"
+      },
+      "death": {
+        "date": "1997-08-20",
+        "place": "Coudersport, Potter Co., PA"
+      },
+      "notes": "Son of Orwin & Anna. Bur. Jordan Lutheran Cem., Orefield. FG #206157503.",
+      "sourceRefs": [
+        "SRC-tree",
+        "SRC-fag-orwin",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "grace-walter",
+      "name": "Grace Sarah Walter",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1915-03-20"
+      },
+      "death": {
+        "date": "2004-07-11"
+      },
+      "notes": "VERIFIED via Find A Grave (#218617647) as 'Grace S. Kuhns', dau. of Thomas Shearman Walter. Bur. Zions Evangelical Lutheran Cem., Old Zionsville, Lehigh Co. Her marriage to Peter is family-sourced (FG links no spouse).",
+      "sourceRefs": [
+        "SRC-tree",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "orwin-kuhns",
+      "name": "Orwin Elias Kuhns",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1868-11-28",
+        "place": "Lehigh County, PA"
+      },
+      "death": {
+        "date": "1940-12-01"
+      },
+      "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.)",
+      "sourceRefs": [
+        "SRC-tree",
+        "SRC-fag-orwin",
+        "SRC-montgomery",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "anna-wisser",
+      "name": "Anna Maria M. Wisser",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1871-04-14",
+        "place": "North Whitehall Twp., Lehigh Co., PA"
+      },
+      "death": {
+        "date": "1951-01-18",
+        "place": "Allentown, PA"
+      },
+      "notes": "Orwin's wife; Peter's mother. Dau. of Jesse & Malinda Wisser. Bur. Jordan Lutheran. FG #79319788.",
+      "sourceRefs": [
+        "SRC-fag-orwin",
+        "SRC-montgomery",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "jesse-wisser",
+      "name": "Jesse Wisser",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1829"
+      },
+      "death": {
+        "date": "1911"
+      },
+      "notes": "Anna Wisser's father.",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "malinda-muthhard",
+      "name": "Malinda (Muthhard) Wisser",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1833"
+      },
+      "death": {
+        "date": "1904"
+      },
+      "notes": "Anna Wisser's mother; maiden Muthhard/Muthard.",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "thomas-walter",
+      "name": "Thomas Shearman Walter",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1880"
+      },
+      "death": {
+        "date": "1937"
+      },
+      "notes": "Grace's father.",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "helen-miller-walter",
+      "name": "Helen May (Miller) Walter",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1888"
+      },
+      "death": {
+        "date": "1918"
+      },
+      "notes": "Grace's mother; maiden Miller. Died 1918 when Grace was 3.",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "elias-kuhns",
+      "name": "Elias Kuhns",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1829-01-12",
+        "place": "Upper Macungie Twp., Lehigh Co., PA"
+      },
+      "death": {
+        "date": "1912"
+      },
+      "notes": "Son of Jonathan. Shoemaker then farmer; bought his father's 122-acre Upper Macungie farm. Member, Jordan Lutheran. m1 Hettie Roth; m2 Lydia Tagert (Orwin's mother).",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth",
+        "SRC-tree"
+      ]
+    },
+    {
+      "id": "lydia-tagert",
+      "name": "Lydia Tagert",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1835"
+      },
+      "death": {
+        "date": "1925"
+      },
+      "notes": "Maiden name Tagert/Taggert (CORRECTED from tree's 'Fagert'). Likely sister of James B. Tagert (1832–1911).",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-fag-orwin"
+      ]
+    },
+    {
+      "id": "jonathan-kuhns",
+      "name": "Jonathan Kuhns",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1795",
+        "place": "Fogelsville, Lehigh Co., PA"
+      },
+      "death": {
+        "date": "1881-06-26",
+        "place": "Upper Macungie Twp., Lehigh Co., PA"
+      },
+      "notes": "Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. m. Judith Lichtenwalner; 14 children incl. Elias. Tree's middle name 'George' unsupported. Appears (income $46) in the 1863 tax list. FindAGrave lists father John Phillip Kuntz (likely); no mother listed.",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth",
+        "SRC-tax1863",
+        "SRC-lehigh",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "judith-lichtenwalner",
+      "name": "Judith Lichtenwalner",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1801-04-02"
+      },
+      "death": {
+        "date": "1876-01-25"
+      },
+      "notes": "Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card).",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth"
+      ]
+    },
+    {
+      "id": "john-phillip-kuntz",
+      "name": "John Phillip Kuntz",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1762"
+      },
+      "death": {
+        "date": "1832"
+      },
+      "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA).",
+      "sourceRefs": [
+        "SRC-jordanluth",
+        "SRC-tree",
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "id": "maria-steininger",
+      "name": "Maria C. Steininger",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1765?"
+      },
+      "death": {
+        "date": "1836?"
+      },
+      "notes": "Claimed wife of Philip Kuntz — UNSUPPORTED and contradicted: the cemetery names Philip's wife as 'Eva' (1788–1854). Retained only as an unverified tree claim.",
+      "sourceRefs": [
+        "SRC-tree"
+      ]
+    },
+    {
+      "id": "ramona-mobley",
+      "name": "Ramona (Mobley) Kuhns",
+      "sex": "F",
+      "living": "likely",
+      "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "id": "ramon-mobley",
+      "name": "Ramon L. \"Ray\" Mobley",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1928-12-15",
+        "place": "Southport (Indianapolis), Indiana"
+      },
+      "death": {
+        "date": "2005-09-02",
+        "place": "Indianapolis, Indiana"
+      },
+      "notes": "Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery.",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "id": "martha-osborn",
+      "name": "Martha (Osborn) Mobley",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1932"
+      },
+      "death": {
+        "date": "2011"
+      },
+      "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified.",
+      "sourceRefs": [
+        "SRC-ramon-obit",
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "irvin-mobley",
+      "name": "Irvin Eugene Mobley",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1898",
+        "place": "Indiana"
+      },
+      "death": {
+        "date": "1976"
+      },
+      "notes": "Ramon's father. Southport/Indianapolis. Find A Grave #140747201.",
+      "sourceRefs": [
+        "SRC-ramon-obit",
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "virgal-galbraith",
+      "name": "Virgal E. (Galbraith) Mobley",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1900"
+      },
+      "death": {
+        "date": "1973"
+      },
+      "notes": "Ramon's mother (obituary's 'Virgil' = Virgal); maiden name Galbraith. Parents not yet identified. FG #140747268.",
+      "sourceRefs": [
+        "SRC-ramon-obit",
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "jacob-mobley",
+      "name": "Jacob A. Mobley",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1865"
+      },
+      "death": {
+        "date": "1929"
+      },
+      "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "jennie-bottorff",
+      "name": "Jennie Florence (Bottorff) Mobley",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1867"
+      },
+      "death": {
+        "date": "1944"
+      },
+      "notes": "Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "jesse-mobley",
+      "name": "Jesse Ralph Mobley",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1818"
+      },
+      "death": {
+        "date": "1895"
+      },
+      "notes": "Jacob's father. FG #49399328.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "elnora-mcfall",
+      "name": "Elnora \"Nellie\" (McFall) Mobley",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1823"
+      },
+      "death": {
+        "date": "1898"
+      },
+      "notes": "Jacob's mother; maiden McFall. FG #49399407.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "milton-bottorff",
+      "name": "Sgt Milton Smyser Bottorff",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1826"
+      },
+      "death": {
+        "date": "1926"
+      },
+      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "sarah-wilson",
+      "name": "Sarah Ann (Wilson) Bottorff",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1829"
+      },
+      "death": {
+        "date": "1915"
+      },
+      "notes": "Jennie's mother; maiden Wilson. FG #42516060.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "johnlewis-mobley",
+      "name": "John Lewis Mobley",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1790"
+      },
+      "death": {
+        "date": "1842"
+      },
+      "notes": "Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "ruth-mobley",
+      "name": "Ruth (Elder?) Mobley",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1796"
+      },
+      "death": {
+        "date": "1883"
+      },
+      "notes": "Jesse Ralph's mother; FG name 'Ruth Davage Elder' — maiden name uncertain.",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "id": "david-mobley",
+      "name": "David Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": "likely"
+    },
+    {
+      "id": "betsy-wright",
+      "name": "Betsy (Mobley) Wright",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": "likely"
+    },
+    {
+      "id": "susan-prosser",
+      "name": "Susan (Mobley) Prosser",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": "likely"
+    },
+    {
+      "id": "ben-mobley",
+      "name": "Ben Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": "likely"
+    },
+    {
+      "id": "joey-prosser",
+      "name": "Joey Prosser",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": false
+    },
+    {
+      "id": "stephen-kuhns",
+      "name": "Stephen Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "living": false
+    },
+    {
+      "id": "james-mobley",
+      "name": "James Irvin \"Jimmy\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1922"
+      },
+      "death": {
+        "date": "2007"
+      },
+      "living": false
+    },
+    {
+      "id": "bobby-mobley",
+      "name": "Robert E. \"Bobby\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1923"
+      },
+      "death": {
+        "date": "2023"
+      },
+      "living": false
+    },
+    {
+      "id": "gerald-mobley",
+      "name": "Gerald Dean \"Red\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1926"
+      },
+      "death": {
+        "date": "1995"
+      },
+      "living": false
+    },
+    {
+      "id": "ozella-mobley",
+      "name": "Ozella Pearl (Mobley) Simmonds",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1887"
+      },
+      "death": {
+        "date": "1973"
+      },
+      "living": false
+    },
+    {
+      "id": "ethel-mobley",
+      "name": "Ethel Mae (Mobley) Harmeyer",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1889"
+      },
+      "death": {
+        "date": "1966"
+      },
+      "living": false
+    },
+    {
+      "id": "elsie-mobley",
+      "name": "Elsie Fern (Mobley) Gilliland",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1891"
+      },
+      "death": {
+        "date": "1975"
+      },
+      "living": false
+    },
+    {
+      "id": "leroy-mobley",
+      "name": "Sgt Leroy \"Roy\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1893"
+      },
+      "death": {
+        "date": "1963"
+      },
+      "living": false
+    },
+    {
+      "id": "delbert-mobley",
+      "name": "Delbert Ray \"Jack\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1896"
+      },
+      "death": {
+        "date": "1978"
+      },
+      "living": false
+    },
+    {
+      "id": "albert-mobley",
+      "name": "Albert Earl Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1899"
+      },
+      "death": {
+        "date": "1981"
+      },
+      "living": false
+    },
+    {
+      "id": "johnl-mobley",
+      "name": "John L. Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1837"
+      },
+      "death": {
+        "date": "1863"
+      },
+      "living": false
+    },
+    {
+      "id": "jessej-mobley",
+      "name": "Jesse James Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1841"
+      },
+      "death": {
+        "date": "1863"
+      },
+      "living": false
+    },
+    {
+      "id": "elijah-mobley",
+      "name": "Elijah B. Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1843"
+      },
+      "death": {
+        "date": "1929"
+      },
+      "living": false
+    },
+    {
+      "id": "williamh-mobley",
+      "name": "William H. Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1845"
+      },
+      "death": {
+        "date": "1847"
+      },
+      "living": false
+    },
+    {
+      "id": "phillip-mobley",
+      "name": "Phillip Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1852"
+      },
+      "death": {
+        "date": "1875"
+      },
+      "living": false
+    },
+    {
+      "id": "daniel-mobley",
+      "name": "Daniel L. Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1855"
+      },
+      "death": {
+        "date": "1922"
+      },
+      "living": false
+    },
+    {
+      "id": "andrew-mobley",
+      "name": "Andrew Jackson \"Andy\" Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1861"
+      },
+      "death": {
+        "date": "1928"
+      },
+      "living": false
+    },
+    {
+      "id": "elizabeth-mobley",
+      "name": "Elizabeth Ann (Mobley) Dunn",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1815"
+      },
+      "death": {
+        "date": "1907"
+      },
+      "living": false
+    },
+    {
+      "id": "maryalmedia-mobley",
+      "name": "Mary Almedia (Mobley) Taylor",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1820"
+      },
+      "death": {
+        "date": "1892"
+      },
+      "living": false
+    },
+    {
+      "id": "lucretia-mobley",
+      "name": "Lucretia (Mobley) Lee",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1821"
+      },
+      "death": {
+        "date": "1857"
+      },
+      "living": false
+    },
+    {
+      "id": "johnhenry-mobley",
+      "name": "John Henry Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1823"
+      },
+      "death": {
+        "date": "1897"
+      },
+      "living": false
+    },
+    {
+      "id": "mahala-mobley",
+      "name": "Mahala (Mobley) Fix",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1826"
+      },
+      "death": {
+        "date": "1912"
+      },
+      "living": false
+    },
+    {
+      "id": "sarahc-mobley",
+      "name": "Sarah Catherine (Mobley) Flora",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1828"
+      },
+      "death": {
+        "date": "1909"
+      },
+      "living": false
+    },
+    {
+      "id": "lewis-mobley",
+      "name": "Lewis Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1830"
+      },
+      "death": {
+        "date": "1902"
+      },
+      "living": false
+    },
+    {
+      "id": "reason-mobley",
+      "name": "Reason D. Mobley",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1831"
+      },
+      "death": {
+        "date": "1903"
+      },
+      "living": false
+    },
+    {
+      "id": "simpson-bottorff",
+      "name": "Simpson Alexander Bottorff",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1849"
+      },
+      "death": {
+        "date": "1918"
+      },
+      "living": false
+    },
+    {
+      "id": "mattie-bottorff",
+      "name": "Mattie (Bottorff) Williams",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1852"
+      },
+      "death": {
+        "date": "1918"
+      },
+      "living": false
+    },
+    {
+      "id": "mollie-bottorff",
+      "name": "Mary Frances \"Mollie\" (Bottorff) Colvin",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1854"
+      },
+      "death": {
+        "date": "1897"
+      },
+      "living": false
+    },
+    {
+      "id": "johnw-bottorff",
+      "name": "John Wesley Bottorff",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1856"
+      },
+      "death": {
+        "date": "1951"
+      },
+      "living": false
+    },
+    {
+      "id": "jamesh-bottorff",
+      "name": "James H. Bottorff",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1859"
+      },
+      "death": {
+        "date": "1952"
+      },
+      "living": false
+    },
+    {
+      "id": "williamr-bottorff",
+      "name": "William Riley Bottorff",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1861"
+      },
+      "death": {
+        "date": "1942"
+      },
+      "living": false
+    },
+    {
+      "id": "annab-bottorff",
+      "name": "Anna B. (Bottorff) White",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1865"
+      },
+      "death": {
+        "date": "1954"
+      },
+      "living": false
+    },
+    {
+      "id": "charles-bottorff",
+      "name": "Charles P. Bottorff",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "birth": {
+        "date": "1870"
+      },
+      "death": {
+        "date": "1902"
+      },
+      "living": false
+    },
+    {
+      "id": "howard-kuhns",
+      "name": "Howard J. Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1892"
+      },
+      "death": {
+        "date": "1969"
+      },
+      "living": false
+    },
+    {
+      "id": "mervin-kuhns",
+      "name": "Mervin E. Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1895"
+      },
+      "death": {
+        "date": "1985"
+      },
+      "living": false
+    },
+    {
+      "id": "oscar-kuhns",
+      "name": "Oscar Phaon Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1899"
+      },
+      "death": {
+        "date": "1962"
+      },
+      "living": false
+    },
+    {
+      "id": "miltono-kuhns",
+      "name": "Milton Orwin Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "living": false
+    },
+    {
+      "id": "rosa-kuhns",
+      "name": "Rose L. \"Rosa\" (Kuhns) Lorish",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1870"
+      },
+      "death": {
+        "date": "1940"
+      },
+      "living": false
+    },
+    {
+      "id": "esther-roth",
+      "name": "Esther \"Hetti\" (Roth) Kuhns",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1832"
+      },
+      "death": {
+        "date": "1863"
+      },
+      "living": false
+    },
+    {
+      "id": "jamesaaron-kuhns",
+      "name": "James Aaron Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1861"
+      },
+      "death": {
+        "date": "1944"
+      },
+      "living": false
+    },
+    {
+      "id": "jane-kuhns",
+      "name": "Jane Amanda (Kuhns) Schneck",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1863"
+      },
+      "death": {
+        "date": "1945"
+      },
+      "living": false
+    },
+    {
+      "id": "maria-kuhns",
+      "name": "Maria \"Polly\" (Kuhns) Rauch",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1820"
+      },
+      "death": {
+        "date": "1891"
+      },
+      "living": false
+    },
+    {
+      "id": "juliana-kuhns",
+      "name": "Juliana (Kuhns) Fetterman",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1823"
+      },
+      "death": {
+        "date": "1908"
+      },
+      "living": false
+    },
+    {
+      "id": "jonas-kuhns",
+      "name": "Jonas Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1824"
+      },
+      "death": {
+        "date": "1910"
+      },
+      "living": false
+    },
+    {
+      "id": "henry1826-kuhns",
+      "name": "Henry Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1826"
+      },
+      "death": {
+        "date": "1851"
+      },
+      "living": false
+    },
+    {
+      "id": "annacarolina-kuhns",
+      "name": "Anna Carolina (Kuhns) Fegely",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1830"
+      },
+      "death": {
+        "date": "1912"
+      },
+      "living": false
+    },
+    {
+      "id": "elizaanna-kuhns",
+      "name": "Eliza Anna (Kuhns) Fryman",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1835"
+      },
+      "death": {
+        "date": "1917"
+      },
+      "living": false
+    },
+    {
+      "id": "simon-kuhns",
+      "name": "Simon Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1837"
+      },
+      "death": {
+        "date": "1905"
+      },
+      "living": false
+    },
+    {
+      "id": "catharinea-kuhns",
+      "name": "Catharine A. (Kuhns) Seiple",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1839"
+      },
+      "death": {
+        "date": "1923"
+      },
+      "living": false
+    },
+    {
+      "id": "phaon-kuhns",
+      "name": "Phaon Kuhns",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1840"
+      },
+      "death": {
+        "date": "1921"
+      },
+      "living": false
+    },
+    {
+      "id": "catharine-steininger",
+      "name": "Catharine (Kuhns) Steininger",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1800"
+      },
+      "death": {
+        "date": "1874"
+      },
+      "living": false
+    },
+    {
+      "id": "alvin-wisser",
+      "name": "Alvin F. Wisser",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1855"
+      },
+      "death": {
+        "date": "1931"
+      },
+      "living": false
+    },
+    {
+      "id": "maryj-wisser",
+      "name": "Mary J. (Wisser) Seip",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1855"
+      },
+      "death": {
+        "date": "1927"
+      },
+      "living": false
+    },
+    {
+      "id": "rosam-wisser",
+      "name": "Rosa M. (Wisser) Ritter",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1858"
+      },
+      "death": {
+        "date": "1930"
+      },
+      "living": false
+    },
+    {
+      "id": "ida-wisser",
+      "name": "Ida E. (Wisser) Sperling",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1863"
+      },
+      "death": {
+        "date": "1937"
+      },
+      "living": false
+    },
+    {
+      "id": "alice-wisser",
+      "name": "Alice M. (Wisser) Kline",
+      "sex": "F",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1865"
+      },
+      "death": {
+        "date": "1931"
+      },
+      "living": false
+    },
+    {
+      "id": "allen-walter",
+      "name": "Allen C. Walter",
+      "sex": "M",
+      "collateral": true,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "birth": {
+        "date": "1913"
+      },
+      "death": {
+        "date": "1995"
+      },
+      "living": false
+    },
+    {
+      "id": "merritt-osborn",
+      "name": "Merritt S. Osborn",
+      "sex": "M",
+      "birth": {
+        "date": "abt 1898",
+        "place": "Kansas"
+      },
+      "living": false,
+      "notes": "Martha's father. 1940 census: head of household, Southport, Marion Co., IN.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "hazel-osborn",
+      "name": "Hazel E. Osborn",
+      "sex": "F",
+      "birth": {
+        "date": "abt 1896"
+      },
+      "living": false,
+      "notes": "Martha's mother. 1940 census. Maiden name not yet found.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "steven-osborn",
+      "name": "Steven W. Osborn",
+      "sex": "M",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1930"
+      },
+      "living": false,
+      "notes": "Martha's brother (1940 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "david-osborn",
+      "name": "David B. Osborn",
+      "sex": "M",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1932"
+      },
+      "living": false,
+      "notes": "Martha's twin brother (both age 8 in 1940). Died in high school (per her obituary).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "james-galbraith",
+      "name": "James T. Galbraith",
+      "sex": "M",
+      "birth": {
+        "date": "abt 1876",
+        "place": "Indiana"
+      },
+      "living": false,
+      "notes": "Virgal's father. 1910 census: head of household, Clay Twp., Decatur Co., IN.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "ada-galbraith",
+      "name": "Ada Galbraith",
+      "sex": "F",
+      "birth": {
+        "date": "abt 1882"
+      },
+      "living": false,
+      "notes": "Virgal's mother. 1910 census. Maiden name not yet found.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "kemp-galbraith",
+      "name": "Kemp Galbraith",
+      "sex": "M",
+      "collateral": true,
+      "birth": {
+        "date": "abt 1904"
+      },
+      "living": false,
+      "notes": "Virgal's brother (1910 census).",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "id": "rebecca-galbraith",
+      "name": "Rebecca Galbraith",
+      "sex": "F",
+      "birth": {
+        "date": "abt 1835"
+      },
+      "living": false,
+      "notes": "James T. Galbraith's mother; a widow heading the household in the 1880 census (Hendricks Co., IN). His father had died by 1880.",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    }
   ],
   "relationships": [
-    { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
-    { "type": "parent-child", "parent": "ramona-mobley", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
-    { "type": "parent-child", "parent": "robert-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-    { "type": "parent-child", "parent": "jean-miller", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-    { "type": "parent-child", "parent": "peter-kuhns", "child": "robert-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-    { "type": "parent-child", "parent": "grace-walter", "child": "robert-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23", "SRC-tree"] },
-    { "type": "parent-child", "parent": "orwin-kuhns", "child": "peter-kuhns", "evidence": "proven", "sourceRefs": ["SRC-fag-orwin"] },
-    { "type": "parent-child", "parent": "anna-wisser", "child": "peter-kuhns", "evidence": "proven", "sourceRefs": ["SRC-fag-orwin"] },
-    { "type": "spouse", "a": "orwin-kuhns", "b": "anna-wisser", "evidence": "proven", "sourceRefs": ["SRC-fag-orwin"] },
-    { "type": "parent-child", "parent": "jesse-wisser", "child": "anna-wisser", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "parent-child", "parent": "malinda-muthhard", "child": "anna-wisser", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "spouse", "a": "jesse-wisser", "b": "malinda-muthhard", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "parent-child", "parent": "thomas-walter", "child": "grace-walter", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "parent-child", "parent": "helen-miller-walter", "child": "grace-walter", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "spouse", "a": "thomas-walter", "b": "helen-miller-walter", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns"] },
-    { "type": "parent-child", "parent": "elias-kuhns", "child": "orwin-kuhns", "evidence": "proven", "sourceRefs": ["SRC-fag-orwin", "SRC-montgomery"] },
-    { "type": "parent-child", "parent": "lydia-tagert", "child": "orwin-kuhns", "evidence": "proven", "sourceRefs": ["SRC-montgomery", "SRC-fag-orwin"] },
-    { "type": "parent-child", "parent": "jonathan-kuhns", "child": "elias-kuhns", "evidence": "proven", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth"], "notes": "'Elias Kuhns, son of Jonathan' (Montgomery); cemetery confirms the family." },
-    { "type": "parent-child", "parent": "judith-lichtenwalner", "child": "elias-kuhns", "evidence": "proven", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth"] },
-    { "type": "parent-child", "parent": "john-phillip-kuntz", "child": "jonathan-kuhns", "evidence": "likely", "sourceRefs": ["SRC-fag-kuhns", "SRC-tree"], "notes": "Find A Grave lists Kuntz as Jonathan's father; geography/churchyard consistent. Contributor-sourced — baptism register still needed to prove." },
-    { "type": "parent-child", "parent": "maria-steininger", "child": "jonathan-kuhns", "evidence": "weak", "sourceRefs": ["SRC-tree"], "notes": "Unsupported; follows from the unproven Philip link and a contested wife identity." },
-
-    { "type": "spouse", "a": "jonathan-kuhns", "b": "judith-lichtenwalner", "evidence": "proven", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth"] },
-    { "type": "spouse", "a": "robert-kuhns", "b": "jean-miller", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
-
-    { "type": "parent-child", "parent": "ramon-mobley", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "Obituary names Ramona Kuhns as Ramon's daughter." },
-    { "type": "parent-child", "parent": "martha-osborn", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
-    { "type": "parent-child", "parent": "irvin-mobley", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
-    { "type": "parent-child", "parent": "virgal-galbraith", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit", "SRC-fg-mobley"] },
-    { "type": "spouse", "a": "ramon-mobley", "b": "martha-osborn", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "m. July 3, 1953." },
-    { "type": "parent-child", "parent": "jacob-mobley", "child": "irvin-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "parent-child", "parent": "jennie-bottorff", "child": "irvin-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "spouse", "a": "irvin-mobley", "b": "virgal-galbraith", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "parent-child", "parent": "jesse-mobley", "child": "jacob-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "parent-child", "parent": "elnora-mcfall", "child": "jacob-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "spouse", "a": "jacob-mobley", "b": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"], "notes": "m. 1886." },
-    { "type": "parent-child", "parent": "milton-bottorff", "child": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "parent-child", "parent": "sarah-wilson", "child": "jennie-bottorff", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "spouse", "a": "milton-bottorff", "b": "sarah-wilson", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"], "notes": "m. 1848." },
-    { "type": "parent-child", "parent": "johnlewis-mobley", "child": "jesse-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "parent-child", "parent": "ruth-mobley", "child": "jesse-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] },
-    { "type": "spouse", "a": "johnlewis-mobley", "b": "ruth-mobley", "evidence": "likely", "sourceRefs": ["SRC-fg-mobley"] }
+    {
+      "type": "parent-child",
+      "parent": "kevin-kuhns",
+      "child": "sam-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramona-mobley",
+      "child": "sam-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "robert-kuhns",
+      "child": "kevin-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jean-miller",
+      "child": "kevin-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "peter-kuhns",
+      "child": "robert-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "grace-walter",
+      "child": "robert-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "orwin-kuhns",
+      "child": "peter-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fag-orwin"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-wisser",
+      "child": "peter-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fag-orwin"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "orwin-kuhns",
+      "b": "anna-wisser",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fag-orwin"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "anna-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "anna-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "jesse-wisser",
+      "b": "malinda-muthhard",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "thomas-walter",
+      "child": "grace-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "helen-miller-walter",
+      "child": "grace-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "thomas-walter",
+      "b": "helen-miller-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elias-kuhns",
+      "child": "orwin-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fag-orwin",
+        "SRC-montgomery"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "lydia-tagert",
+      "child": "orwin-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-fag-orwin"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "elias-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth"
+      ],
+      "notes": "'Elias Kuhns, son of Jonathan' (Montgomery); cemetery confirms the family."
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "elias-kuhns",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-phillip-kuntz",
+      "child": "jonathan-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns",
+        "SRC-tree"
+      ],
+      "notes": "Find A Grave lists Kuntz as Jonathan's father; geography/churchyard consistent. Contributor-sourced — baptism register still needed to prove."
+    },
+    {
+      "type": "parent-child",
+      "parent": "maria-steininger",
+      "child": "jonathan-kuhns",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-tree"
+      ],
+      "notes": "Unsupported; follows from the unproven Philip link and a contested wife identity."
+    },
+    {
+      "type": "spouse",
+      "a": "jonathan-kuhns",
+      "b": "judith-lichtenwalner",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-montgomery",
+        "SRC-jordanluth"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "robert-kuhns",
+      "b": "jean-miller",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramon-mobley",
+      "child": "ramona-mobley",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "notes": "Obituary names Ramona Kuhns as Ramon's daughter."
+    },
+    {
+      "type": "parent-child",
+      "parent": "martha-osborn",
+      "child": "ramona-mobley",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "irvin-mobley",
+      "child": "ramon-mobley",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "virgal-galbraith",
+      "child": "ramon-mobley",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ramon-obit",
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "ramon-mobley",
+      "b": "martha-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ],
+      "notes": "m. July 3, 1953."
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "irvin-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "irvin-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "irvin-mobley",
+      "b": "virgal-galbraith",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "jacob-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "jacob-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "jacob-mobley",
+      "b": "jennie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "m. 1886."
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "jennie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "jennie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "milton-bottorff",
+      "b": "sarah-wilson",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "m. 1848."
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "jesse-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "jesse-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "johnlewis-mobley",
+      "b": "ruth-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramon-mobley",
+      "child": "david-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "martha-osborn",
+      "child": "david-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramon-mobley",
+      "child": "betsy-wright",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "martha-osborn",
+      "child": "betsy-wright",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramon-mobley",
+      "child": "susan-prosser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "martha-osborn",
+      "child": "susan-prosser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramon-mobley",
+      "child": "ben-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "martha-osborn",
+      "child": "ben-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "susan-prosser",
+      "child": "joey-prosser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramona-mobley",
+      "child": "stephen-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "kevin-kuhns",
+      "child": "stephen-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ramon-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "irvin-mobley",
+      "child": "james-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "virgal-galbraith",
+      "child": "james-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "irvin-mobley",
+      "child": "bobby-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "virgal-galbraith",
+      "child": "bobby-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "irvin-mobley",
+      "child": "gerald-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "virgal-galbraith",
+      "child": "gerald-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "ozella-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "ozella-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "ethel-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "ethel-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "elsie-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "elsie-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "leroy-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "leroy-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "delbert-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "delbert-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mobley",
+      "child": "albert-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-bottorff",
+      "child": "albert-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "johnl-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "johnl-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "jessej-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "jessej-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "elijah-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "elijah-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "williamh-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "williamh-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "phillip-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "phillip-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "daniel-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "daniel-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-mobley",
+      "child": "andrew-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elnora-mcfall",
+      "child": "andrew-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "elizabeth-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "elizabeth-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "maryalmedia-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "maryalmedia-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "lucretia-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "lucretia-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "johnhenry-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "johnhenry-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "mahala-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "mahala-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "sarahc-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "sarahc-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "lewis-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "lewis-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johnlewis-mobley",
+      "child": "reason-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ruth-mobley",
+      "child": "reason-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "simpson-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "simpson-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "mattie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "mattie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "mollie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "mollie-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "johnw-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "johnw-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "jamesh-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "jamesh-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "williamr-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "williamr-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "annab-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "annab-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "milton-bottorff",
+      "child": "charles-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-wilson",
+      "child": "charles-bottorff",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "orwin-kuhns",
+      "child": "howard-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-wisser",
+      "child": "howard-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "orwin-kuhns",
+      "child": "mervin-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-wisser",
+      "child": "mervin-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "orwin-kuhns",
+      "child": "oscar-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-wisser",
+      "child": "oscar-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "orwin-kuhns",
+      "child": "miltono-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-wisser",
+      "child": "miltono-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elias-kuhns",
+      "child": "rosa-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "lydia-tagert",
+      "child": "rosa-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elias-kuhns",
+      "child": "jamesaaron-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "esther-roth",
+      "child": "jamesaaron-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elias-kuhns",
+      "child": "jane-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "esther-roth",
+      "child": "jane-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "maria-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "maria-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "juliana-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "juliana-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "jonas-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "jonas-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "henry1826-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "henry1826-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "annacarolina-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "annacarolina-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "elizaanna-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "elizaanna-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "simon-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "simon-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "catharinea-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "catharinea-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-kuhns",
+      "child": "phaon-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-lichtenwalner",
+      "child": "phaon-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-phillip-kuntz",
+      "child": "catharine-steininger",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "alvin-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "alvin-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "maryj-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "maryj-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "rosam-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "rosam-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "ida-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "ida-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jesse-wisser",
+      "child": "alice-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "malinda-muthhard",
+      "child": "alice-wisser",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "thomas-walter",
+      "child": "allen-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "helen-miller-walter",
+      "child": "allen-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "elias-kuhns",
+      "b": "esther-roth",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Elias's 1st wife; mother of James Aaron & Jane Amanda."
+    },
+    {
+      "type": "parent-child",
+      "parent": "merritt-osborn",
+      "child": "martha-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "hazel-osborn",
+      "child": "martha-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "merritt-osborn",
+      "b": "hazel-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "merritt-osborn",
+      "child": "steven-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "hazel-osborn",
+      "child": "steven-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "merritt-osborn",
+      "child": "david-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "hazel-osborn",
+      "child": "david-osborn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "james-galbraith",
+      "child": "virgal-galbraith",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ada-galbraith",
+      "child": "virgal-galbraith",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "james-galbraith",
+      "b": "ada-galbraith",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "james-galbraith",
+      "child": "kemp-galbraith",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ada-galbraith",
+      "child": "kemp-galbraith",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "rebecca-galbraith",
+      "child": "james-galbraith",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-census"
+      ]
+    }
   ],
   "sources": [
-    { "id": "oral-2026-12-23", "type": "oral testimony", "title": "Family facts from Samuel Kuhns", "citation": "Samuel Kuhns, personal statement, 2026-12-23", "rights": "private" },
-    { "id": "SRC-tree", "type": "user family tree", "title": "Ancestry.com tree screenshot (Sam's)", "localFile": "sources/kuhns-paternal/ancestry-tree-screenshot.jpg", "rights": "private", "notes": "CLAIMS not proof; several errors found (Fagert→Tagert; immigrant bridge; Maria Steininger)." },
-    { "id": "SRC-montgomery", "type": "published genealogy", "title": "Montgomery, Historical & Biographical Annals of Berks County, PA (1909), vol. II, p.1183 — James A. Kuhns bio", "localFile": "sources/kuhns-paternal/montgomery-kuhns-biography.txt", "url": "https://www.pa-roots.com/?p=25104", "repository": "pa-roots.com / pagenweb.org", "rights": "public domain" },
-    { "id": "SRC-jordanluth", "type": "cemetery transcription", "title": "Jordan Lutheran Cemetery, Orefield, Lehigh Co. (interment.net, surnames K)", "localFile": "sources/kuhns-paternal/jordan-lutheran-cemetery-K.html", "url": "https://www.interment.net/data/us/pa/lehigh/jordanluth/luth_k.htm", "rights": "transcription; spot-check vs gravestone photos" },
-    { "id": "SRC-fag-orwin", "type": "gravestone index", "title": "Find A Grave: Orwin Elias Kuhns, memorial 173332391 (+ linked family)", "url": "https://www.findagrave.com/memorial/173332391/orwin-elias-kuhns", "rights": "FindAGrave; view/screenshot in browser, cite only", "notes": "Family-link record for Orwin's parents, spouse, children." },
-    { "id": "SRC-fag-kuhns", "type": "cemetery memorial set", "title": "Find A Grave browser pass, Kuhns paternal spine + Wisser & Walter branches", "localFile": "research/findings-kuhns-browser.md", "url": "https://www.findagrave.com/memorial/79529399/jonathan-kuhns", "rights": "headstone dates reliable; parent-child links contributor-maintained", "notes": "Memorials: Peter 206157503, Orwin 173332391, Anna Wisser 79319788, Elias 79320432, Jonathan 79529399, Judith 79979526, Grace 218617647. Confirms Elias<-Jonathan<-John Phillip Kuntz spine at Jordan Lutheran." },
-    { "id": "SRC-lehigh", "type": "county history", "title": "Roberts et al., History of Lehigh County, PA (1914), vol. II, 'Kuntz Family', pp.759-761", "localFile": "sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf", "url": "https://archive.org/details/historyoflehighc02robe", "pages": "759-761", "repository": "Internet Archive", "rights": "public domain", "notes": "Documents the Henry-Kuntz/Slatington immigrant branch — NOT Sam's Upper Macungie line. Mentions Jonathan & Judith Kuhns only incidentally." },
-    { "id": "SRC-shaub", "type": "published genealogy", "title": "Shaub, Kuhns Genealogy (1910)", "localFile": "sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf", "url": "https://archive.org/details/kuhnsgenealogy00shau", "rights": "public domain", "notes": "Western-PA Kuhns branch; search for any Upper Macungie tie." },
-    { "id": "SRC-tax1863", "type": "tax assessment list", "title": "1863 U.S. IRS assessment list, Upper Macungie Twp., Lehigh Co., PA", "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg", "repository": "NARA M787, RG58; PA District 6 (Lehigh & Montgomery); 1863 annual list, Roll 29", "url": "https://www.familysearch.org/search/collection/2075263", "rights": "public domain (US federal record)" },
-    { "id": "SRC-ramon-obit", "type": "obituary", "title": "Obituary of Ramon L. 'Ray' Mobley, Indianapolis Star, Sep 4 2005", "localFile": "sources/mobley-maternal/ramon-mobley-obituary-2005.txt", "url": "https://www.legacy.com/us/obituaries/indystar/name/ramon-mobley-obituary?id=48697383", "rights": "news obituary; cite, don't republish in full", "notes": "Unlocks the whole maternal Mobley line (Indianapolis/Southport, IN)." },
-    { "id": "SRC-fg-mobley", "type": "cemetery memorial set", "title": "Find A Grave memorials, Mobley/Bottorff family, Crown Hill & Indiana", "localFile": "research/findings-mobley-maternal.md", "url": "https://www.findagrave.com/memorial/45969173/ramon-leroy-mobley", "rights": "headstone dates reliable; parent-child links are contributor-maintained", "notes": "Memorials: Ramon 45969173, Martha 196455677, Irvin 140747201, Virgal 140747268, Jacob 8208569, Jennie 8208576, Jesse 49399328, Elnora 49399407, Milton 33397790, Sarah 42516060. Captures: findagrave-ramon-mobley.png, findagrave-jacob-mobley.png." }
+    {
+      "id": "oral-2026-12-23",
+      "type": "oral testimony",
+      "title": "Family facts from Samuel Kuhns",
+      "citation": "Samuel Kuhns, personal statement, 2026-12-23",
+      "rights": "private"
+    },
+    {
+      "id": "SRC-tree",
+      "type": "user family tree",
+      "title": "Ancestry.com tree screenshot (Sam's)",
+      "localFile": "sources/kuhns-paternal/ancestry-tree-screenshot.jpg",
+      "rights": "private",
+      "notes": "CLAIMS not proof; several errors found (Fagert→Tagert; immigrant bridge; Maria Steininger)."
+    },
+    {
+      "id": "SRC-montgomery",
+      "type": "published genealogy",
+      "title": "Montgomery, Historical & Biographical Annals of Berks County, PA (1909), vol. II, p.1183 — James A. Kuhns bio",
+      "localFile": "sources/kuhns-paternal/montgomery-kuhns-biography.txt",
+      "url": "https://www.pa-roots.com/?p=25104",
+      "repository": "pa-roots.com / pagenweb.org",
+      "rights": "public domain"
+    },
+    {
+      "id": "SRC-jordanluth",
+      "type": "cemetery transcription",
+      "title": "Jordan Lutheran Cemetery, Orefield, Lehigh Co. (interment.net, surnames K)",
+      "localFile": "sources/kuhns-paternal/jordan-lutheran-cemetery-K.html",
+      "url": "https://www.interment.net/data/us/pa/lehigh/jordanluth/luth_k.htm",
+      "rights": "transcription; spot-check vs gravestone photos"
+    },
+    {
+      "id": "SRC-fag-orwin",
+      "type": "gravestone index",
+      "title": "Find A Grave: Orwin Elias Kuhns, memorial 173332391 (+ linked family)",
+      "url": "https://www.findagrave.com/memorial/173332391/orwin-elias-kuhns",
+      "rights": "FindAGrave; view/screenshot in browser, cite only",
+      "notes": "Family-link record for Orwin's parents, spouse, children."
+    },
+    {
+      "id": "SRC-fag-kuhns",
+      "type": "cemetery memorial set",
+      "title": "Find A Grave browser pass, Kuhns paternal spine + Wisser & Walter branches",
+      "localFile": "research/findings-kuhns-browser.md",
+      "url": "https://www.findagrave.com/memorial/79529399/jonathan-kuhns",
+      "rights": "headstone dates reliable; parent-child links contributor-maintained",
+      "notes": "Memorials: Peter 206157503, Orwin 173332391, Anna Wisser 79319788, Elias 79320432, Jonathan 79529399, Judith 79979526, Grace 218617647. Confirms Elias<-Jonathan<-John Phillip Kuntz spine at Jordan Lutheran."
+    },
+    {
+      "id": "SRC-lehigh",
+      "type": "county history",
+      "title": "Roberts et al., History of Lehigh County, PA (1914), vol. II, 'Kuntz Family', pp.759-761",
+      "localFile": "sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf",
+      "url": "https://archive.org/details/historyoflehighc02robe",
+      "pages": "759-761",
+      "repository": "Internet Archive",
+      "rights": "public domain",
+      "notes": "Documents the Henry-Kuntz/Slatington immigrant branch — NOT Sam's Upper Macungie line. Mentions Jonathan & Judith Kuhns only incidentally."
+    },
+    {
+      "id": "SRC-shaub",
+      "type": "published genealogy",
+      "title": "Shaub, Kuhns Genealogy (1910)",
+      "localFile": "sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf",
+      "url": "https://archive.org/details/kuhnsgenealogy00shau",
+      "rights": "public domain",
+      "notes": "Western-PA Kuhns branch; search for any Upper Macungie tie."
+    },
+    {
+      "id": "SRC-tax1863",
+      "type": "tax assessment list",
+      "title": "1863 U.S. IRS assessment list, Upper Macungie Twp., Lehigh Co., PA",
+      "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",
+      "repository": "NARA M787, RG58; PA District 6 (Lehigh & Montgomery); 1863 annual list, Roll 29",
+      "url": "https://www.familysearch.org/search/collection/2075263",
+      "rights": "public domain (US federal record)"
+    },
+    {
+      "id": "SRC-ramon-obit",
+      "type": "obituary",
+      "title": "Obituary of Ramon L. 'Ray' Mobley, Indianapolis Star, Sep 4 2005",
+      "localFile": "sources/mobley-maternal/ramon-mobley-obituary-2005.txt",
+      "url": "https://www.legacy.com/us/obituaries/indystar/name/ramon-mobley-obituary?id=48697383",
+      "rights": "news obituary; cite, don't republish in full",
+      "notes": "Unlocks the whole maternal Mobley line (Indianapolis/Southport, IN)."
+    },
+    {
+      "id": "SRC-fg-mobley",
+      "type": "cemetery memorial set",
+      "title": "Find A Grave memorials, Mobley/Bottorff family, Crown Hill & Indiana",
+      "localFile": "research/findings-mobley-maternal.md",
+      "url": "https://www.findagrave.com/memorial/45969173/ramon-leroy-mobley",
+      "rights": "headstone dates reliable; parent-child links are contributor-maintained",
+      "notes": "Memorials: Ramon 45969173, Martha 196455677, Irvin 140747201, Virgal 140747268, Jacob 8208569, Jennie 8208576, Jesse 49399328, Elnora 49399407, Milton 33397790, Sarah 42516060. Captures: findagrave-ramon-mobley.png, findagrave-jacob-mobley.png."
+    },
+    {
+      "id": "SRC-census",
+      "type": "federal census",
+      "title": "U.S. Federal Census (via Ancestry paid account)",
+      "repository": "NARA / Ancestry.com",
+      "rights": "index + image; primary record",
+      "localFile": "research/findings-census-ancestry.md",
+      "notes": "1940 census (Southport, Marion, IN) = Merritt & Hazel Osborn household; 1910 census (Clay, Decatur, IN) = James T. & Ada Galbraith household; 1880 census (Hendricks, IN) = Rebecca Galbraith household."
+    }
   ]
 }

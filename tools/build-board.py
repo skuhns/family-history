@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+"""Regenerate the board's P / LINKS / SPOUSES / PSRC data blocks from data/tree.json.
+Leaves SRC (inlaid document tiles), DSRC, and all layout/render code untouched.
+Run after editing tree.json:  python3 -I tools/build-board.py
+"""
+import json, re, os
+ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+tree=json.load(open(os.path.join(ROOT,"data","tree.json")))
+html_path=os.path.join(ROOT,"board","index.html")
+html=open(html_path).read()
+J=json.dumps  # JSON strings are valid JS strings
+
+def person_js(p):
+    parts=[f'name:{J(p["name"])}', f'sex:{J(p.get("sex","?"))}']
+    b=(p.get("birth") or {}).get("date"); d=(p.get("death") or {}).get("date")
+    if b: parts.append(f'birth:{J(b)}')
+    if d: parts.append(f'death:{J(d)}')
+    bp=(p.get("birth") or {}).get("place"); dp=(p.get("death") or {}).get("place")
+    place = f"{bp} → {dp}" if bp and dp and bp!=dp else (bp or dp)
+    if place: parts.append(f'place:{J(place)}')
+    lv=p.get("living")
+    if lv is True or lv=="likely": parts.append('living:"y"')
+    elif lv=="unknown": parts.append('living:"?"')
+    if p.get("collateral"): parts.append('collateral:true')
+    if p.get("notes"): parts.append(f'notes:{J(p["notes"])}')
+    return f'  {J(p["id"])}:{{{",".join(parts)}}}'
+
+P="const P={\n" + ",\n".join(person_js(p) for p in tree["persons"]) + "\n};"
+
+links=[r for r in tree["relationships"] if r["type"]=="parent-child"]
+L="const LINKS=[\n" + ",\n".join(f'  [{J(r["parent"])},{J(r["child"])},{J(r["evidence"])}]' for r in links) + "\n];"
+
+sp=[r for r in tree["relationships"] if r["type"]=="spouse"]
+S="const SPOUSES=[" + ",".join(f'[{J(r["a"])},{J(r["b"])}]' for r in sp) + "];"
+
+def srcs(p):
+    out=[]
+    for s in p.get("sourceRefs",[]):
+        out.append("oral" if s.startswith("oral") else s)
+    return out
+psrc_items=[f'{J(p["id"])}:{J(srcs(p))}' for p in tree["persons"] if p.get("sourceRefs")]
+PS="const PSRC={" + ",".join(psrc_items).replace('"oral"','"oral"') + "};"
+
+html=re.sub(r"const P=\{.*?\n\};", lambda m: P, html, count=1, flags=re.S)
+# LINKS block, then inject SPOUSES right after it
+html=re.sub(r"const LINKS=\[.*?\n\];", lambda m: L+"\n"+S, html, count=1, flags=re.S)
+html=re.sub(r"const PSRC=\{.*?\};", lambda m: PS, html, count=1, flags=re.S)
+open(html_path,"w").write(html)
+print(f"board rebuilt: {len(tree['persons'])} persons, {len(links)} parent-child links, {len(sp)} spouses")

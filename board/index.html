@@ -34,6 +34,18 @@
   .node.living .nm::after{content:" ●";color:var(--likely);font-size:9px;vertical-align:middle}
   .node.center.living .nm::after{color:#9ac1ea}
   .node.dim{opacity:.18}
+  /* collateral relatives (siblings/cousins) — hidden until toggled */
+  .node.coll{display:none;opacity:.82}
+  .node.coll .nm{font-weight:500}
+  body.show-coll .node.coll{display:block}
+  svg .coll-link{display:none}
+  body.show-coll svg .coll-link{display:inline}
+  #relbtn{margin-top:9px;margin-left:6px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);
+    background:#fffdf8;color:var(--ink);font-family:-apple-system,sans-serif;font-size:12px;cursor:pointer;vertical-align:top}
+  #relbtn.on{background:var(--likely);color:#fff;border-color:var(--likely)}
+  .relrow{font-size:12.5px;line-height:1.6;font-family:-apple-system,sans-serif}
+  .relrow a{cursor:pointer;color:#3f7fc4}
+  .relrow .dim{color:#a39a88;font-size:11px}
   /* source document tile */
   .doc{position:absolute;width:176px;background:#fffdf8;border:1px solid var(--line);
     border-radius:8px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(60,50,30,.18);transition:transform .1s}
@@ -82,7 +94,7 @@
 <div id="hud">
   <h1>Kuhns &amp; Mobley — family tree</h1>
   <p>You are on the left; each column is a generation further back. Drag to pan, scroll to zoom. Framed records are the actual sources — zoom in to read them.</p>
-  <input id="search" placeholder="Search a name…">
+  <input id="search" placeholder="Search a name…"><button id="relbtn">+ show relatives</button>
 </div>
 <div id="zoom"><button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button></div>
 <div id="legend">
@@ -100,55 +112,272 @@
 
 <script>
 const P={
-  "sam-kuhns":{name:"Samuel Kuhns",sex:"M",birth:"1996",place:"West Lafayette, IN",living:true,notes:"Context anchor — the story is told from the ancestors' side, not his."},
-  "kevin-kuhns":{name:"Kevin Robert Kuhns",sex:"M",place:"Pennsylvania",living:"y",notes:"Sam's father. Siblings: Timothy Edwin, Douglas Allen."},
-  "robert-kuhns":{name:"Robert Frank Kuhns",sex:"M",birth:"1935",place:"Pennsylvania",living:true,notes:"Paternal grandfather."},
-  "jean-miller":{name:"Jean Fay Miller",sex:"F",living:"?",notes:"Paternal grandmother (maiden: Miller)."},
-  "peter-kuhns":{name:"Peter Frank Kuhns",sex:"M",birth:"Jun 28, 1908",death:"1997",place:"Chapman, Northampton Co. → Coudersport, Potter Co., PA",notes:"Son of Orwin & Anna. Bur. Jordan Lutheran Cem., Orefield. Find A Grave #206157503."},
-  "grace-walter":{name:"Grace Sarah Walter",sex:"F",birth:"Mar 20, 1915",death:"2004",notes:"VERIFIED via Find A Grave (#218617647) as 'Grace S. Kuhns', dau. of Thomas Shearman Walter. Bur. Zions Lutheran, Old Zionsville. Marriage to Peter is family-sourced."},
-  "orwin-kuhns":{name:"Orwin Elias Kuhns",sex:"M",birth:"Nov 28, 1868",death:"1940",place:"Lehigh County, PA",notes:"Bur. Jordan Lutheran Cem., Orefield. FG #173332391. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.)"},
-  "anna-wisser":{name:"Anna Maria M. Wisser",sex:"F",birth:"Apr 14, 1871",death:"1951",place:"North Whitehall Twp. → Allentown, Lehigh Co.",notes:"Orwin's wife; Peter's mother. Dau. of Jesse & Malinda Wisser. Bur. Jordan Lutheran. FG #79319788."},
+  "sam-kuhns":{name:"Samuel Kuhns",sex:"M",birth:"1996",place:"West Lafayette, Indiana",living:"y"},
+  "kevin-kuhns":{name:"Kevin Robert Kuhns",sex:"M",place:"Pennsylvania",living:"y",notes:"Sam's father. Siblings (per tree): Timothy Edwin, Douglas Allen."},
+  "robert-kuhns":{name:"Robert Frank Kuhns",sex:"M",birth:"1935",place:"Pennsylvania",living:"y",notes:"Sam's paternal grandfather."},
+  "jean-miller":{name:"Jean Fay Miller",sex:"F",living:"?",notes:"Sam's paternal grandmother (maiden: Miller)."},
+  "peter-kuhns":{name:"Peter Frank Kuhns",sex:"M",birth:"1908-06-28",death:"1997-08-20",place:"Chapman, Northampton Co., PA \u2192 Coudersport, Potter Co., PA",notes:"Son of Orwin & Anna. Bur. Jordan Lutheran Cem., Orefield. FG #206157503."},
+  "grace-walter":{name:"Grace Sarah Walter",sex:"F",birth:"1915-03-20",death:"2004-07-11",notes:"VERIFIED via Find A Grave (#218617647) as 'Grace S. Kuhns', dau. of Thomas Shearman Walter. Bur. Zions Evangelical Lutheran Cem., Old Zionsville, Lehigh Co. Her marriage to Peter is family-sourced (FG links no spouse)."},
+  "orwin-kuhns":{name:"Orwin Elias Kuhns",sex:"M",birth:"1868-11-28",death:"1940-12-01",place:"Lehigh County, PA",notes:"Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.)"},
+  "anna-wisser":{name:"Anna Maria M. Wisser",sex:"F",birth:"1871-04-14",death:"1951-01-18",place:"North Whitehall Twp., Lehigh Co., PA \u2192 Allentown, PA",notes:"Orwin's wife; Peter's mother. Dau. of Jesse & Malinda Wisser. Bur. Jordan Lutheran. FG #79319788."},
   "jesse-wisser":{name:"Jesse Wisser",sex:"M",birth:"1829",death:"1911",notes:"Anna Wisser's father."},
-  "malinda-muthhard":{name:"Malinda (Muthhard) Wisser",sex:"F",birth:"1833",death:"1904",notes:"Anna Wisser's mother; maiden Muthhard."},
-  "thomas-walter":{name:"Thomas Shearman Walter",sex:"M",birth:"1880",death:"1937",notes:"Grace's father. FG via #218617647."},
+  "malinda-muthhard":{name:"Malinda (Muthhard) Wisser",sex:"F",birth:"1833",death:"1904",notes:"Anna Wisser's mother; maiden Muthhard/Muthard."},
+  "thomas-walter":{name:"Thomas Shearman Walter",sex:"M",birth:"1880",death:"1937",notes:"Grace's father."},
   "helen-miller-walter":{name:"Helen May (Miller) Walter",sex:"F",birth:"1888",death:"1918",notes:"Grace's mother; maiden Miller. Died 1918 when Grace was 3."},
-  "elias-kuhns":{name:"Elias Kuhns",sex:"M",birth:"Jan 12, 1829",death:"1912",place:"Upper Macungie, Lehigh Co.",notes:"Son of Jonathan. Shoemaker, then farmed his father's 122-acre Upper Macungie farm. Member, Jordan Lutheran. m1 Hettie Roth; m2 Lydia Tagert."},
-  "lydia-tagert":{name:"Lydia Tagert",sex:"F",birth:"1835",death:"1925",notes:"Maiden name Tagert/Taggert — CORRECTED from the tree's 'Fagert'. Orwin's mother."},
-  "jonathan-kuhns":{name:"Jonathan Kuhns",sex:"M",birth:"1795",death:"Jun 26, 1881",place:"Fogelsville → Upper Macungie, Lehigh Co.",notes:"Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. 14 children incl. Elias. Find A Grave lists father John Phillip Kuntz (likely); no mother listed. ('George' middle name unsupported.) Taxed here in 1863 (income $46)."},
-  "judith-lichtenwalner":{name:"Judith Lichtenwalner",sex:"F",birth:"1801",death:"1876",notes:"Wife of Jonathan Kuhns; bur. Jordan Lutheran. Resolves the old '[Lichtenwalter?]' card."},
-  "john-phillip-kuntz":{name:"John Phillip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"Find A Grave links him as Jonathan's father (consistent Fogelsville/Jordan Lutheran) — so LIKELY, but still contributor-sourced; baptism register would settle it. The tree's onward chain to the 1692 immigrant stays UNSUPPORTED (wrong Philip — the documented one, b.1747, moved to western PA)."},
-  "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765?",death:"1836?",notes:"Claimed wife of Philip Kuntz — UNSUPPORTED & contradicted (cemetery names Philip's wife 'Eva'). Unverified tree claim only."},
-  "ramona-mobley":{name:"Ramona (Mobley) Kuhns",sex:"F",living:"y",notes:"Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'."},
-  "ramon-mobley":{name:"Ramon L. \"Ray\" Mobley",sex:"M",birth:"Dec 15, 1928",death:"2005",place:"Southport / Indianapolis, IN",notes:"Sam's maternal grandfather. Army vet; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Entombed Crown Hill Cemetery."},
-  "martha-osborn":{name:"Martha (Osborn) Mobley",sex:"F",birth:"1932",death:"2011",notes:"Sam's maternal grandmother; maiden Osborn, of Indianapolis; 'Omi'. m. Ramon July 3, 1953. Parents not yet identified."},
-  "irvin-mobley":{name:"Irvin Eugene Mobley",sex:"M",birth:"1898",death:"1976",place:"Indiana",notes:"Ramon's father. Find A Grave #140747201."},
-  "virgal-galbraith":{name:"Virgal E. (Galbraith) Mobley",sex:"F",birth:"1900",death:"1973",notes:"Ramon's mother (obituary's 'Virgil' = Virgal); maiden Galbraith. Parents not yet identified."},
+  "elias-kuhns":{name:"Elias Kuhns",sex:"M",birth:"1829-01-12",death:"1912",place:"Upper Macungie Twp., Lehigh Co., PA",notes:"Son of Jonathan. Shoemaker then farmer; bought his father's 122-acre Upper Macungie farm. Member, Jordan Lutheran. m1 Hettie Roth; m2 Lydia Tagert (Orwin's mother)."},
+  "lydia-tagert":{name:"Lydia Tagert",sex:"F",birth:"1835",death:"1925",notes:"Maiden name Tagert/Taggert (CORRECTED from tree's 'Fagert'). Likely sister of James B. Tagert (1832\u20131911)."},
+  "jonathan-kuhns":{name:"Jonathan Kuhns",sex:"M",birth:"1795",death:"1881-06-26",place:"Fogelsville, Lehigh Co., PA \u2192 Upper Macungie Twp., Lehigh Co., PA",notes:"Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. m. Judith Lichtenwalner; 14 children incl. Elias. Tree's middle name 'George' unsupported. Appears (income $46) in the 1863 tax list. FindAGrave lists father John Phillip Kuntz (likely); no mother listed."},
+  "judith-lichtenwalner":{name:"Judith Lichtenwalner",sex:"F",birth:"1801-04-02",death:"1876-01-25",notes:"Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card)."},
+  "john-phillip-kuntz":{name:"John Phillip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran \u2014 so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA)."},
+  "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765?",death:"1836?",notes:"Claimed wife of Philip Kuntz \u2014 UNSUPPORTED and contradicted: the cemetery names Philip's wife as 'Eva' (1788\u20131854). Retained only as an unverified tree claim."},
+  "ramona-mobley":{name:"Ramona (Mobley) Kuhns",sex:"F",living:"y",notes:"Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley."},
+  "ramon-mobley":{name:"Ramon L. \"Ray\" Mobley",sex:"M",birth:"1928-12-15",death:"2005-09-02",place:"Southport (Indianapolis), Indiana \u2192 Indianapolis, Indiana",notes:"Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery."},
+  "martha-osborn":{name:"Martha (Osborn) Mobley",sex:"F",birth:"1932",death:"2011",notes:"Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified."},
+  "irvin-mobley":{name:"Irvin Eugene Mobley",sex:"M",birth:"1898",death:"1976",place:"Indiana",notes:"Ramon's father. Southport/Indianapolis. Find A Grave #140747201."},
+  "virgal-galbraith":{name:"Virgal E. (Galbraith) Mobley",sex:"F",birth:"1900",death:"1973",notes:"Ramon's mother (obituary's 'Virgil' = Virgal); maiden name Galbraith. Parents not yet identified. FG #140747268."},
   "jacob-mobley":{name:"Jacob A. Mobley",sex:"M",birth:"1865",death:"1929",notes:"Irvin's father. m. Jennie Bottorff 1886. FG #8208569."},
-  "jennie-bottorff":{name:"Jennie Florence (Bottorff) Mobley",sex:"F",birth:"1867",death:"1944",notes:"Irvin's mother; maiden Bottorff. FG #8208576."},
+  "jennie-bottorff":{name:"Jennie Florence (Bottorff) Mobley",sex:"F",birth:"1867",death:"1944",notes:"Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576."},
   "jesse-mobley":{name:"Jesse Ralph Mobley",sex:"M",birth:"1818",death:"1895",notes:"Jacob's father. FG #49399328."},
   "elnora-mcfall":{name:"Elnora \"Nellie\" (McFall) Mobley",sex:"F",birth:"1823",death:"1898",notes:"Jacob's mother; maiden McFall. FG #49399407."},
-  "milton-bottorff":{name:"Sgt Milton Smyser Bottorff",sex:"M",birth:"1826",death:"1926",notes:"Jennie's father; lived ~100 yrs. m. Sarah Wilson 1848. FG #33397790."},
+  "milton-bottorff":{name:"Sgt Milton Smyser Bottorff",sex:"M",birth:"1826",death:"1926",notes:"Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790."},
   "sarah-wilson":{name:"Sarah Ann (Wilson) Bottorff",sex:"F",birth:"1829",death:"1915",notes:"Jennie's mother; maiden Wilson. FG #42516060."},
-  "johnlewis-mobley":{name:"John Lewis Mobley",sex:"M",birth:"1790",death:"1842",notes:"Jesse Ralph's father; deepest Mobley ancestor found. Southern-origin surname migrated into Indiana."},
-  "ruth-mobley":{name:"Ruth (Elder?) Mobley",sex:"F",birth:"1796",death:"1883",notes:"Jesse Ralph's mother; maiden name uncertain ('Ruth Davage Elder')."}
+  "johnlewis-mobley":{name:"John Lewis Mobley",sex:"M",birth:"1790",death:"1842",notes:"Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana."},
+  "ruth-mobley":{name:"Ruth (Elder?) Mobley",sex:"F",birth:"1796",death:"1883",notes:"Jesse Ralph's mother; FG name 'Ruth Davage Elder' \u2014 maiden name uncertain."},
+  "david-mobley":{name:"David Mobley",sex:"M",living:"y",collateral:true},
+  "betsy-wright":{name:"Betsy (Mobley) Wright",sex:"F",living:"y",collateral:true},
+  "susan-prosser":{name:"Susan (Mobley) Prosser",sex:"F",living:"y",collateral:true},
+  "ben-mobley":{name:"Ben Mobley",sex:"M",living:"y",collateral:true},
+  "joey-prosser":{name:"Joey Prosser",sex:"M",collateral:true},
+  "stephen-kuhns":{name:"Stephen Kuhns",sex:"M",collateral:true},
+  "james-mobley":{name:"James Irvin \"Jimmy\" Mobley",sex:"M",birth:"1922",death:"2007",collateral:true},
+  "bobby-mobley":{name:"Robert E. \"Bobby\" Mobley",sex:"M",birth:"1923",death:"2023",collateral:true},
+  "gerald-mobley":{name:"Gerald Dean \"Red\" Mobley",sex:"M",birth:"1926",death:"1995",collateral:true},
+  "ozella-mobley":{name:"Ozella Pearl (Mobley) Simmonds",sex:"F",birth:"1887",death:"1973",collateral:true},
+  "ethel-mobley":{name:"Ethel Mae (Mobley) Harmeyer",sex:"F",birth:"1889",death:"1966",collateral:true},
+  "elsie-mobley":{name:"Elsie Fern (Mobley) Gilliland",sex:"F",birth:"1891",death:"1975",collateral:true},
+  "leroy-mobley":{name:"Sgt Leroy \"Roy\" Mobley",sex:"M",birth:"1893",death:"1963",collateral:true},
+  "delbert-mobley":{name:"Delbert Ray \"Jack\" Mobley",sex:"M",birth:"1896",death:"1978",collateral:true},
+  "albert-mobley":{name:"Albert Earl Mobley",sex:"M",birth:"1899",death:"1981",collateral:true},
+  "johnl-mobley":{name:"John L. Mobley",sex:"M",birth:"1837",death:"1863",collateral:true},
+  "jessej-mobley":{name:"Jesse James Mobley",sex:"M",birth:"1841",death:"1863",collateral:true},
+  "elijah-mobley":{name:"Elijah B. Mobley",sex:"M",birth:"1843",death:"1929",collateral:true},
+  "williamh-mobley":{name:"William H. Mobley",sex:"M",birth:"1845",death:"1847",collateral:true},
+  "phillip-mobley":{name:"Phillip Mobley",sex:"M",birth:"1852",death:"1875",collateral:true},
+  "daniel-mobley":{name:"Daniel L. Mobley",sex:"M",birth:"1855",death:"1922",collateral:true},
+  "andrew-mobley":{name:"Andrew Jackson \"Andy\" Mobley",sex:"M",birth:"1861",death:"1928",collateral:true},
+  "elizabeth-mobley":{name:"Elizabeth Ann (Mobley) Dunn",sex:"F",birth:"1815",death:"1907",collateral:true},
+  "maryalmedia-mobley":{name:"Mary Almedia (Mobley) Taylor",sex:"F",birth:"1820",death:"1892",collateral:true},
+  "lucretia-mobley":{name:"Lucretia (Mobley) Lee",sex:"F",birth:"1821",death:"1857",collateral:true},
+  "johnhenry-mobley":{name:"John Henry Mobley",sex:"M",birth:"1823",death:"1897",collateral:true},
+  "mahala-mobley":{name:"Mahala (Mobley) Fix",sex:"F",birth:"1826",death:"1912",collateral:true},
+  "sarahc-mobley":{name:"Sarah Catherine (Mobley) Flora",sex:"F",birth:"1828",death:"1909",collateral:true},
+  "lewis-mobley":{name:"Lewis Mobley",sex:"M",birth:"1830",death:"1902",collateral:true},
+  "reason-mobley":{name:"Reason D. Mobley",sex:"M",birth:"1831",death:"1903",collateral:true},
+  "simpson-bottorff":{name:"Simpson Alexander Bottorff",sex:"M",birth:"1849",death:"1918",collateral:true},
+  "mattie-bottorff":{name:"Mattie (Bottorff) Williams",sex:"F",birth:"1852",death:"1918",collateral:true},
+  "mollie-bottorff":{name:"Mary Frances \"Mollie\" (Bottorff) Colvin",sex:"F",birth:"1854",death:"1897",collateral:true},
+  "johnw-bottorff":{name:"John Wesley Bottorff",sex:"M",birth:"1856",death:"1951",collateral:true},
+  "jamesh-bottorff":{name:"James H. Bottorff",sex:"M",birth:"1859",death:"1952",collateral:true},
+  "williamr-bottorff":{name:"William Riley Bottorff",sex:"M",birth:"1861",death:"1942",collateral:true},
+  "annab-bottorff":{name:"Anna B. (Bottorff) White",sex:"F",birth:"1865",death:"1954",collateral:true},
+  "charles-bottorff":{name:"Charles P. Bottorff",sex:"M",birth:"1870",death:"1902",collateral:true},
+  "howard-kuhns":{name:"Howard J. Kuhns",sex:"M",birth:"1892",death:"1969",collateral:true},
+  "mervin-kuhns":{name:"Mervin E. Kuhns",sex:"M",birth:"1895",death:"1985",collateral:true},
+  "oscar-kuhns":{name:"Oscar Phaon Kuhns",sex:"M",birth:"1899",death:"1962",collateral:true},
+  "miltono-kuhns":{name:"Milton Orwin Kuhns",sex:"M",collateral:true},
+  "rosa-kuhns":{name:"Rose L. \"Rosa\" (Kuhns) Lorish",sex:"F",birth:"1870",death:"1940",collateral:true},
+  "esther-roth":{name:"Esther \"Hetti\" (Roth) Kuhns",sex:"F",birth:"1832",death:"1863",collateral:true},
+  "jamesaaron-kuhns":{name:"James Aaron Kuhns",sex:"M",birth:"1861",death:"1944",collateral:true},
+  "jane-kuhns":{name:"Jane Amanda (Kuhns) Schneck",sex:"F",birth:"1863",death:"1945",collateral:true},
+  "maria-kuhns":{name:"Maria \"Polly\" (Kuhns) Rauch",sex:"F",birth:"1820",death:"1891",collateral:true},
+  "juliana-kuhns":{name:"Juliana (Kuhns) Fetterman",sex:"F",birth:"1823",death:"1908",collateral:true},
+  "jonas-kuhns":{name:"Jonas Kuhns",sex:"M",birth:"1824",death:"1910",collateral:true},
+  "henry1826-kuhns":{name:"Henry Kuhns",sex:"M",birth:"1826",death:"1851",collateral:true},
+  "annacarolina-kuhns":{name:"Anna Carolina (Kuhns) Fegely",sex:"F",birth:"1830",death:"1912",collateral:true},
+  "elizaanna-kuhns":{name:"Eliza Anna (Kuhns) Fryman",sex:"F",birth:"1835",death:"1917",collateral:true},
+  "simon-kuhns":{name:"Simon Kuhns",sex:"M",birth:"1837",death:"1905",collateral:true},
+  "catharinea-kuhns":{name:"Catharine A. (Kuhns) Seiple",sex:"F",birth:"1839",death:"1923",collateral:true},
+  "phaon-kuhns":{name:"Phaon Kuhns",sex:"M",birth:"1840",death:"1921",collateral:true},
+  "catharine-steininger":{name:"Catharine (Kuhns) Steininger",sex:"F",birth:"1800",death:"1874",collateral:true},
+  "alvin-wisser":{name:"Alvin F. Wisser",sex:"M",birth:"1855",death:"1931",collateral:true},
+  "maryj-wisser":{name:"Mary J. (Wisser) Seip",sex:"F",birth:"1855",death:"1927",collateral:true},
+  "rosam-wisser":{name:"Rosa M. (Wisser) Ritter",sex:"F",birth:"1858",death:"1930",collateral:true},
+  "ida-wisser":{name:"Ida E. (Wisser) Sperling",sex:"F",birth:"1863",death:"1937",collateral:true},
+  "alice-wisser":{name:"Alice M. (Wisser) Kline",sex:"F",birth:"1865",death:"1931",collateral:true},
+  "allen-walter":{name:"Allen C. Walter",sex:"M",birth:"1913",death:"1995",collateral:true},
+  "merritt-osborn":{name:"Merritt S. Osborn",sex:"M",birth:"abt 1898",place:"Kansas",notes:"Martha's father. 1940 census: head of household, Southport, Marion Co., IN."},
+  "hazel-osborn":{name:"Hazel E. Osborn",sex:"F",birth:"abt 1896",notes:"Martha's mother. 1940 census. Maiden name not yet found."},
+  "steven-osborn":{name:"Steven W. Osborn",sex:"M",birth:"abt 1930",collateral:true,notes:"Martha's brother (1940 census)."},
+  "david-osborn":{name:"David B. Osborn",sex:"M",birth:"abt 1932",collateral:true,notes:"Martha's twin brother (both age 8 in 1940). Died in high school (per her obituary)."},
+  "james-galbraith":{name:"James T. Galbraith",sex:"M",birth:"abt 1876",place:"Indiana",notes:"Virgal's father. 1910 census: head of household, Clay Twp., Decatur Co., IN."},
+  "ada-galbraith":{name:"Ada Galbraith",sex:"F",birth:"abt 1882",notes:"Virgal's mother. 1910 census. Maiden name not yet found."},
+  "kemp-galbraith":{name:"Kemp Galbraith",sex:"M",birth:"abt 1904",collateral:true,notes:"Virgal's brother (1910 census)."},
+  "rebecca-galbraith":{name:"Rebecca Galbraith",sex:"F",birth:"abt 1835",notes:"James T. Galbraith's mother; a widow heading the household in the 1880 census (Hendricks Co., IN). His father had died by 1880."}
 };
 const LINKS=[
-  ["kevin-kuhns","sam-kuhns","likely"],["ramona-mobley","sam-kuhns","likely"],
-  ["robert-kuhns","kevin-kuhns","likely"],["jean-miller","kevin-kuhns","likely"],
-  ["peter-kuhns","robert-kuhns","likely"],["grace-walter","robert-kuhns","likely"],
-  ["orwin-kuhns","peter-kuhns","proven"],["anna-wisser","peter-kuhns","proven"],
-  ["jesse-wisser","anna-wisser","likely"],["malinda-muthhard","anna-wisser","likely"],
-  ["thomas-walter","grace-walter","likely"],["helen-miller-walter","grace-walter","likely"],
-  ["elias-kuhns","orwin-kuhns","proven"],["lydia-tagert","orwin-kuhns","proven"],
-  ["jonathan-kuhns","elias-kuhns","proven"],["judith-lichtenwalner","elias-kuhns","proven"],
-  ["john-phillip-kuntz","jonathan-kuhns","likely"],["maria-steininger","jonathan-kuhns","weak"],
-  ["ramon-mobley","ramona-mobley","proven"],["martha-osborn","ramona-mobley","proven"],
-  ["irvin-mobley","ramon-mobley","proven"],["virgal-galbraith","ramon-mobley","proven"],
-  ["jacob-mobley","irvin-mobley","likely"],["jennie-bottorff","irvin-mobley","likely"],
-  ["jesse-mobley","jacob-mobley","likely"],["elnora-mcfall","jacob-mobley","likely"],
-  ["milton-bottorff","jennie-bottorff","likely"],["sarah-wilson","jennie-bottorff","likely"],
-  ["johnlewis-mobley","jesse-mobley","likely"],["ruth-mobley","jesse-mobley","likely"]
+  ["kevin-kuhns","sam-kuhns","likely"],
+  ["ramona-mobley","sam-kuhns","likely"],
+  ["robert-kuhns","kevin-kuhns","likely"],
+  ["jean-miller","kevin-kuhns","likely"],
+  ["peter-kuhns","robert-kuhns","likely"],
+  ["grace-walter","robert-kuhns","likely"],
+  ["orwin-kuhns","peter-kuhns","proven"],
+  ["anna-wisser","peter-kuhns","proven"],
+  ["jesse-wisser","anna-wisser","likely"],
+  ["malinda-muthhard","anna-wisser","likely"],
+  ["thomas-walter","grace-walter","likely"],
+  ["helen-miller-walter","grace-walter","likely"],
+  ["elias-kuhns","orwin-kuhns","proven"],
+  ["lydia-tagert","orwin-kuhns","proven"],
+  ["jonathan-kuhns","elias-kuhns","proven"],
+  ["judith-lichtenwalner","elias-kuhns","proven"],
+  ["john-phillip-kuntz","jonathan-kuhns","likely"],
+  ["maria-steininger","jonathan-kuhns","weak"],
+  ["ramon-mobley","ramona-mobley","proven"],
+  ["martha-osborn","ramona-mobley","proven"],
+  ["irvin-mobley","ramon-mobley","proven"],
+  ["virgal-galbraith","ramon-mobley","proven"],
+  ["jacob-mobley","irvin-mobley","likely"],
+  ["jennie-bottorff","irvin-mobley","likely"],
+  ["jesse-mobley","jacob-mobley","likely"],
+  ["elnora-mcfall","jacob-mobley","likely"],
+  ["milton-bottorff","jennie-bottorff","likely"],
+  ["sarah-wilson","jennie-bottorff","likely"],
+  ["johnlewis-mobley","jesse-mobley","likely"],
+  ["ruth-mobley","jesse-mobley","likely"],
+  ["ramon-mobley","david-mobley","likely"],
+  ["martha-osborn","david-mobley","likely"],
+  ["ramon-mobley","betsy-wright","likely"],
+  ["martha-osborn","betsy-wright","likely"],
+  ["ramon-mobley","susan-prosser","likely"],
+  ["martha-osborn","susan-prosser","likely"],
+  ["ramon-mobley","ben-mobley","likely"],
+  ["martha-osborn","ben-mobley","likely"],
+  ["susan-prosser","joey-prosser","likely"],
+  ["ramona-mobley","stephen-kuhns","likely"],
+  ["kevin-kuhns","stephen-kuhns","likely"],
+  ["irvin-mobley","james-mobley","likely"],
+  ["virgal-galbraith","james-mobley","likely"],
+  ["irvin-mobley","bobby-mobley","likely"],
+  ["virgal-galbraith","bobby-mobley","likely"],
+  ["irvin-mobley","gerald-mobley","likely"],
+  ["virgal-galbraith","gerald-mobley","likely"],
+  ["jacob-mobley","ozella-mobley","likely"],
+  ["jennie-bottorff","ozella-mobley","likely"],
+  ["jacob-mobley","ethel-mobley","likely"],
+  ["jennie-bottorff","ethel-mobley","likely"],
+  ["jacob-mobley","elsie-mobley","likely"],
+  ["jennie-bottorff","elsie-mobley","likely"],
+  ["jacob-mobley","leroy-mobley","likely"],
+  ["jennie-bottorff","leroy-mobley","likely"],
+  ["jacob-mobley","delbert-mobley","likely"],
+  ["jennie-bottorff","delbert-mobley","likely"],
+  ["jacob-mobley","albert-mobley","likely"],
+  ["jennie-bottorff","albert-mobley","likely"],
+  ["jesse-mobley","johnl-mobley","likely"],
+  ["elnora-mcfall","johnl-mobley","likely"],
+  ["jesse-mobley","jessej-mobley","likely"],
+  ["elnora-mcfall","jessej-mobley","likely"],
+  ["jesse-mobley","elijah-mobley","likely"],
+  ["elnora-mcfall","elijah-mobley","likely"],
+  ["jesse-mobley","williamh-mobley","likely"],
+  ["elnora-mcfall","williamh-mobley","likely"],
+  ["jesse-mobley","phillip-mobley","likely"],
+  ["elnora-mcfall","phillip-mobley","likely"],
+  ["jesse-mobley","daniel-mobley","likely"],
+  ["elnora-mcfall","daniel-mobley","likely"],
+  ["jesse-mobley","andrew-mobley","likely"],
+  ["elnora-mcfall","andrew-mobley","likely"],
+  ["johnlewis-mobley","elizabeth-mobley","likely"],
+  ["ruth-mobley","elizabeth-mobley","likely"],
+  ["johnlewis-mobley","maryalmedia-mobley","likely"],
+  ["ruth-mobley","maryalmedia-mobley","likely"],
+  ["johnlewis-mobley","lucretia-mobley","likely"],
+  ["ruth-mobley","lucretia-mobley","likely"],
+  ["johnlewis-mobley","johnhenry-mobley","likely"],
+  ["ruth-mobley","johnhenry-mobley","likely"],
+  ["johnlewis-mobley","mahala-mobley","likely"],
+  ["ruth-mobley","mahala-mobley","likely"],
+  ["johnlewis-mobley","sarahc-mobley","likely"],
+  ["ruth-mobley","sarahc-mobley","likely"],
+  ["johnlewis-mobley","lewis-mobley","likely"],
+  ["ruth-mobley","lewis-mobley","likely"],
+  ["johnlewis-mobley","reason-mobley","likely"],
+  ["ruth-mobley","reason-mobley","likely"],
+  ["milton-bottorff","simpson-bottorff","likely"],
+  ["sarah-wilson","simpson-bottorff","likely"],
+  ["milton-bottorff","mattie-bottorff","likely"],
+  ["sarah-wilson","mattie-bottorff","likely"],
+  ["milton-bottorff","mollie-bottorff","likely"],
+  ["sarah-wilson","mollie-bottorff","likely"],
+  ["milton-bottorff","johnw-bottorff","likely"],
+  ["sarah-wilson","johnw-bottorff","likely"],
+  ["milton-bottorff","jamesh-bottorff","likely"],
+  ["sarah-wilson","jamesh-bottorff","likely"],
+  ["milton-bottorff","williamr-bottorff","likely"],
+  ["sarah-wilson","williamr-bottorff","likely"],
+  ["milton-bottorff","annab-bottorff","likely"],
+  ["sarah-wilson","annab-bottorff","likely"],
+  ["milton-bottorff","charles-bottorff","likely"],
+  ["sarah-wilson","charles-bottorff","likely"],
+  ["orwin-kuhns","howard-kuhns","likely"],
+  ["anna-wisser","howard-kuhns","likely"],
+  ["orwin-kuhns","mervin-kuhns","likely"],
+  ["anna-wisser","mervin-kuhns","likely"],
+  ["orwin-kuhns","oscar-kuhns","likely"],
+  ["anna-wisser","oscar-kuhns","likely"],
+  ["orwin-kuhns","miltono-kuhns","likely"],
+  ["anna-wisser","miltono-kuhns","likely"],
+  ["elias-kuhns","rosa-kuhns","likely"],
+  ["lydia-tagert","rosa-kuhns","likely"],
+  ["elias-kuhns","jamesaaron-kuhns","likely"],
+  ["esther-roth","jamesaaron-kuhns","likely"],
+  ["elias-kuhns","jane-kuhns","likely"],
+  ["esther-roth","jane-kuhns","likely"],
+  ["jonathan-kuhns","maria-kuhns","likely"],
+  ["judith-lichtenwalner","maria-kuhns","likely"],
+  ["jonathan-kuhns","juliana-kuhns","likely"],
+  ["judith-lichtenwalner","juliana-kuhns","likely"],
+  ["jonathan-kuhns","jonas-kuhns","likely"],
+  ["judith-lichtenwalner","jonas-kuhns","likely"],
+  ["jonathan-kuhns","henry1826-kuhns","likely"],
+  ["judith-lichtenwalner","henry1826-kuhns","likely"],
+  ["jonathan-kuhns","annacarolina-kuhns","likely"],
+  ["judith-lichtenwalner","annacarolina-kuhns","likely"],
+  ["jonathan-kuhns","elizaanna-kuhns","likely"],
+  ["judith-lichtenwalner","elizaanna-kuhns","likely"],
+  ["jonathan-kuhns","simon-kuhns","likely"],
+  ["judith-lichtenwalner","simon-kuhns","likely"],
+  ["jonathan-kuhns","catharinea-kuhns","likely"],
+  ["judith-lichtenwalner","catharinea-kuhns","likely"],
+  ["jonathan-kuhns","phaon-kuhns","likely"],
+  ["judith-lichtenwalner","phaon-kuhns","likely"],
+  ["john-phillip-kuntz","catharine-steininger","likely"],
+  ["jesse-wisser","alvin-wisser","likely"],
+  ["malinda-muthhard","alvin-wisser","likely"],
+  ["jesse-wisser","maryj-wisser","likely"],
+  ["malinda-muthhard","maryj-wisser","likely"],
+  ["jesse-wisser","rosam-wisser","likely"],
+  ["malinda-muthhard","rosam-wisser","likely"],
+  ["jesse-wisser","ida-wisser","likely"],
+  ["malinda-muthhard","ida-wisser","likely"],
+  ["jesse-wisser","alice-wisser","likely"],
+  ["malinda-muthhard","alice-wisser","likely"],
+  ["thomas-walter","allen-walter","likely"],
+  ["helen-miller-walter","allen-walter","likely"],
+  ["merritt-osborn","martha-osborn","proven"],
+  ["hazel-osborn","martha-osborn","proven"],
+  ["merritt-osborn","steven-osborn","proven"],
+  ["hazel-osborn","steven-osborn","proven"],
+  ["merritt-osborn","david-osborn","proven"],
+  ["hazel-osborn","david-osborn","proven"],
+  ["james-galbraith","virgal-galbraith","proven"],
+  ["ada-galbraith","virgal-galbraith","proven"],
+  ["james-galbraith","kemp-galbraith","proven"],
+  ["ada-galbraith","kemp-galbraith","proven"],
+  ["rebecca-galbraith","james-galbraith","likely"]
 ];
+const SPOUSES=[["orwin-kuhns","anna-wisser"],["jesse-wisser","malinda-muthhard"],["thomas-walter","helen-miller-walter"],["jonathan-kuhns","judith-lichtenwalner"],["robert-kuhns","jean-miller"],["ramon-mobley","martha-osborn"],["irvin-mobley","virgal-galbraith"],["jacob-mobley","jennie-bottorff"],["milton-bottorff","sarah-wilson"],["johnlewis-mobley","ruth-mobley"],["elias-kuhns","esther-roth"],["merritt-osborn","hazel-osborn"],["james-galbraith","ada-galbraith"]];
 const SRC={
   "SRC-tree":{t:"Ancestry tree (claims, not proof)",kind:"User tree",img:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",file:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",anchor:"robert-kuhns",tx:10,ty:-158},
   "SRC-tax1863":{t:"1863 U.S. tax list, Upper Macungie",kind:"Primary record",img:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",file:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",anchor:"jonathan-kuhns",tx:10,ty:-158},
@@ -164,25 +393,16 @@ const DSRC={
   "SRC-ramon-obit":{kind:"Obituary",t:"Ramon L. 'Ray' Mobley obituary, Indianapolis Star, 2005",file:"../sources/mobley-maternal/ramon-mobley-obituary-2005.txt"},
   "SRC-fg-mobley":{kind:"Find A Grave memorials",t:"Mobley/Bottorff family, Crown Hill & Indiana (headstone dates)",file:"../research/findings-mobley-maternal.md"}
 };
-const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral","SRC-tree"],"robert-kuhns":["oral","SRC-tree"],
-  "jean-miller":["oral","SRC-tree"],"peter-kuhns":["SRC-fag-orwin","SRC-fag-kuhns","SRC-tree"],"grace-walter":["SRC-fag-kuhns","SRC-tree"],
-  "orwin-kuhns":["SRC-fag-orwin","SRC-fag-kuhns","SRC-montgomery","SRC-tree"],"anna-wisser":["SRC-fag-orwin","SRC-fag-kuhns","SRC-montgomery"],
-  "jesse-wisser":["SRC-fag-kuhns"],"malinda-muthhard":["SRC-fag-kuhns"],"thomas-walter":["SRC-fag-kuhns"],"helen-miller-walter":["SRC-fag-kuhns"],
-  "elias-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-tree"],"lydia-tagert":["SRC-montgomery","SRC-fag-orwin"],
-  "jonathan-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-fag-kuhns","SRC-tax1863","SRC-lehigh"],"judith-lichtenwalner":["SRC-montgomery","SRC-jordanluth","SRC-fag-kuhns"],
-  "john-phillip-kuntz":["SRC-fag-kuhns","SRC-jordanluth","SRC-tree","SRC-lehigh"],"maria-steininger":["SRC-tree"],
-  "ramona-mobley":["SRC-ramon-obit","oral"],"ramon-mobley":["SRC-ramon-obit","SRC-fg-mobley"],"martha-osborn":["SRC-ramon-obit","SRC-fg-mobley"],
-  "irvin-mobley":["SRC-ramon-obit","SRC-fg-mobley"],"virgal-galbraith":["SRC-ramon-obit","SRC-fg-mobley"],
-  "jacob-mobley":["SRC-fg-mobley"],"jennie-bottorff":["SRC-fg-mobley"],"jesse-mobley":["SRC-fg-mobley"],"elnora-mcfall":["SRC-fg-mobley"],
-  "milton-bottorff":["SRC-fg-mobley"],"sarah-wilson":["SRC-fg-mobley"],"johnlewis-mobley":["SRC-fg-mobley"],"ruth-mobley":["SRC-fg-mobley"]};
+const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral", "SRC-tree"],"robert-kuhns":["oral", "SRC-tree"],"jean-miller":["oral", "SRC-tree"],"peter-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-fag-kuhns"],"grace-walter":["SRC-tree", "SRC-fag-kuhns"],"orwin-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"anna-wisser":["SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"jesse-wisser":["SRC-fag-kuhns"],"malinda-muthhard":["SRC-fag-kuhns"],"thomas-walter":["SRC-fag-kuhns"],"helen-miller-walter":["SRC-fag-kuhns"],"elias-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tree"],"lydia-tagert":["SRC-montgomery", "SRC-fag-orwin"],"jonathan-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tax1863", "SRC-lehigh", "SRC-fag-kuhns"],"judith-lichtenwalner":["SRC-montgomery", "SRC-jordanluth"],"john-phillip-kuntz":["SRC-jordanluth", "SRC-tree", "SRC-fag-kuhns"],"maria-steininger":["SRC-tree"],"ramona-mobley":["oral", "SRC-ramon-obit"],"ramon-mobley":["SRC-ramon-obit"],"martha-osborn":["SRC-ramon-obit", "SRC-fg-mobley"],"irvin-mobley":["SRC-ramon-obit", "SRC-fg-mobley"],"virgal-galbraith":["SRC-ramon-obit", "SRC-fg-mobley"],"jacob-mobley":["SRC-fg-mobley"],"jennie-bottorff":["SRC-fg-mobley"],"jesse-mobley":["SRC-fg-mobley"],"elnora-mcfall":["SRC-fg-mobley"],"milton-bottorff":["SRC-fg-mobley"],"sarah-wilson":["SRC-fg-mobley"],"johnlewis-mobley":["SRC-fg-mobley"],"ruth-mobley":["SRC-fg-mobley"],"david-mobley":["SRC-ramon-obit"],"betsy-wright":["SRC-ramon-obit"],"susan-prosser":["SRC-ramon-obit"],"ben-mobley":["SRC-ramon-obit"],"joey-prosser":["SRC-ramon-obit"],"stephen-kuhns":["SRC-ramon-obit"],"james-mobley":["SRC-fg-mobley"],"bobby-mobley":["SRC-fg-mobley"],"gerald-mobley":["SRC-fg-mobley"],"ozella-mobley":["SRC-fg-mobley"],"ethel-mobley":["SRC-fg-mobley"],"elsie-mobley":["SRC-fg-mobley"],"leroy-mobley":["SRC-fg-mobley"],"delbert-mobley":["SRC-fg-mobley"],"albert-mobley":["SRC-fg-mobley"],"johnl-mobley":["SRC-fg-mobley"],"jessej-mobley":["SRC-fg-mobley"],"elijah-mobley":["SRC-fg-mobley"],"williamh-mobley":["SRC-fg-mobley"],"phillip-mobley":["SRC-fg-mobley"],"daniel-mobley":["SRC-fg-mobley"],"andrew-mobley":["SRC-fg-mobley"],"elizabeth-mobley":["SRC-fg-mobley"],"maryalmedia-mobley":["SRC-fg-mobley"],"lucretia-mobley":["SRC-fg-mobley"],"johnhenry-mobley":["SRC-fg-mobley"],"mahala-mobley":["SRC-fg-mobley"],"sarahc-mobley":["SRC-fg-mobley"],"lewis-mobley":["SRC-fg-mobley"],"reason-mobley":["SRC-fg-mobley"],"simpson-bottorff":["SRC-fg-mobley"],"mattie-bottorff":["SRC-fg-mobley"],"mollie-bottorff":["SRC-fg-mobley"],"johnw-bottorff":["SRC-fg-mobley"],"jamesh-bottorff":["SRC-fg-mobley"],"williamr-bottorff":["SRC-fg-mobley"],"annab-bottorff":["SRC-fg-mobley"],"charles-bottorff":["SRC-fg-mobley"],"howard-kuhns":["SRC-fag-kuhns"],"mervin-kuhns":["SRC-fag-kuhns"],"oscar-kuhns":["SRC-fag-kuhns"],"miltono-kuhns":["SRC-fag-kuhns"],"rosa-kuhns":["SRC-fag-kuhns"],"esther-roth":["SRC-fag-kuhns"],"jamesaaron-kuhns":["SRC-fag-kuhns"],"jane-kuhns":["SRC-fag-kuhns"],"maria-kuhns":["SRC-fag-kuhns"],"juliana-kuhns":["SRC-fag-kuhns"],"jonas-kuhns":["SRC-fag-kuhns"],"henry1826-kuhns":["SRC-fag-kuhns"],"annacarolina-kuhns":["SRC-fag-kuhns"],"elizaanna-kuhns":["SRC-fag-kuhns"],"simon-kuhns":["SRC-fag-kuhns"],"catharinea-kuhns":["SRC-fag-kuhns"],"phaon-kuhns":["SRC-fag-kuhns"],"catharine-steininger":["SRC-fag-kuhns"],"alvin-wisser":["SRC-fag-kuhns"],"maryj-wisser":["SRC-fag-kuhns"],"rosam-wisser":["SRC-fag-kuhns"],"ida-wisser":["SRC-fag-kuhns"],"alice-wisser":["SRC-fag-kuhns"],"allen-walter":["SRC-fag-kuhns"],"merritt-osborn":["SRC-census"],"hazel-osborn":["SRC-census"],"steven-osborn":["SRC-census"],"david-osborn":["SRC-census"],"james-galbraith":["SRC-census"],"ada-galbraith":["SRC-census"],"kemp-galbraith":["SRC-census"],"rebecca-galbraith":["SRC-census"]};
 const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5a3a",stated:"#9a9488"};
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 const ALLSRC=Object.assign({},SRC,DSRC);
 
 /* ---------- left-to-right pedigree layout (tidy tree) ---------- */
-const parents={}, childEv={};
-LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);childEv[p]=e;});
+const parents={}, childEv={}, childrenOf={};
+LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);(childrenOf[p]=childrenOf[p]||[]).push(c);childEv[p]=e;});
 const gen={}; (function g(id,d){gen[id]=d;(parents[id]||[]).forEach(p=>g(p,d+1));})("sam-kuhns",0);
+const isAnc=id=>id in gen;
 const COLW=300, ROWH=90, NODEW=168;
 const X={}, Y={}; let yc=0;
 (function layout(id){ X[id]=gen[id]*COLW;
@@ -191,18 +411,29 @@ const X={}, Y={}; let yc=0;
   kids.forEach(layout);
   Y[id]=(Y[kids[0]]+Y[kids[kids.length-1]])/2;
 })("sam-kuhns");
+
+/* collateral relatives (siblings, cousins) stack just below their ancestor sibling, same column */
+const coll={}, collOf={};
+Object.keys(P).forEach(id=>{ if(isAnc(id)) return;
+  const par=(parents[id]||[]).find(isAnc); if(par===undefined) return;
+  const sib=(childrenOf[par]||[]).find(isAnc);
+  const anchor=(sib!==undefined)?sib:par;
+  (collOf[anchor]=collOf[anchor]||[]).push(id); coll[id]=true; });
+Object.keys(collOf).forEach(a=>collOf[a].forEach((id,i)=>{X[id]=X[a];Y[id]=Y[a]+(i+1)*ROWH*0.6;}));
 const xy=id=>[X[id],Y[id]];
 
 /* source tiles nest in the "bracket" gap to the right of their anchor */
 const tiles={};
 Object.keys(SRC).forEach(k=>{const s=SRC[k];tiles[k]=[X[s.anchor]+(s.tx??190), Y[s.anchor]+(s.ty??0)];});
 
-let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
+let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9, aMinY=1e9,aMaxY=-1e9;
 const acc=(x,y,px,py)=>{minX=Math.min(minX,x-px);minY=Math.min(minY,y-py);maxX=Math.max(maxX,x+px);maxY=Math.max(maxY,y+py);};
-Object.keys(P).forEach(id=>acc(X[id],Y[id],NODEW/2+20,55));
+Object.keys(gen).forEach(id=>{acc(X[id],Y[id],NODEW/2+20,55);aMinY=Math.min(aMinY,Y[id]);aMaxY=Math.max(aMaxY,Y[id]);});
+Object.keys(coll).forEach(id=>acc(X[id],Y[id],NODEW/2+20,55));
 Object.keys(tiles).forEach(k=>acc(tiles[k][0],tiles[k][1],100,110));
 const maxGen=Math.max(...Object.values(gen));
 const OX=-minX+40, OY=-minY+70, W=maxX-minX+80, H=maxY-minY+110;
+const AITOP=(aMinY+OY)-70, AIH=(aMaxY-aMinY)+150; // ancestor band, for the initial fit
 
 /* ---------- render ---------- */
 const world=document.getElementById("world"), svg=document.getElementById("links");
@@ -210,8 +441,8 @@ svg.setAttribute("width",W);svg.setAttribute("height",H);
 const GENLAB=["You","Parents","Grandparents","Great-grandparents","2× great","3× great","4× great","5× great"];
 let s="";
 // orthogonal elbow connectors from each child out to each parent
-LINKS.forEach(([p,c,e])=>{const cx=X[c]+NODEW/2+OX, cy=Y[c]+OY, px=X[p]-NODEW/2+OX, py=Y[p]+OY; const mx=(cx+px)/2;
-  s+=`<path d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${EVCOL[e]}" stroke-width="1.7" opacity=".6"/>`;});
+LINKS.forEach(([p,c,e])=>{if(X[c]===undefined||X[p]===undefined)return;const cx=X[c]+NODEW/2+OX, cy=Y[c]+OY, px=X[p]-NODEW/2+OX, py=Y[p]+OY; const mx=(cx+px)/2;
+  s+=`<path class="${coll[c]?'coll-link':''}" d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${EVCOL[e]}" stroke-width="1.7" opacity=".6"/>`;});
 // dashed ties to the inlaid documents
 Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor;const ax=X[a]+NODEW/2+OX, ay=Y[a]+OY;const[tx0,ty0]=tiles[k];
   s+=`<line x1="${ax}" y1="${ay}" x2="${tx0+OX}" y2="${ty0+OY}" stroke="var(--doc)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".75"/>`;});
@@ -222,12 +453,12 @@ for(let g=0;g<=maxGen;g++){const l=document.createElement("div");l.className="co
   l.style.left=(g*COLW+OX)+"px";l.style.top=(pminY+OY-40)+"px";l.textContent=GENLAB[g]||(g+"× great");world.appendChild(l);}
 
 const nodeEls={};
-Object.keys(P).forEach(id=>{const p=P[id],[x,y]=xy(id);const ev=childEv[id]||"stated";
+Object.keys(P).forEach(id=>{if(X[id]===undefined)return;const p=P[id],[x,y]=xy(id);const ev=childEv[id]||"stated";
   const d=document.createElement("div");
-  d.className="node ev-"+ev+(gen[id]===0?" center":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
+  d.className="node ev-"+ev+(gen[id]===0?" center":"")+(coll[id]?" coll":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
   d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dates?`<div class="dt">${dates}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
-  d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)";
+  d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)"+(coll[id]?" scale(.82)":"");
   d.onclick=e=>{e.stopPropagation();openPerson(id);};
   world.appendChild(d);nodeEls[id]=d;});
 
@@ -242,8 +473,8 @@ Object.keys(SRC).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];
 /* ---------- pan & zoom ---------- */
 let tx=0,ty=0,scale=1;const stage=document.getElementById("stage");
 const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
-function fit(){const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/H,1)*0.95;
-  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-H*scale)/2;apply();}
+function fit(){const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/AIH,1)*0.95;
+  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-60)/2-(AITOP+AIH/2)*scale;apply();}
 let drag=false,sx,sy;
 stage.addEventListener("mousedown",e=>{drag=true;stage.classList.add("drag");sx=e.clientX-tx;sy=e.clientY-ty;});
 addEventListener("mousemove",e=>{if(drag){tx=e.clientX-sx;ty=e.clientY-sy;apply();}});
@@ -263,17 +494,28 @@ function openPerson(id){const p=P[id],ev=childEv[id]||"stated";
     const o=ALLSRC[key];if(!o)return "";return `<div class="srcitem"><span class="t">${o.kind}:</span> ${o.t}<br><a href="${o.file}" target="_blank">open the document ↗</a>${o.img?`<img class="srcimg" src="${o.img}">`:""}</div>`;}).join("")
     ||'<div class="srcitem" style="color:#a39a88">No source attached yet — a research target.</div>';
   const liv=(p.living===true||p.living==="y");
+  const nmLink=i=>`<a onclick="openPerson('${i}')">${P[i].name}</a>${(P[i].birth||P[i].death)?` <span class="dim">(${P[i].birth||"?"}–${P[i].death||(P[i].living?"living":"?")})</span>`:""}`;
+  const par=parents[id]||[], sibSet=new Set(); par.forEach(pa=>(childrenOf[pa]||[]).forEach(k=>{if(k!==id)sibSet.add(k);}));
+  const kids=childrenOf[id]||[], spSet=new Set(); kids.forEach(k=>(parents[k]||[]).forEach(pp=>{if(pp!==id)spSet.add(pp);}));
+  const relRow=(lbl,arr)=>arr.length?`<div class="row"><div class="k">${lbl}</div><div class="relrow">${arr.map(nmLink).join(" · ")}</div></div>`:"";
   body.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates}${p.place?" · "+p.place:""}</div>
     <span class="chip" style="background:${EVCOL[ev]}">link to child: ${ev}</span>
     ${liv?'<span class="chip gray" style="margin-left:6px">living — not for publication</span>':""}
     ${p.notes?`<div class="row"><div class="k">Notes</div><div class="v">${p.notes}</div></div>`:""}
+    ${relRow("Parents",par)}${relRow("Spouse(s)",[...spSet])}${relRow("Siblings",[...sibSet])}${relRow("Children",kids)}
     <div class="row"><div class="k">Sources on the tree</div>${srcs}</div>`;
   Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));nodeEls[id].classList.add("sel");
   panel.classList.add("open");}
 function closePanel(){panel.classList.remove("open");Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));}
 
+/* ---------- show-relatives toggle ---------- */
+let relOn=false;const relbtn=document.getElementById("relbtn");
+relbtn.onclick=()=>{relOn=!relOn;relbtn.classList.toggle("on",relOn);
+  relbtn.textContent=relOn?"– hide relatives":"+ show relatives";document.body.classList.toggle("show-coll",relOn);};
+
 /* ---------- search ---------- */
 document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();
+  document.body.classList.toggle("show-coll",relOn||!!q); // reveal collateral while searching
   Object.keys(nodeEls).forEach(id=>nodeEls[id].classList.toggle("dim",!(!q||P[id].name.toLowerCase().includes(q))));
   Object.keys(docEls).forEach(k=>docEls[k].classList.toggle("dim",!!q));});
 
