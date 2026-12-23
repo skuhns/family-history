@@ -96,10 +96,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1915-03-20"
+        "date": "1915-03-20",
+        "place": "Emmaus, Lehigh County, Pennsylvania, USA"
       },
       "death": {
-        "date": "2004-07-11"
+        "date": "2004-07-11",
+        "place": "Cedarbrook, South Whitehall Township, Lehigh County, Pennsylvania, USA"
       },
       "notes": "VERIFIED via Find A Grave (#218617647) as 'Grace S. Kuhns', dau. of Thomas Shearman Walter. Bur. Zions Evangelical Lutheran Cem., Old Zionsville, Lehigh Co. Her marriage to Peter is family-sourced (FG links no spouse).",
       "sourceRefs": [
@@ -171,10 +173,12 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1829"
+        "date": "1829",
+        "place": "Pennsylvania, USA"
       },
       "death": {
-        "date": "1911"
+        "date": "1911",
+        "place": "Lehigh County, Pennsylvania, USA"
       },
       "notes": "Anna Wisser's father.",
       "sourceRefs": [
@@ -239,10 +243,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1888"
+        "date": "1888",
+        "place": "Lehigh County, Pennsylvania, USA"
       },
       "death": {
-        "date": "1918"
+        "date": "1918",
+        "place": "Emmaus, Lehigh County, Pennsylvania, USA"
       },
       "notes": "Grace's mother; maiden Miller. Died 1918 when Grace was 3.",
       "sourceRefs": [
@@ -349,10 +355,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1801-04-02"
+        "date": "1801-04-02",
+        "place": "Fogelsville, Lehigh County, Pennsylvania, USA"
       },
       "death": {
-        "date": "1876-01-25"
+        "date": "1876-01-25",
+        "place": "Orefield, Lehigh County, Pennsylvania, USA"
       },
       "notes": "Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card).",
       "sourceRefs": [
@@ -456,7 +464,8 @@
         "date": "1932"
       },
       "death": {
-        "date": "2011"
+        "date": "2011",
+        "place": "Southport, Marion County, Indiana, USA"
       },
       "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified.",
       "sourceRefs": [
@@ -484,7 +493,8 @@
         "place": "Indiana"
       },
       "death": {
-        "date": "1976"
+        "date": "1976",
+        "place": "Indianapolis, Marion County, Indiana, USA"
       },
       "notes": "Ramon's father. Southport/Indianapolis. Find A Grave #140747201.",
       "sourceRefs": [
@@ -531,10 +541,12 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1865"
+        "date": "1865",
+        "place": "Bartholomew County, Indiana, USA"
       },
       "death": {
-        "date": "1929"
+        "date": "1929",
+        "place": "Richmond, Wayne County, Indiana, USA"
       },
       "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.",
       "sourceRefs": [
@@ -557,10 +569,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1867"
+        "date": "1867",
+        "place": "Charlestown, Clark County, Indiana, USA"
       },
       "death": {
-        "date": "1944"
+        "date": "1944",
+        "place": "Greensburg, Decatur County, Indiana, USA"
       },
       "notes": "Irvin's mother; maiden Bottorff. Later m. Jacob H. Ricker (1932). FG #8208576.",
       "sourceRefs": [
@@ -587,10 +601,12 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1818"
+        "date": "1818",
+        "place": "Whitley County, Indiana, USA"
       },
       "death": {
-        "date": "1895"
+        "date": "1895",
+        "place": "Bartholomew County, Indiana, USA"
       },
       "notes": "Jacob's father. FG #49399328.",
       "sourceRefs": [
@@ -609,10 +625,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1823"
+        "date": "1823",
+        "place": "Tennessee, USA"
       },
       "death": {
-        "date": "1898"
+        "date": "1898",
+        "place": "Bartholomew County, Indiana, USA"
       },
       "notes": "Jacob's mother; maiden McFall. FG #49399407.",
       "sourceRefs": [
@@ -625,12 +643,14 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1826"
+        "date": "1826",
+        "place": "(not listed; born 28 Jan 1826)"
       },
       "death": {
-        "date": "1926"
+        "date": "1926",
+        "place": "Hartsville, Bartholomew County, Indiana, USA"
       },
-      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790.",
+      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100.",
       "sourceRefs": [
         "SRC-fg-mobley"
       ],
@@ -651,10 +671,12 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1829"
+        "date": "1829",
+        "place": "(not listed; born 1829)"
       },
       "death": {
-        "date": "1915"
+        "date": "1915",
+        "place": "(not listed; died 1915)"
       },
       "notes": "Jennie's mother; maiden Wilson. FG #42516060.",
       "sourceRefs": [
@@ -673,10 +695,12 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1790"
+        "date": "1790",
+        "place": "Frederick County, Maryland, USA"
       },
       "death": {
-        "date": "1842"
+        "date": "1842",
+        "place": "Bartholomew County, Indiana, USA"
       },
       "notes": "Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana.",
       "sourceRefs": [
@@ -1730,7 +1754,11 @@
           "type": "census",
           "file": "sources/mobley-maternal/census/james-galbraith-1.png"
         }
-      ]
+      ],
+      "death": {
+        "date": "",
+        "place": "Columbus, Bartholomew County, Indiana, USA"
+      }
     },
     {
       "id": "ada-galbraith",
