@@ -1,42 +1,102 @@
 {
   "meta": {
-    "project": "Family History",
+    "project": "Family History — Kuhns (paternal) & Mobley (maternal)",
     "updated": "2026-12-23",
-    "notes": "Source of truth. The board and the book both read from this file."
+    "notes": "Source of truth. Evidence ratings: proven | likely | weak | stated(oral, undocumented). Living/possibly-living people are flagged and must NOT be published without Sam's permission."
   },
   "persons": [
     {
-      "id": "EXAMPLE-001",
-      "name": "Given SURNAME",
-      "sex": "",
+      "id": "sam-kuhns",
+      "name": "Samuel Kuhns",
+      "sex": "M",
+      "role": "context anchor only — NOT the subject of the book",
+      "living": true,
+      "birth": { "date": "1996", "place": "West Lafayette, Indiana" },
+      "death": { "date": "", "place": "" },
+      "notes": "Source person; everything is told from the ancestors' side, not his.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "kevin-kuhns",
+      "name": "Kevin Kuhns",
+      "sex": "M",
+      "living": "unknown",
+      "birth": { "date": "", "place": "Pennsylvania" },
+      "death": { "date": "", "place": "" },
+      "notes": "Sam's father. Birth year unknown.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "robert-kuhns",
+      "name": "Robert Kuhns",
+      "sex": "M",
+      "living": "unknown",
+      "birth": { "date": "", "place": "Pennsylvania" },
+      "death": { "date": "", "place": "" },
+      "notes": "Sam's paternal grandfather. Need birth year + PA county/town to search records.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "jean-kuhns",
+      "name": "Jean Kuhns",
+      "sex": "F",
+      "living": "unknown",
+      "birth": { "date": "", "place": "Pennsylvania" },
+      "death": { "date": "", "place": "" },
+      "notes": "Sam's paternal grandmother. Maiden name unknown — needed for her line.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "ramona-mobley",
+      "name": "Ramona Mobley",
+      "sex": "F",
+      "living": "unknown",
       "birth": { "date": "", "place": "" },
       "death": { "date": "", "place": "" },
-      "notes": "Delete this example once real people are added.",
+      "notes": "Read as Sam's MOTHER (needs confirmation — could be grandmother). 'Mobley' may be a maiden name.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "martha-mobley",
+      "name": "Martha Mobley",
+      "sex": "F",
+      "living": "unknown",
+      "birth": { "date": "", "place": "" },
+      "death": { "date": "", "place": "" },
+      "notes": "Ramona's mother. No dates/places yet.",
+      "sourceRefs": ["oral-2026-12-23"]
+    },
+    {
+      "id": "mgf-unknown",
+      "name": "[maternal grandfather — name not yet recalled]",
+      "sex": "M",
+      "living": "unknown",
+      "birth": { "date": "", "place": "" },
+      "death": { "date": "", "place": "" },
+      "notes": "Martha's husband / Ramona's father, per current reading. Name pending from Sam.",
       "sourceRefs": []
     }
   ],
   "relationships": [
-    {
-      "type": "parent-child",
-      "parent": "EXAMPLE-001",
-      "child": "",
-      "evidence": "weak",
-      "sourceRefs": [],
-      "notes": "evidence: proven | likely | weak"
-    }
+    { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; confirm with a vital record." },
+    { "type": "parent-child", "parent": "robert-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; undocumented." },
+    { "type": "parent-child", "parent": "jean-kuhns", "child": "kevin-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"], "notes": "Direct testimony; undocumented." },
+    { "type": "parent-child", "parent": "ramona-mobley", "child": "sam-kuhns", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Depends on reading Ramona as mother — UNCONFIRMED." },
+    { "type": "parent-child", "parent": "martha-mobley", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Oral; no records yet. WEAKEST LINK." },
+    { "type": "parent-child", "parent": "mgf-unknown", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": [], "notes": "Grandfather unidentified." }
   ],
   "sources": [
     {
-      "id": "SRC-001",
-      "type": "",
-      "title": "",
-      "citation": "",
+      "id": "oral-2026-12-23",
+      "type": "oral testimony",
+      "title": "Family facts given by Samuel Kuhns",
+      "citation": "Samuel Kuhns, personal statement, 2026-12-23",
       "url": "",
       "localFile": "",
       "repository": "",
       "pages": "",
-      "rights": "",
-      "notes": "type: census | church register | will | deed | newspaper | letter | map | ..."
+      "rights": "private",
+      "notes": "Starting testimony. Not a document; to be corroborated with records."
     }
   ]
 }
