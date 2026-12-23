@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "project": "Family History",
+    "updated": "2026-12-23",
+    "notes": "Source of truth. The board and the book both read from this file."
+  },
+  "persons": [
+    {
+      "id": "EXAMPLE-001",
+      "name": "Given SURNAME",
+      "sex": "",
+      "birth": { "date": "", "place": "" },
+      "death": { "date": "", "place": "" },
+      "notes": "Delete this example once real people are added.",
+      "sourceRefs": []
+    }
+  ],
+  "relationships": [
+    {
+      "type": "parent-child",
+      "parent": "EXAMPLE-001",
+      "child": "",
+      "evidence": "weak",
+      "sourceRefs": [],
+      "notes": "evidence: proven | likely | weak"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-001",
+      "type": "",
+      "title": "",
+      "citation": "",
+      "url": "",
+      "localFile": "",
+      "repository": "",
+      "pages": "",
+      "rights": "",
+      "notes": "type: census | church register | will | deed | newspaper | letter | map | ..."
+    }
+  ]
+}
