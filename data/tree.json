@@ -179,6 +179,20 @@
       "notes": "Anna Wisser's father.",
       "sourceRefs": [
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jesse-wisser-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jesse-wisser-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jesse-wisser-3.jpg"
+        }
       ]
     },
     {
@@ -211,6 +225,12 @@
       "notes": "Grace's father.",
       "sourceRefs": [
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/thomas-walter-1.jpg"
+        }
       ]
     },
     {
@@ -227,6 +247,12 @@
       "notes": "Grace's mother; maiden Miller. Died 1918 when Grace was 3.",
       "sourceRefs": [
         "SRC-fag-kuhns"
+      ],
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/helen-miller-walter-1.jpg"
+        }
       ]
     },
     {
@@ -1693,6 +1719,14 @@
       ],
       "media": [
         {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/james-galbraith-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/james-galbraith-2.jpg"
+        },
+        {
           "type": "census",
           "file": "sources/mobley-maternal/census/james-galbraith-1.png"
         }
@@ -1874,7 +1908,13 @@
       "sourceRefs": [
         "SRC-fg-mobley"
       ],
-      "notes": "Find A Grave #59100998. Added from FG family links (likely)."
+      "notes": "Find A Grave #59100998. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/aeneas-galbraith-1.jpg"
+        }
+      ]
     },
     {
       "id": "catharine-pumphrey",
@@ -1890,7 +1930,13 @@
       "sourceRefs": [
         "SRC-fg-mobley"
       ],
-      "notes": "Find A Grave #59101047. Added from FG family links (likely)."
+      "notes": "Find A Grave #59101047. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/mobley-maternal/graves/catharine-pumphrey-1.jpg"
+        }
+      ]
     },
     {
       "id": "james-tagert",
@@ -1906,7 +1952,13 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #37025285. Added from FG family links (likely)."
+      "notes": "Find A Grave #37025285. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/james-tagert-1.jpg"
+        }
+      ]
     },
     {
       "id": "lydia-mohr",
@@ -1922,7 +1974,13 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #37025356. Added from FG family links (likely)."
+      "notes": "Find A Grave #37025356. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/lydia-mohr-1.jpg"
+        }
+      ]
     },
     {
       "id": "georg-lichtenwalner",
@@ -1938,7 +1996,21 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #35665128. Added from FG family links (likely)."
+      "notes": "Find A Grave #35665128. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/georg-lichtenwalner-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/georg-lichtenwalner-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/georg-lichtenwalner-3.jpg"
+        }
+      ]
     },
     {
       "id": "maria-knauss",
@@ -1954,7 +2026,13 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #35665171. Added from FG family links (likely)."
+      "notes": "Find A Grave #35665171. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/maria-knauss-1.jpg"
+        }
+      ]
     },
     {
       "id": "jacob-wisser",
@@ -1970,7 +2048,17 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #15079473. Added from FG family links (likely)."
+      "notes": "Find A Grave #15079473. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jacob-wisser-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/jacob-wisser-2.jpg"
+        }
+      ]
     },
     {
       "id": "anna-davidheiser",
@@ -1986,7 +2074,17 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #28581778. Added from FG family links (likely)."
+      "notes": "Find A Grave #28581778. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/anna-davidheiser-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/anna-davidheiser-2.jpg"
+        }
+      ]
     },
     {
       "id": "allen-f-walter",
@@ -2002,7 +2100,17 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #47716043. Added from FG family links (likely)."
+      "notes": "Find A Grave #47716043. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/allen-f-walter-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/allen-f-walter-2.jpg"
+        }
+      ]
     },
     {
       "id": "sarah-doney",
@@ -2018,7 +2126,21 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #133414333. Added from FG family links (likely)."
+      "notes": "Find A Grave #133414333. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/sarah-doney-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/sarah-doney-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/sarah-doney-3.jpg"
+        }
+      ]
     },
     {
       "id": "charles-g-miller",
@@ -2034,7 +2156,17 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #151050487. Added from FG family links (likely)."
+      "notes": "Find A Grave #151050487. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/charles-g-miller-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/charles-g-miller-2.jpg"
+        }
+      ]
     },
     {
       "id": "ellen-wagner",
@@ -2050,7 +2182,21 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ],
-      "notes": "Find A Grave #130266319. Added from FG family links (likely)."
+      "notes": "Find A Grave #130266319. Added from FG family links (likely).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/ellen-wagner-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/ellen-wagner-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/kuhns-paternal/graves/ellen-wagner-3.jpg"
+        }
+      ]
     },
     {
       "id": "milton-kuhns",
