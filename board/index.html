@@ -6,207 +6,237 @@
 <title>Kuhns / Mobley Family Tree</title>
 <style>
   :root{
-    --bg:#2f3a46; --panel:#1f272e; --ink:#eef2f5; --muted:#9fb0bd;
-    --proven:#3fbf6f; --likely:#4a9be0; --tree:#e0a23f; --weak:#e06a4a; --stated:#8a9aa6;
+    --paper:#f6f3ec; --ink:#2a2622; --muted:#8c8578; --line:#d8d1c3;
+    --proven:#2f9e55; --likely:#3f7fc4; --tree:#c9972f; --weak:#cc5a3a; --stated:#9a9488;
+    --doc:#8a6d3b;
   }
   *{box-sizing:border-box}
-  html,body{margin:0;height:100%;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);overflow:hidden}
+  html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);
+    font:14px/1.45 "Iowan Old Style","Palatino Linotype",Georgia,serif;overflow:hidden}
   #stage{position:absolute;inset:0;cursor:grab}
   #stage.drag{cursor:grabbing}
   #world{position:absolute;top:0;left:0;transform-origin:0 0}
-  svg#edges{position:absolute;top:0;left:0;overflow:visible;pointer-events:none}
-  .node{position:absolute;width:190px;background:#f4f7f9;color:#1c242b;border-radius:8px;
-    padding:8px 10px;box-shadow:0 2px 6px rgba(0,0,0,.35);border-left:6px solid var(--stated);cursor:pointer;transition:transform .08s}
-  .node:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(0,0,0,.45)}
-  .node.sel{outline:3px solid #fff}
-  .node .nm{font-weight:650;font-size:13.5px}
-  .node .dt{color:#5a6b78;font-size:11.5px;margin-top:1px}
-  .node .pl{color:#7c8b98;font-size:11px;margin-top:1px}
-  .node.ev-proven{border-left-color:var(--proven)}
-  .node.ev-likely{border-left-color:var(--likely)}
-  .node.ev-tree-claim{border-left-color:var(--tree)}
-  .node.ev-weak{border-left-color:var(--weak)}
-  .node.ev-stated{border-left-color:var(--stated)}
-  .node.living .nm::after{content:" ●";color:var(--likely);font-size:10px}
-  .node.dim{opacity:.22}
+  svg#links{position:absolute;top:0;left:0;overflow:visible;pointer-events:none}
+  /* person node */
+  .node{position:absolute;width:168px;background:#fffdf8;border:1px solid var(--line);
+    border-radius:10px;padding:7px 10px;text-align:center;box-shadow:0 1px 3px rgba(60,50,30,.12);
+    cursor:pointer;transition:box-shadow .1s,transform .1s}
+  .node:hover{box-shadow:0 5px 16px rgba(60,50,30,.22);transform:translateY(-1px);z-index:3}
+  .node.sel{border-color:var(--ink);box-shadow:0 0 0 2px var(--ink)}
+  .node .nm{font-weight:600;font-size:13.5px;letter-spacing:.1px}
+  .node .dt{color:#8a8372;font-size:11.5px;margin-top:1px;font-family:-apple-system,sans-serif}
+  .node .pl{color:#a39a88;font-size:10.5px;margin-top:1px;font-family:-apple-system,sans-serif}
+  .node .ev{position:absolute;top:8px;right:8px;width:9px;height:9px;border-radius:50%;background:var(--stated)}
+  .ev-proven .ev{background:var(--proven)} .ev-likely .ev{background:var(--likely)}
+  .ev-tree-claim .ev{background:var(--tree)} .ev-weak .ev{background:var(--weak)} .ev-stated .ev{background:var(--stated)}
+  .node.center{width:150px;background:#2a2622;color:#f6f3ec;border-color:#2a2622}
+  .node.center .dt{color:#c9c2b2}
+  .node.living .nm::after{content:" ●";color:var(--likely);font-size:9px;vertical-align:middle}
+  .node.center.living .nm::after{color:#9ac1ea}
+  .node.dim{opacity:.18}
+  /* source document tile */
+  .doc{position:absolute;width:176px;background:#fffdf8;border:1px solid var(--line);
+    border-radius:8px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(60,50,30,.18);transition:transform .1s}
+  .doc:hover{transform:scale(1.02);z-index:4;box-shadow:0 8px 22px rgba(60,50,30,.3)}
+  .doc img{display:block;width:100%;height:132px;object-fit:cover;object-position:top center;background:#efe9db}
+  .doc .cap{padding:5px 8px;font-size:10.5px;font-family:-apple-system,sans-serif;color:#6e6757;line-height:1.3}
+  .doc .cap b{color:var(--doc);display:block;font-size:9px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:1px}
+  .doc.dim{opacity:.12}
+  /* ring labels */
+  .ringlab{position:absolute;transform:translate(-50%,-50%);font-size:11px;color:#b3aa98;
+    font-family:-apple-system,sans-serif;letter-spacing:.03em;pointer-events:none;background:var(--paper);padding:0 6px}
   /* HUD */
-  #hud{position:absolute;top:12px;left:12px;z-index:5;max-width:320px}
-  #hud h1{font-size:15px;margin:0 0 2px}
-  #hud p{margin:0;color:var(--muted);font-size:12px}
-  #search{margin-top:8px;width:230px;padding:6px 9px;border-radius:7px;border:1px solid #46525d;background:#263038;color:var(--ink)}
-  #legend{position:absolute;bottom:12px;left:12px;z-index:5;background:rgba(31,39,46,.85);padding:9px 11px;border-radius:9px;font-size:12px}
-  #legend b{display:block;margin-bottom:5px;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
-  #legend span{display:inline-flex;align-items:center;margin-right:12px}
-  #legend i{width:11px;height:11px;border-radius:3px;margin-right:5px;display:inline-block}
-  #zoom{position:absolute;top:12px;right:12px;z-index:5;display:flex;gap:6px}
-  #zoom button{width:34px;height:34px;border-radius:8px;border:1px solid #46525d;background:#263038;color:var(--ink);font-size:17px;cursor:pointer}
-  #zoom button:hover{background:#30414c}
+  #hud{position:absolute;top:14px;left:16px;z-index:5;max-width:300px}
+  #hud h1{font-size:17px;margin:0 0 2px;font-weight:600}
+  #hud p{margin:0;color:var(--muted);font-size:12px;font-family:-apple-system,sans-serif}
+  #search{margin-top:9px;width:220px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);
+    background:#fffdf8;color:var(--ink);font-family:-apple-system,sans-serif}
+  #zoom{position:absolute;top:14px;right:16px;z-index:5;display:flex;gap:6px}
+  #zoom button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:#fffdf8;
+    color:var(--ink);font-size:17px;cursor:pointer}
+  #zoom button:hover{background:#efe9db}
+  #legend{position:absolute;bottom:14px;left:16px;z-index:5;background:rgba(255,253,248,.9);
+    border:1px solid var(--line);padding:9px 12px;border-radius:9px;font-size:11.5px;font-family:-apple-system,sans-serif}
+  #legend b{display:block;margin-bottom:5px;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  #legend span{display:inline-flex;align-items:center;margin-right:11px}
+  #legend i{width:10px;height:10px;border-radius:50%;margin-right:5px;display:inline-block}
   /* detail panel */
-  #panel{position:absolute;top:0;right:0;height:100%;width:340px;background:var(--panel);
-    box-shadow:-6px 0 20px rgba(0,0,0,.4);transform:translateX(100%);transition:transform .22s;z-index:8;overflow-y:auto;padding:20px}
+  #panel{position:absolute;top:0;right:0;height:100%;width:350px;background:#fffdf8;border-left:1px solid var(--line);
+    box-shadow:-8px 0 24px rgba(60,50,30,.14);transform:translateX(100%);transition:transform .22s;z-index:8;overflow-y:auto;padding:22px}
   #panel.open{transform:none}
-  #panel .close{position:absolute;top:12px;right:14px;cursor:pointer;color:var(--muted);font-size:20px}
-  #panel h2{margin:0 24px 2px 0;font-size:19px}
-  #panel .sub{color:var(--muted);font-size:13px;margin-bottom:14px}
-  .chip{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:600;color:#0d1317}
-  .row{margin:11px 0;padding-bottom:11px;border-bottom:1px solid #2c363e}
-  .row .k{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:2px}
-  .row .v{font-size:13.5px}
-  .srcitem{font-size:12.5px;color:#cdd8e0;margin:4px 0}
-  .srcitem .t{color:#fff;font-weight:600}
-  a{color:#7ec0ff}
+  #panel .close{position:absolute;top:14px;right:16px;cursor:pointer;color:var(--muted);font-size:20px}
+  #panel h2{margin:0 24px 2px 0;font-size:21px;font-weight:600}
+  #panel .sub{color:var(--muted);font-size:13px;margin-bottom:14px;font-family:-apple-system,sans-serif}
+  .chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:11px;font-weight:600;color:#fff;font-family:-apple-system,sans-serif}
+  .chip.gray{background:#e7e1d4;color:#6e6757}
+  .row{margin:12px 0;padding-bottom:12px;border-bottom:1px solid #ece6da;font-family:-apple-system,sans-serif}
+  .row .k{font-size:10px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:3px}
+  .row .v{font-size:13.5px;line-height:1.5}
+  .srcimg{width:100%;border-radius:7px;border:1px solid var(--line);margin:6px 0;display:block}
+  .srcitem{font-size:12.5px;color:#4a443a;margin:8px 0;font-family:-apple-system,sans-serif}
+  .srcitem .t{font-weight:600;color:var(--doc)}
+  a{color:#3f7fc4}
 </style>
 </head>
 <body>
 <div id="hud">
-  <h1>Kuhns &amp; Mobley — Family Tree</h1>
-  <p>Drag to pan · scroll to zoom · click a person. Colour = how well the link to their child is proven.</p>
+  <h1>Kuhns &amp; Mobley — a family fan</h1>
+  <p>You are at the centre; each ring is a generation further back. Drag to pan, scroll to zoom. Framed records are the actual sources — zoom in to read them.</p>
   <input id="search" placeholder="Search a name…">
 </div>
-<div id="zoom">
-  <button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button>
-</div>
+<div id="zoom"><button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button></div>
 <div id="legend">
-  <b>Evidence of each parent link</b>
+  <b>How well each parent link is proven</b>
   <span><i style="background:var(--proven)"></i>proven</span>
   <span><i style="background:var(--likely)"></i>likely</span>
-  <span><i style="background:var(--tree)"></i>tree-claim (unverified)</span>
+  <span><i style="background:var(--tree)"></i>tree-claim</span>
   <span><i style="background:var(--weak)"></i>weak</span>
   <span><i style="background:var(--stated)"></i>oral</span>
 </div>
 
-<div id="stage">
-  <div id="world">
-    <svg id="edges"></svg>
-  </div>
-</div>
+<div id="stage"><div id="world"><svg id="links"></svg></div></div>
 
-<div id="panel">
-  <span class="close">✕</span>
-  <div id="panelBody"></div>
-</div>
+<div id="panel"><span class="close">✕</span><div id="panelBody"></div></div>
 
 <script>
-/* ---- DATA (mirror of ../data/tree.json; keep in sync when the tree changes) ---- */
-const DATA = {
-  persons:{
-    "sam-kuhns":{name:"Samuel Kuhns",birth:"1996",place:"West Lafayette, Indiana",living:true,notes:"Context anchor — the line is told from the ancestors' side, not his."},
-    "kevin-kuhns":{name:"Kevin Robert Kuhns",place:"Pennsylvania",living:"likely",notes:"Sam's father. Siblings: Timothy Edwin, Douglas Allen."},
-    "robert-kuhns":{name:"Robert Frank Kuhns",birth:"1935",place:"Pennsylvania",living:true,notes:"Paternal grandfather."},
-    "jean-miller":{name:"Jean Fay Miller",living:"unknown",notes:"Paternal grandmother (maiden: Miller)."},
-    "peter-kuhns":{name:"Peter Frank Kuhns",birth:"1908",death:"1997"},
-    "grace-walter":{name:"Grace Sarah Walter",birth:"1915",death:"2004"},
-    "orwin-kuhns":{name:"Orwin Elias Kuhns",birth:"1868",death:"1940"},
-    "anna-wisser":{name:"Anna Maria M. Wisser",birth:"1871",death:"1951"},
-    "elias-kuhns":{name:"Elias Kuhns",birth:"1829",death:"1912",place:"Lehigh County, PA"},
-    "lydia-fagert":{name:"Lydia Fagert",birth:"1835",death:"1925"},
-    "jonathan-kuhns":{name:"Jonathan George Kuhns",notes:"A Jonathan Kuhns is taxed in Upper Macungie in 1863 (income $46)."},
-    "jonathan-wife":{name:"[Lichtenwalter?] Kuhns",notes:"Tree labels Elias's mother 'Lichtenwalter Kuhns' — uncertain."},
-    "john-phillip-kuntz":{name:"John Phillip Kuntz",birth:"1762",death:"1832",notes:"Deepest claimed ancestor. Kuntz→Kuhns. Not yet tied to the 1692 immigrant John Jacob Kuntz."},
-    "maria-steininger":{name:"Maria C. Steininger",birth:"1765",death:"1836"},
-    "ramona-mobley":{name:"Ramona Mobley",living:"likely",notes:"Sam's mother (confirmed). 'Mobley' likely maiden name."},
-    "martha-mobley":{name:"Martha Mobley",living:"unknown",notes:"Ramona's mother. No dates/places yet."},
-    "mgf-unknown":{name:"[maternal grandfather — pending]",living:"unknown",notes:"Name not yet recalled."}
-  },
-  // parent -> child, with evidence of that link
-  links:[
-    ["kevin-kuhns","sam-kuhns","likely"],["ramona-mobley","sam-kuhns","likely"],
-    ["robert-kuhns","kevin-kuhns","likely"],["jean-miller","kevin-kuhns","likely"],
-    ["peter-kuhns","robert-kuhns","tree-claim"],["grace-walter","robert-kuhns","tree-claim"],
-    ["orwin-kuhns","peter-kuhns","tree-claim"],["anna-wisser","peter-kuhns","tree-claim"],
-    ["elias-kuhns","orwin-kuhns","tree-claim"],["lydia-fagert","orwin-kuhns","tree-claim"],
-    ["jonathan-kuhns","elias-kuhns","tree-claim"],["jonathan-wife","elias-kuhns","tree-claim"],
-    ["john-phillip-kuntz","jonathan-kuhns","tree-claim"],["maria-steininger","jonathan-kuhns","tree-claim"],
-    ["martha-mobley","ramona-mobley","weak"],["mgf-unknown","ramona-mobley","weak"]
-  ],
-  sources:{
-    "oral-2026-12-23":{t:"Oral testimony — Samuel Kuhns, 2026-12-23"},
-    "SRC-tree":{t:"Ancestry tree screenshot (claims, not proof)",f:"sources/kuhns-paternal/ancestry-tree-screenshot.jpg"},
-    "SRC-tax1863":{t:"1863 U.S. tax list, Upper Macungie Twp. (NARA, primary)",f:"sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg"},
-    "SRC-lehigh":{t:"History of Lehigh County, PA — 'Kuntz Family' (pp.759–760)",f:"sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf"}
-  },
-  // which sources touch each person (for the panel)
-  personSources:{
-    "sam-kuhns":["oral-2026-12-23"],"kevin-kuhns":["oral-2026-12-23","SRC-tree"],
-    "robert-kuhns":["oral-2026-12-23","SRC-tree"],"jean-miller":["oral-2026-12-23","SRC-tree"],
-    "peter-kuhns":["SRC-tree"],"grace-walter":["SRC-tree"],"orwin-kuhns":["SRC-tree"],"anna-wisser":["SRC-tree"],
-    "elias-kuhns":["SRC-tree"],"lydia-fagert":["SRC-tree"],
-    "jonathan-kuhns":["SRC-tree","SRC-tax1863"],"jonathan-wife":["SRC-tree"],
-    "john-phillip-kuntz":["SRC-tree"],"maria-steininger":["SRC-tree"],
-    "ramona-mobley":["oral-2026-12-23"],"martha-mobley":["oral-2026-12-23"],"mgf-unknown":[]
-  }
+const P={
+  "sam-kuhns":{name:"Samuel Kuhns",sex:"M",birth:"1996",place:"West Lafayette, IN",living:true,notes:"Context anchor — the story is told from the ancestors' side, not his."},
+  "kevin-kuhns":{name:"Kevin Robert Kuhns",sex:"M",place:"Pennsylvania",living:"y",notes:"Sam's father. Siblings: Timothy Edwin, Douglas Allen."},
+  "robert-kuhns":{name:"Robert Frank Kuhns",sex:"M",birth:"1935",place:"Pennsylvania",living:true,notes:"Paternal grandfather."},
+  "jean-miller":{name:"Jean Fay Miller",sex:"F",living:"?",notes:"Paternal grandmother (maiden: Miller)."},
+  "peter-kuhns":{name:"Peter Frank Kuhns",sex:"M",birth:"1908",death:"1997"},
+  "grace-walter":{name:"Grace Sarah Walter",sex:"F",birth:"1915",death:"2004"},
+  "orwin-kuhns":{name:"Orwin Elias Kuhns",sex:"M",birth:"1868",death:"1940"},
+  "anna-wisser":{name:"Anna Maria M. Wisser",sex:"F",birth:"1871",death:"1951"},
+  "elias-kuhns":{name:"Elias Kuhns",sex:"M",birth:"1829",death:"1912",place:"Lehigh County, PA"},
+  "lydia-fagert":{name:"Lydia Fagert",sex:"F",birth:"1835",death:"1925"},
+  "jonathan-kuhns":{name:"Jonathan George Kuhns",sex:"M",notes:"A Jonathan Kuhns is taxed in Upper Macungie Twp. in 1863 (income $46)."},
+  "jonathan-wife":{name:"[Lichtenwalter?] Kuhns",sex:"F",notes:"Tree labels Elias's mother 'Lichtenwalter Kuhns' — uncertain."},
+  "john-phillip-kuntz":{name:"John Phillip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"Deepest claimed ancestor. Kuntz→Kuhns. Not yet tied to the 1692 immigrant John Jacob Kuntz."},
+  "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765",death:"1836"},
+  "ramona-mobley":{name:"Ramona Mobley",sex:"F",living:"y",notes:"Sam's mother (confirmed). 'Mobley' likely maiden name."},
+  "martha-mobley":{name:"Martha Mobley",sex:"F",living:"?",notes:"Ramona's mother. No dates/places yet."},
+  "mgf-unknown":{name:"[maternal grandfather — pending]",sex:"M",living:"?",notes:"Name not yet recalled."}
 };
-const EVCOL={proven:"#3fbf6f",likely:"#4a9be0","tree-claim":"#e0a23f",weak:"#e06a4a",stated:"#8a9aa6"};
+const LINKS=[
+  ["kevin-kuhns","sam-kuhns","likely"],["ramona-mobley","sam-kuhns","likely"],
+  ["robert-kuhns","kevin-kuhns","likely"],["jean-miller","kevin-kuhns","likely"],
+  ["peter-kuhns","robert-kuhns","tree-claim"],["grace-walter","robert-kuhns","tree-claim"],
+  ["orwin-kuhns","peter-kuhns","tree-claim"],["anna-wisser","peter-kuhns","tree-claim"],
+  ["elias-kuhns","orwin-kuhns","tree-claim"],["lydia-fagert","orwin-kuhns","tree-claim"],
+  ["jonathan-kuhns","elias-kuhns","tree-claim"],["jonathan-wife","elias-kuhns","tree-claim"],
+  ["john-phillip-kuntz","jonathan-kuhns","tree-claim"],["maria-steininger","jonathan-kuhns","tree-claim"],
+  ["martha-mobley","ramona-mobley","weak"],["mgf-unknown","ramona-mobley","weak"]
+];
+const SRC={
+  "SRC-tree":{t:"Ancestry tree (claims, not proof)",kind:"User tree",img:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",file:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",anchor:"robert-kuhns",aoff:-0.28,roff:150},
+  "SRC-tax1863":{t:"1863 U.S. tax list, Upper Macungie",kind:"Primary record",img:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",file:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",anchor:"jonathan-kuhns",aoff:-0.14,roff:140},
+  "SRC-lehigh":{t:"History of Lehigh County — Kuntz family",kind:"County history",img:"../sources/kuhns-paternal/previews/lehigh-01.jpg",file:"../sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf",anchor:"john-phillip-kuntz",aoff:0.06,roff:150}
+};
+const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral","SRC-tree"],"robert-kuhns":["oral","SRC-tree"],
+  "jean-miller":["oral","SRC-tree"],"peter-kuhns":["SRC-tree"],"grace-walter":["SRC-tree"],
+  "orwin-kuhns":["SRC-tree"],"anna-wisser":["SRC-tree"],"elias-kuhns":["SRC-tree"],"lydia-fagert":["SRC-tree"],
+  "jonathan-kuhns":["SRC-tree","SRC-tax1863"],"jonathan-wife":["SRC-tree"],
+  "john-phillip-kuntz":["SRC-tree","SRC-lehigh"],"maria-steininger":["SRC-tree"],
+  "ramona-mobley":["oral"],"martha-mobley":["oral"],"mgf-unknown":[]};
+const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5a3a",stated:"#9a9488"};
+const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 
-/* ---- layout: generation (x) by distance from Sam; y by DFS order ---- */
-const parentsOf={}, childEvidence={};
-DATA.links.forEach(([p,c,e])=>{(parentsOf[c]=parentsOf[c]||[]).push(p); childEvidence[p]=e;});
-const gen={}; (function setGen(id,g){ gen[id]=Math.max(gen[id]??0,g); (parentsOf[id]||[]).forEach(p=>setGen(p,g+1)); })("sam-kuhns",0);
-// DFS order for vertical placement (father side explored first by link order)
-const order=[]; const seen=new Set();
-(function dfs(id){ if(seen.has(id))return; seen.add(id); order.push(id); (parentsOf[id]||[]).forEach(dfs); })("sam-kuhns");
-Object.keys(DATA.persons).forEach(id=>{ if(!seen.has(id)){order.push(id); gen[id]=gen[id]??0;} });
+/* ---------- radial fan layout (leaf-weighted wedges) ---------- */
+const parents={}, childEv={};
+LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);childEv[p]=e;});
+const gen={}; (function g(id,d){gen[id]=d;(parents[id]||[]).forEach(p=>g(p,d+1));})("sam-kuhns",0);
+function leaves(id){const ps=parents[id];if(!ps||!ps.length)return 1;return ps.reduce((s,x)=>s+leaves(x),0);}
+const RING=182, ang={}, rad={};
+(function place(id,a0,a1){ ang[id]=(a0+a1)/2; rad[id]=gen[id]*RING;
+  const ps=(parents[id]||[]).slice().sort((A,B)=>(P[A].sex==="M"?0:1)-(P[B].sex==="M"?0:1));
+  const tot=ps.reduce((s,x)=>s+leaves(x),0)||1; let a=a0;
+  ps.forEach(x=>{const w=(a1-a0)*leaves(x)/tot; place(x,a,a+w); a+=w;});
+})("sam-kuhns",-Math.PI/2,-Math.PI/2+2*Math.PI);
+const xy=id=>gen[id]===0?[0,0]:[rad[id]*Math.cos(ang[id]),rad[id]*Math.sin(ang[id])];
 
-const COLW=250, ROWH=92, PADX=40, PADY=40;
-const rowInGen={}; const pos={};
-order.forEach(id=>{ const g=gen[id]; rowInGen[g]=(rowInGen[g]||0); pos[id]={x:PADX+g*COLW, y:PADY+rowInGen[g]*ROWH}; rowInGen[g]++; });
+/* compute tile positions + bounds */
+const tiles={};
+Object.keys(SRC).forEach(k=>{const s=SRC[k];const a=ang[s.anchor]+(s.aoff||0);const r=rad[s.anchor]+(s.roff||140);
+  tiles[k]=[r*Math.cos(a),r*Math.sin(a)];});
+let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
+const acc=(x,y,pad)=>{minX=Math.min(minX,x-pad);minY=Math.min(minY,y-pad);maxX=Math.max(maxX,x+pad);maxY=Math.max(maxY,y+pad);};
+Object.keys(P).forEach(id=>{const[x,y]=xy(id);acc(x,y,110);});
+Object.keys(tiles).forEach(k=>{acc(tiles[k][0],tiles[k][1],120);});
+const maxGen=Math.max(...Object.values(gen));
+acc(0,-maxGen*RING,40);acc(0,maxGen*RING,40);acc(-maxGen*RING,0,40);acc(maxGen*RING,0,40);
+const OX=-minX+40, OY=-minY+40, W=maxX-minX+80, H=maxY-minY+80;
 
-/* ---- render ---- */
-const world=document.getElementById("world"), edges=document.getElementById("edges");
+/* ---------- render ---------- */
+const world=document.getElementById("world"), svg=document.getElementById("links");
+svg.setAttribute("width",W);svg.setAttribute("height",H);
+const GENLAB=["You","Parents","Grandparents","Great-grandparents","2× great-grandparents","3× great-grandparents","4× great-grandparents","5× great-grandparents"];
+let s="";
+for(let g=1;g<=maxGen;g++){ s+=`<circle cx="${OX}" cy="${OY}" r="${g*RING}" fill="none" stroke="var(--line)" stroke-width="1" opacity=".6"/>`; }
+LINKS.forEach(([p,c,e])=>{const[x1,y1]=xy(c),[x2,y2]=xy(p);
+  s+=`<line x1="${x1+OX}" y1="${y1+OY}" x2="${x2+OX}" y2="${y2+OY}" stroke="${EVCOL[e]}" stroke-width="1.6" opacity=".55"/>`;});
+Object.keys(SRC).forEach(k=>{const s0=SRC[k];const[ax,ay]=xy(s0.anchor);const[tx0,ty0]=tiles[k];
+  s+=`<line x1="${ax+OX}" y1="${ay+OY}" x2="${tx0+OX}" y2="${ty0+OY}" stroke="var(--doc)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".7"/>`;});
+svg.innerHTML=s;
+// ring labels (along the top)
+for(let g=1;g<=maxGen;g++){const l=document.createElement("div");l.className="ringlab";
+  l.style.left=(OX)+"px";l.style.top=(OY-g*RING)+"px";l.textContent=GENLAB[g]||(g+"× back");world.appendChild(l);}
+
 const nodeEls={};
-Object.keys(DATA.persons).forEach(id=>{
-  const p=DATA.persons[id], d=document.createElement("div");
-  const ev=childEvidence[id]||"stated";
-  d.className="node ev-"+ev+(p.living===true?" living":"");
-  d.style.left=pos[id].x+"px"; d.style.top=pos[id].y+"px";
+Object.keys(P).forEach(id=>{const p=P[id],[x,y]=xy(id);const ev=childEv[id]||"stated";
+  const d=document.createElement("div");
+  d.className="node ev-"+ev+(gen[id]===0?" center":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
-  d.innerHTML=`<div class="nm">${p.name}</div>${dates?`<div class="dt">${dates}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
-  d.onclick=e=>{e.stopPropagation();openPanel(id);};
-  world.appendChild(d); nodeEls[id]=d;
-});
-function edgePath(a,b){ const x1=pos[a].x, y1=pos[a].y+26, x2=pos[b].x+190, y2=pos[b].y+26; const mx=(x1+x2)/2; return `M${x2},${y2} C${mx},${y2} ${mx},${y1} ${x1},${y1}`; }
-let edgeHTML="";
-DATA.links.forEach(([p,c,e])=>{ edgeHTML+=`<path d="${edgePath(c,p)}" fill="none" stroke="${EVCOL[e]||"#889"}" stroke-width="2" opacity=".8"/>`; });
-edges.innerHTML=edgeHTML;
-const maxG=Math.max(...Object.values(gen)), maxR=Math.max(...Object.values(rowInGen));
-edges.setAttribute("width",PADX+(maxG+1)*COLW); edges.setAttribute("height",PADY+(maxR+1)*ROWH);
+  d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dates?`<div class="dt">${dates}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
+  d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)";
+  d.onclick=e=>{e.stopPropagation();openPerson(id);};
+  world.appendChild(d);nodeEls[id]=d;});
 
-/* ---- pan & zoom ---- */
-let tx=0,ty=0,scale=1; const stage=document.getElementById("stage");
-function apply(){ world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`; }
-function fit(){ const gw=PADX+(maxG+1)*COLW, gh=PADY+(maxR+1)*ROWH; const sw=innerWidth-380, sh=innerHeight-40;
-  scale=Math.min(sw/gw, sh/gh, 1)*0.96; tx=20; ty=(innerHeight-gh*scale)/2; apply(); }
+const docEls={};
+Object.keys(SRC).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];
+  const d=document.createElement("div");d.className="doc";
+  d.innerHTML=`<img src="${sdef.img}" alt=""><div class="cap"><b>${sdef.kind}</b>${sdef.t}</div>`;
+  d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)";
+  d.onclick=e=>{e.stopPropagation();window.open(sdef.file,"_blank");};
+  world.appendChild(d);docEls[k]=d;});
+
+/* ---------- pan & zoom ---------- */
+let tx=0,ty=0,scale=1;const stage=document.getElementById("stage");
+const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
+function fit(){const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/H,1)*0.95;
+  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-H*scale)/2;apply();}
 let drag=false,sx,sy;
 stage.addEventListener("mousedown",e=>{drag=true;stage.classList.add("drag");sx=e.clientX-tx;sy=e.clientY-ty;});
 addEventListener("mousemove",e=>{if(drag){tx=e.clientX-sx;ty=e.clientY-sy;apply();}});
 addEventListener("mouseup",()=>{drag=false;stage.classList.remove("drag");});
 stage.addEventListener("wheel",e=>{e.preventDefault();const f=e.deltaY<0?1.1:1/1.1;const r=stage.getBoundingClientRect();
-  const mx=e.clientX-r.left,my=e.clientY-r.top; tx=mx-(mx-tx)*f; ty=my-(my-ty)*f; scale*=f; apply();},{passive:false});
-document.querySelectorAll("#zoom button").forEach(b=>b.onclick=()=>{ const z=b.dataset.z;
-  if(z==="fit")return fit(); const f=z==="in"?1.15:1/1.15; scale*=f; apply(); });
-stage.addEventListener("click",()=>closePanel());
+  const mx=e.clientX-r.left,my=e.clientY-r.top;tx=mx-(mx-tx)*f;ty=my-(my-ty)*f;scale*=f;apply();},{passive:false});
+document.querySelectorAll("#zoom button").forEach(b=>b.onclick=()=>{const z=b.dataset.z;
+  if(z==="fit")return fit();const f=z==="in"?1.15:1/1.15;scale*=f;apply();});
+stage.addEventListener("click",closePanel);
 
-/* ---- detail panel ---- */
-const panel=document.getElementById("panel"), body=document.getElementById("panelBody");
+/* ---------- detail panel ---------- */
+const panel=document.getElementById("panel"),body=document.getElementById("panelBody");
 panel.querySelector(".close").onclick=closePanel;
-function openPanel(id){
-  const p=DATA.persons[id], ev=childEvidence[id]||"stated";
-  const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
-  const srcs=(DATA.personSources[id]||[]).map(s=>{const o=DATA.sources[s];return `<div class="srcitem"><span class="t">${o.t}</span>${o.f?` · <a href="../${o.f}" target="_blank">open file</a>`:""}</div>`;}).join("")||'<div class="srcitem" style="color:#8a9aa6">No source attached yet.</div>';
-  body.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates||"dates unknown"}${p.place?" · "+p.place:""}</div>
+function openPerson(id){const p=P[id],ev=childEv[id]||"stated";
+  const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"dates unknown";
+  const srcs=(PSRC[id]||[]).map(key=>{if(key==="oral")return `<div class="srcitem"><span class="t">${ORAL.t}</span></div>`;
+    const o=SRC[key];return `<div class="srcitem"><span class="t">${o.kind}:</span> ${o.t}<br><a href="${o.file}" target="_blank">open the document ↗</a><img class="srcimg" src="${o.img}"></div>`;}).join("")
+    ||'<div class="srcitem" style="color:#a39a88">No source attached yet — a research target.</div>';
+  const liv=(p.living===true||p.living==="y");
+  body.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates}${p.place?" · "+p.place:""}</div>
     <span class="chip" style="background:${EVCOL[ev]}">link to child: ${ev}</span>
-    ${p.living&&p.living!==false?`<span class="chip" style="background:#394551;color:#cdd8e0;margin-left:6px">living — not for publication</span>`:""}
+    ${liv?'<span class="chip gray" style="margin-left:6px">living — not for publication</span>':""}
     ${p.notes?`<div class="row"><div class="k">Notes</div><div class="v">${p.notes}</div></div>`:""}
-    <div class="row"><div class="k">Sources</div>${srcs}</div>`;
-  Object.values(nodeEls).forEach(n=>n.classList.remove("sel")); nodeEls[id].classList.add("sel");
-  panel.classList.add("open");
-}
-function closePanel(){ panel.classList.remove("open"); Object.values(nodeEls).forEach(n=>n.classList.remove("sel")); }
+    <div class="row"><div class="k">Sources on the tree</div>${srcs}</div>`;
+  Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));nodeEls[id].classList.add("sel");
+  panel.classList.add("open");}
+function closePanel(){panel.classList.remove("open");Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));}
 
-/* ---- search ---- */
-document.getElementById("search").addEventListener("input",e=>{ const q=e.target.value.trim().toLowerCase();
-  Object.keys(nodeEls).forEach(id=>{ const hit=!q||DATA.persons[id].name.toLowerCase().includes(q);
-    nodeEls[id].classList.toggle("dim",!hit); }); });
+/* ---------- search ---------- */
+document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();
+  Object.keys(nodeEls).forEach(id=>nodeEls[id].classList.toggle("dim",!(!q||P[id].name.toLowerCase().includes(q))));
+  Object.keys(docEls).forEach(k=>docEls[k].classList.toggle("dim",!!q));});
 
 fit();
 </script>
