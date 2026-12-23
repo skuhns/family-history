@@ -20,6 +20,32 @@
 - Rights: U.S. federal record, public domain. Re-citable; get the exact NARA roll/district
   before print use.
 
+## SRC-montgomery — Historical and Biographical Annals of Berks County, PA (1909)
+- Files: `montgomery-kuhns-biography.txt` (clean extract) + `montgomery-berks-annals-kuhns.html`
+  + `paroots-berks-annals-kuhns.html` (archived transcriptions).
+- Morton L. Montgomery, *Historical and Biographical Annals of Berks County, Pa.* (J.H. Beers,
+  1909), vol. II, p. 1183 — biography of James A. Kuhns.
+- **Evidence weight: MEDIUM-HIGH (published, detailed, near-contemporary).** Documents
+  Jonathan Kuhns m. Judith Lichtenwalner (1801–1876) → son Elias (b.1829) → Orwin (b.1865) m.
+  Anna Wisser. Does NOT name Jonathan's parents. Public domain.
+
+## SRC-jordanluth — Jordan Lutheran Cemetery transcription (Orefield, Lehigh Co.)
+- File: `jordan-lutheran-cemetery-K.html` (interment.net, surnames K).
+- **Evidence weight: MEDIUM-HIGH (transcribed primary — gravestones).** Confirms Jonathan &
+  Judith Kuhns, Henry Kuhns "s/o Jonathan and Judith", Elias d.1912, and **Johan Philip Kuntz
+  b. Jun 3 1762 d. Jan 3 1832** + "Eva w/o Philip" (1788–1854). Original stones; the transcription
+  itself should be spot-checked against a photo (Find A Grave) before print.
+
+## SRC-shaub — Kuhns Genealogy (Shaub, 1910)
+- File: `../published-genealogies/kuhns-genealogy-shaub-1910.pdf` (archive.org, 1.97 MB).
+- Philip H. Shaub, *Kuhns Genealogy* (1910). Public domain. Centers on the Northampton/
+  Westmoreland (western PA) Kuhns branch — search it for any Upper Macungie / Jonathan / 1762 tie.
+
+## SRC-fag-orwin — Find A Grave: Orwin Elias Kuhns
+- Memorial 173332391 (Jordan Lutheran Cem.). Backbone family-link record for Orwin's parents,
+  spouse (Anna Wisser), and children (incl. Peter 1908–1997). Blocks automated fetch — view/screenshot
+  in the browser and save the image. Rights: FindAGrave (cite, don't republish photos w/o permission).
+
 ## SRC-lehigh — History of Lehigh County, Pennsylvania (county history)
 - File: `history-of-lehigh-county-kuntz-kuhns.pdf` — "KUNTZ FAMILY" section, pp. 759–760,
   plus a "Henry Kuntz" portrait engraving. Digitized by Google.
