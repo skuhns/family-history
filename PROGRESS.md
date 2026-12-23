@@ -3,36 +3,31 @@
 Read this first each session. Newest entry on top.
 
 ## Current state
-- **Phase:** Step 2 (record verification). Both lines now built out via a browser pass driving the
-  user's logged-in Chrome over CDP (see `tools/browser-setup.md`). tree.json = 31 persons / 40 rels.
-- **Paternal (Kuhns) — spine Find A Grave–confirmed at Jordan Lutheran:** Peter (1908 Chapman →
-  1997 Coudersport) ← Orwin (1868–1940) & Anna Wisser (1871–1951) ← Elias (1829–1912) & Lydia
-  Tagert (1835–1925) ← Jonathan (1795 Fogelsville – 1881 Upper Macungie) & Judith Lichtenwalner
-  (1801–1876). **Jonathan→John Phillip Kuntz (1762–1832) upgraded weak→likely** (FG lists Kuntz as
-  his father); primary baptism register still needed. Immigrant-chain above Kuntz stays DEBUNKED.
-  New branches: **Wisser** (Jesse 1829–1911 & Malinda Muthhard 1833–1904) and **Walter** (Thomas
-  Shearman 1880–1937 & Helen May Miller 1888–1918). Grace Sarah Walter (1915–2004) VERIFIED.
-- **Maternal (Mobley) — UNLOCKED and built 6 generations deep** from Ramon Mobley's 2005 obituary
-  (Indianapolis) + Find A Grave: Ramona ← Ramon (1928–2005) & Martha Osborn (1932–2011) ← Irvin
-  Eugene (1898–1976) & Virgal Galbraith (1900–1973) ← Jacob (1865–1929) & Jennie Bottorff
-  (1867–1944) ← Jesse Ralph Mobley (1818–1895) & Elnora McFall / Milton Bottorff (1826–1926) &
-  Sarah Wilson ← John Lewis Mobley (1790–1842). See `research/findings-mobley-maternal.md`.
-- **Sources archived:** Montgomery Berks Annals bio, Jordan Lutheran cemetery transcription, Shaub
-  1910 PDF, Roberts 1914 Lehigh history; Ramon Mobley obituary; FG captures (ramon, jacob).
+- **Phase:** Collect/enrich/archive campaign (see `GOAL.md`). Both lines built deep; `data/tree.json`
+  = **108 persons / 181 relationships** (direct ancestors + siblings at each generation). Published
+  **private** at github.com/skuhns/family-history.
+- **Board** (`board/index.html`) is generated from tree.json by `tools/build-board.py`: left-to-right
+  pedigree, evidence colors, "show relatives" toggle, detail panel with Parents/Spouse/Siblings/
+  Children links and a **Photos & records** thumbnail grid.
+- **Local source archive** (`sources/<line>/graves|census|records/`, wired into panels by
+  `tools/attach-media.py`): 28 Find A Grave headstone/portrait photos for the direct line + 4 census
+  record images (Osborn 1940/1910, Galbraith 1910/1880). Earlier: Montgomery Berks Annals bio, Jordan
+  Lutheran cemetery transcription, Shaub 1910 PDF, Roberts 1914 Lehigh history, Ramon Mobley obituary.
+- **Paternal (Kuhns):** Peter (1908–1997) ← Orwin (1868–1940) & Anna Wisser (1871–1951) ← Elias
+  (1829–1912) & Lydia Tagert (1835–1925) ← Jonathan (1795–1881) & Judith Lichtenwalner (1801–1876);
+  Jonathan→John Phillip Kuntz (1762–1832) = likely (FG); immigrant chain above Kuntz DEBUNKED. Grace
+  Sarah Walter (1915–2004) ← Thomas Shearman Walter & Helen May Miller.
+- **Maternal (Mobley):** Ramona ← Ramon (1928–2005) & Martha Osborn (1932–2011) ← Irvin (1898–1976)
+  & Virgal Galbraith (1900–1973) ← Jacob (1865–1929) & Jennie Bottorff (1867–1944) ← Jesse Ralph
+  Mobley (1818–1895) / Milton Bottorff (1826–1926). Osborn: Martha ← Merritt S. (b.~1898 KS) ←
+  **Stephen B. Osborn (b.~1858)**. Galbraith: Virgal ← James T. (b.~1876) & Ada ← Rebecca (b.~1835).
 - **Open gaps / next actions:**
-  1. Jordan Lutheran baptism register (FamilySearch cat. 293199) → PROVE Jonathan's father (Kuntz).
-  2. Martha Osborn's parents; Virgal Galbraith's parents (census, Indianapolis ~1900–1940).
-  3. Census corroboration of the FG-linked generations (Mobley IN 1850–1880; Kuhns Upper Macungie).
-  4. Peter↔Grace marriage is still family-sourced (FG links no spouse) — find a marriage/census record.
-- **Browser:** WORKING via CDP scripts against the logged-in Chrome (:9222) — no MCP/restart needed.
-
-## What I still need to start Step 1
-- Family name and line (surname; earliest ancestor known → which living-or-recent relative).
-- Existing data: GEDCOM export (best), Ancestry/FamilySearch link, or a typed list of
-  names/dates/places. Letters, photos, documents can be dropped into `sources/incoming/`.
-- Places and rough dates known.
-- Stories/legends passed down (true or not).
-- Target length and who the readers are.
+  1. Complete sibling lists at every generation (parallel Find A Grave sweep in progress).
+  2. Jordan Lutheran baptism register (FamilySearch cat. 293199) → PROVE Jonathan→Kuntz.
+  3. Maiden names: Hazel Osborn, Ada Galbraith, Elnora McFall's & Sarah Wilson's parents.
+  4. Census corroboration + image capture for the Kuhns spine (Upper Macungie 1850–1920).
+  5. Peter↔Grace marriage record (still family-sourced).
+- **Browser:** CDP scripts against the logged-in Chrome (:9222) — paid Ancestry + FamilySearch + FG.
 
 ## Log
 ### 2026-12-23 — Browser pass: maternal line unlocked, paternal spine verified
