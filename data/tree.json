@@ -3070,6 +3070,307 @@
       "birth": {
         "date": "abt 1872"
       }
+    },
+    {
+      "id": "aeneas-galbraith-2",
+      "name": "Aeneas Sharp Galbraith Sr",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "Parent of aeneas-galbraith. Find A Grave #40412322.",
+      "birth": {
+        "date": "abt 1791"
+      },
+      "death": {
+        "date": "abt 1867"
+      }
+    },
+    {
+      "id": "catherine-galbraith",
+      "name": "Catherine Wynn Galbraith",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "Parent of aeneas-galbraith. Find A Grave #32263844.",
+      "birth": {
+        "date": "abt 1804"
+      },
+      "death": {
+        "date": "abt 1859"
+      }
+    },
+    {
+      "id": "armstead-pumphrey",
+      "name": "Armstead M Pumphrey",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "Parent of catharine-pumphrey. Find A Grave #35505326.",
+      "birth": {
+        "date": "abt 1823"
+      },
+      "death": {
+        "date": "abt 1865"
+      }
+    },
+    {
+      "id": "thirsa-pumphrey",
+      "name": "Thirsa Alley Pumphrey",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ],
+      "notes": "Parent of catharine-pumphrey. Find A Grave #35505850.",
+      "birth": {
+        "date": "abt 1824"
+      },
+      "death": {
+        "date": "abt 1905"
+      }
+    },
+    {
+      "id": "johannes-lichtenwalter",
+      "name": "1LT Johannes \"John\" Lichtenwalter II",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of georg-lichtenwalner. Find A Grave #15070670.",
+      "birth": {
+        "date": "abt 1733"
+      },
+      "death": {
+        "date": "abt 1794"
+      }
+    },
+    {
+      "id": "catharina-lichtenwalter",
+      "name": "Catharina Catherine Stettler Lichtenwalter",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of georg-lichtenwalner. Find A Grave #15070663.",
+      "birth": {
+        "date": "abt 1744"
+      },
+      "death": {
+        "date": "abt 1802"
+      }
+    },
+    {
+      "id": "johannes-wieser",
+      "name": "Johannes George Wieser",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of jacob-wisser. Find A Grave #219358421. FLAG: FG links father Johannes George Wieser, but the bio names Daniel Wisser — parentage uncertain.",
+      "birth": {
+        "date": "abt 1760"
+      },
+      "death": {
+        "date": "abt 1810"
+      }
+    },
+    {
+      "id": "elizabeth-wieser",
+      "name": "Elizabeth Anna Kohler Wieser",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of jacob-wisser. Find A Grave #76061141. FLAG: FG links father Johannes George Wieser, but the bio names Daniel Wisser — parentage uncertain.",
+      "birth": {
+        "date": "abt 1764"
+      },
+      "death": {
+        "date": "abt 1844"
+      }
+    },
+    {
+      "id": "henry-davidheiser",
+      "name": "Henry Davidheiser",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of anna-davidheiser. Find A Grave #121748720.",
+      "birth": {
+        "date": "abt 1836"
+      }
+    },
+    {
+      "id": "jacob-mohr",
+      "name": "Pvt Jacob Mohr II",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of lydia-mohr. Find A Grave #18830598.",
+      "birth": {
+        "date": "abt 1772"
+      },
+      "death": {
+        "date": "abt 1824"
+      }
+    },
+    {
+      "id": "anna-mohr",
+      "name": "Anna Maria Kern Mohr",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of lydia-mohr. Find A Grave #80208272.",
+      "birth": {
+        "date": "abt 1780"
+      },
+      "death": {
+        "date": "abt 1804"
+      }
+    },
+    {
+      "id": "thomas-walter-2",
+      "name": "Thomas Walter",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of allen-f-walter. Find A Grave #131238869.",
+      "birth": {
+        "date": "abt 1813"
+      },
+      "death": {
+        "date": "abt 1877"
+      }
+    },
+    {
+      "id": "matilda-walter",
+      "name": "Matilda Weber Walter",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of allen-f-walter. Find A Grave #131239597.",
+      "birth": {
+        "date": "abt 1823"
+      },
+      "death": {
+        "date": "abt 1911"
+      }
+    },
+    {
+      "id": "jacob-doney",
+      "name": "Jacob Reinert Doney",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of sarah-doney. Find A Grave #41183525.",
+      "birth": {
+        "date": "abt 1834"
+      },
+      "death": {
+        "date": "abt 1908"
+      }
+    },
+    {
+      "id": "eva-doney",
+      "name": "Eva Esterly Doney",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of sarah-doney. Find A Grave #136116694.",
+      "birth": {
+        "date": "abt 1821"
+      },
+      "death": {
+        "date": "abt 1896"
+      }
+    },
+    {
+      "id": "georg-miller",
+      "name": "Lieut Georg Miller",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of charles-g-miller. Find A Grave #18881160.",
+      "birth": {
+        "date": "abt 1794"
+      },
+      "death": {
+        "date": "abt 1869"
+      }
+    },
+    {
+      "id": "catharine-miller",
+      "name": "Catharine Schantz Miller",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of charles-g-miller. Find A Grave #31613653.",
+      "birth": {
+        "date": "abt 1799"
+      },
+      "death": {
+        "date": "abt 1865"
+      }
+    },
+    {
+      "id": "daniel-wagner",
+      "name": "Daniel Wagner",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of ellen-wagner. Find A Grave #31613545.",
+      "birth": {
+        "date": "abt 1817"
+      },
+      "death": {
+        "date": "abt 1886"
+      }
+    },
+    {
+      "id": "judith-wagner",
+      "name": "Judith Garman Wagner",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ],
+      "notes": "Parent of ellen-wagner. Find A Grave #31613374.",
+      "birth": {
+        "date": "abt 1817"
+      },
+      "death": {
+        "date": "abt 1892"
+      }
     }
   ],
   "relationships": [
@@ -6060,6 +6361,249 @@
       "parent": "ellen-wagner",
       "child": "george-miller",
       "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "aeneas-galbraith-2",
+      "child": "aeneas-galbraith",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catherine-galbraith",
+      "child": "aeneas-galbraith",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "aeneas-galbraith-2",
+      "b": "catherine-galbraith",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "armstead-pumphrey",
+      "child": "catharine-pumphrey",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "thirsa-pumphrey",
+      "child": "catharine-pumphrey",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "armstead-pumphrey",
+      "b": "thirsa-pumphrey",
+      "sourceRefs": [
+        "SRC-fg-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johannes-lichtenwalter",
+      "child": "georg-lichtenwalner",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catharina-lichtenwalter",
+      "child": "georg-lichtenwalner",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "johannes-lichtenwalter",
+      "b": "catharina-lichtenwalter",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johannes-wieser",
+      "child": "jacob-wisser",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elizabeth-wieser",
+      "child": "jacob-wisser",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "johannes-wieser",
+      "b": "elizabeth-wieser",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-davidheiser",
+      "child": "anna-davidheiser",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-mohr",
+      "child": "lydia-mohr",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-mohr",
+      "child": "lydia-mohr",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "jacob-mohr",
+      "b": "anna-mohr",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "thomas-walter-2",
+      "child": "allen-f-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "matilda-walter",
+      "child": "allen-f-walter",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "thomas-walter-2",
+      "b": "matilda-walter",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jacob-doney",
+      "child": "sarah-doney",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "eva-doney",
+      "child": "sarah-doney",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "jacob-doney",
+      "b": "eva-doney",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "georg-miller",
+      "child": "charles-g-miller",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catharine-miller",
+      "child": "charles-g-miller",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "georg-miller",
+      "b": "catharine-miller",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "daniel-wagner",
+      "child": "ellen-wagner",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "judith-wagner",
+      "child": "ellen-wagner",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fag-kuhns"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "daniel-wagner",
+      "b": "judith-wagner",
       "sourceRefs": [
         "SRC-fag-kuhns"
       ]
