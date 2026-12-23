@@ -104,16 +104,16 @@ const P={
   "kevin-kuhns":{name:"Kevin Robert Kuhns",sex:"M",place:"Pennsylvania",living:"y",notes:"Sam's father. Siblings: Timothy Edwin, Douglas Allen."},
   "robert-kuhns":{name:"Robert Frank Kuhns",sex:"M",birth:"1935",place:"Pennsylvania",living:true,notes:"Paternal grandfather."},
   "jean-miller":{name:"Jean Fay Miller",sex:"F",living:"?",notes:"Paternal grandmother (maiden: Miller)."},
-  "peter-kuhns":{name:"Peter Frank Kuhns",sex:"M",birth:"1908",death:"1997"},
-  "grace-walter":{name:"Grace Sarah Walter",sex:"F",birth:"1915",death:"2004"},
-  "orwin-kuhns":{name:"Orwin Elias Kuhns",sex:"M",birth:"1868",death:"1940"},
+  "peter-kuhns":{name:"Peter Frank Kuhns",sex:"M",birth:"1908",death:"1997",notes:"Son of Orwin & Anna (proven via Find A Grave family link)."},
+  "grace-walter":{name:"Grace Sarah Walter",sex:"F",birth:"1915?",death:"2004?",notes:"UNVERIFIED — the whole Walter branch is an open claim. Tree says father Thomas S. Walter (1881–1937), mother maybe Helen Walter (1888–1918). Confirm via census + Find A Grave."},
+  "orwin-kuhns":{name:"Orwin Elias Kuhns",sex:"M",birth:"1868",death:"1940",place:"Lehigh County, PA",notes:"Bur. Jordan Lutheran Cem., Orefield. Birth-year conflict: 1868 (stone) vs 1865 (Montgomery 1909)."},
   "anna-wisser":{name:"Anna Maria M. Wisser",sex:"F",birth:"1871",death:"1951"},
-  "elias-kuhns":{name:"Elias Kuhns",sex:"M",birth:"1829",death:"1912",place:"Lehigh County, PA"},
-  "lydia-fagert":{name:"Lydia Fagert",sex:"F",birth:"1835",death:"1925"},
-  "jonathan-kuhns":{name:"Jonathan George Kuhns",sex:"M",notes:"A Jonathan Kuhns is taxed in Upper Macungie Twp. in 1863 (income $46)."},
-  "jonathan-wife":{name:"[Lichtenwalter?] Kuhns",sex:"F",notes:"Tree labels Elias's mother 'Lichtenwalter Kuhns' — uncertain."},
-  "john-phillip-kuntz":{name:"John Phillip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"Deepest claimed ancestor. Kuntz→Kuhns. Not yet tied to the 1692 immigrant John Jacob Kuntz."},
-  "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765",death:"1836"},
+  "elias-kuhns":{name:"Elias Kuhns",sex:"M",birth:"Jan 12, 1829",death:"1912",place:"Upper Macungie, Lehigh Co.",notes:"Son of Jonathan. Shoemaker, then farmed his father's 122-acre Upper Macungie farm. Member, Jordan Lutheran. m1 Hettie Roth; m2 Lydia Tagert."},
+  "lydia-tagert":{name:"Lydia Tagert",sex:"F",birth:"1835",death:"1925",notes:"Maiden name Tagert/Taggert — CORRECTED from the tree's 'Fagert'. Orwin's mother."},
+  "jonathan-kuhns":{name:"Jonathan Kuhns",sex:"M",place:"Upper Macungie, Lehigh Co.",notes:"DEEPEST PROVEN ancestor. Upper Macungie farmer; bur. Jordan Lutheran; 14 children incl. Elias. His own parents are UNKNOWN. ('George' middle name unsupported.) A 'Jonathan Kuhns' is taxed here in 1863 (income $46)."},
+  "judith-lichtenwalner":{name:"Judith Lichtenwalner",sex:"F",birth:"1801",death:"1876",notes:"Wife of Jonathan Kuhns; bur. Jordan Lutheran. Resolves the old '[Lichtenwalter?]' card."},
+  "john-phillip-kuntz":{name:"Johan Philip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"A REAL Lehigh man (bur. Jordan Lutheran) — but his link to Jonathan is only POSSIBLE, and the tree's chain from him up to the 1692 immigrant is UNSUPPORTED (wrong Philip — the documented one, b.1747, moved to western PA). NOT a confirmed ancestor."},
+  "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765?",death:"1836?",notes:"Claimed wife of Philip Kuntz — UNSUPPORTED & contradicted (cemetery names Philip's wife 'Eva'). Unverified tree claim only."},
   "ramona-mobley":{name:"Ramona Mobley",sex:"F",living:"y",notes:"Sam's mother (confirmed). 'Mobley' likely maiden name."},
   "martha-mobley":{name:"Martha Mobley",sex:"F",living:"?",notes:"Ramona's mother. No dates/places yet."},
   "mgf-unknown":{name:"[maternal grandfather — pending]",sex:"M",living:"?",notes:"Name not yet recalled."}
@@ -121,26 +121,35 @@ const P={
 const LINKS=[
   ["kevin-kuhns","sam-kuhns","likely"],["ramona-mobley","sam-kuhns","likely"],
   ["robert-kuhns","kevin-kuhns","likely"],["jean-miller","kevin-kuhns","likely"],
-  ["peter-kuhns","robert-kuhns","tree-claim"],["grace-walter","robert-kuhns","tree-claim"],
-  ["orwin-kuhns","peter-kuhns","tree-claim"],["anna-wisser","peter-kuhns","tree-claim"],
-  ["elias-kuhns","orwin-kuhns","tree-claim"],["lydia-fagert","orwin-kuhns","tree-claim"],
-  ["jonathan-kuhns","elias-kuhns","tree-claim"],["jonathan-wife","elias-kuhns","tree-claim"],
-  ["john-phillip-kuntz","jonathan-kuhns","tree-claim"],["maria-steininger","jonathan-kuhns","tree-claim"],
+  ["peter-kuhns","robert-kuhns","likely"],["grace-walter","robert-kuhns","likely"],
+  ["orwin-kuhns","peter-kuhns","proven"],["anna-wisser","peter-kuhns","proven"],
+  ["elias-kuhns","orwin-kuhns","proven"],["lydia-tagert","orwin-kuhns","proven"],
+  ["jonathan-kuhns","elias-kuhns","proven"],["judith-lichtenwalner","elias-kuhns","proven"],
+  ["john-phillip-kuntz","jonathan-kuhns","weak"],["maria-steininger","jonathan-kuhns","weak"],
   ["martha-mobley","ramona-mobley","weak"],["mgf-unknown","ramona-mobley","weak"]
 ];
 const SRC={
   "SRC-tree":{t:"Ancestry tree (claims, not proof)",kind:"User tree",img:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",file:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",anchor:"robert-kuhns",tx:10,ty:-158},
   "SRC-tax1863":{t:"1863 U.S. tax list, Upper Macungie",kind:"Primary record",img:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",file:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",anchor:"jonathan-kuhns",tx:10,ty:-158},
-  "SRC-lehigh":{t:"History of Lehigh County — Kuntz family",kind:"County history",img:"../sources/kuhns-paternal/previews/lehigh-01.jpg",file:"../sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf",anchor:"john-phillip-kuntz",tx:10,ty:-158}
+  "SRC-lehigh":{t:"Lehigh Co. history — Kuntz (immigrant) branch; NOT confirmed as this family",kind:"County history (context)",img:"../sources/kuhns-paternal/previews/lehigh-01.jpg",file:"../sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf",anchor:"john-phillip-kuntz",tx:10,ty:-158}
+};
+// document sources shown in the detail panel (no floating tile)
+const DSRC={
+  "SRC-montgomery":{kind:"Published genealogy",t:"Montgomery, Berks County Annals (1909) — James A. Kuhns bio",file:"../sources/kuhns-paternal/montgomery-kuhns-biography.txt"},
+  "SRC-jordanluth":{kind:"Cemetery transcription",t:"Jordan Lutheran Cemetery, Orefield (interment.net)",file:"../sources/kuhns-paternal/jordan-lutheran-cemetery-K.html"},
+  "SRC-fag-orwin":{kind:"Gravestone index",t:"Find A Grave: Orwin Elias Kuhns (#173332391) + linked family",file:"https://www.findagrave.com/memorial/173332391/orwin-elias-kuhns"},
+  "SRC-shaub":{kind:"Published genealogy",t:"Shaub, Kuhns Genealogy (1910)",file:"../sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf"}
 };
 const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral","SRC-tree"],"robert-kuhns":["oral","SRC-tree"],
-  "jean-miller":["oral","SRC-tree"],"peter-kuhns":["SRC-tree"],"grace-walter":["SRC-tree"],
-  "orwin-kuhns":["SRC-tree"],"anna-wisser":["SRC-tree"],"elias-kuhns":["SRC-tree"],"lydia-fagert":["SRC-tree"],
-  "jonathan-kuhns":["SRC-tree","SRC-tax1863"],"jonathan-wife":["SRC-tree"],
-  "john-phillip-kuntz":["SRC-tree","SRC-lehigh"],"maria-steininger":["SRC-tree"],
+  "jean-miller":["oral","SRC-tree"],"peter-kuhns":["SRC-fag-orwin","SRC-tree"],"grace-walter":["SRC-tree"],
+  "orwin-kuhns":["SRC-fag-orwin","SRC-montgomery","SRC-tree"],"anna-wisser":["SRC-fag-orwin","SRC-montgomery"],
+  "elias-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-tree"],"lydia-tagert":["SRC-montgomery","SRC-fag-orwin"],
+  "jonathan-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-tax1863","SRC-lehigh"],"judith-lichtenwalner":["SRC-montgomery","SRC-jordanluth"],
+  "john-phillip-kuntz":["SRC-jordanluth","SRC-tree","SRC-lehigh"],"maria-steininger":["SRC-tree"],
   "ramona-mobley":["oral"],"martha-mobley":["oral"],"mgf-unknown":[]};
 const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5a3a",stated:"#9a9488"};
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
+const ALLSRC=Object.assign({},SRC,DSRC);
 
 /* ---------- left-to-right pedigree layout (tidy tree) ---------- */
 const parents={}, childEv={};
@@ -223,7 +232,7 @@ panel.querySelector(".close").onclick=closePanel;
 function openPerson(id){const p=P[id],ev=childEv[id]||"stated";
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"dates unknown";
   const srcs=(PSRC[id]||[]).map(key=>{if(key==="oral")return `<div class="srcitem"><span class="t">${ORAL.t}</span></div>`;
-    const o=SRC[key];return `<div class="srcitem"><span class="t">${o.kind}:</span> ${o.t}<br><a href="${o.file}" target="_blank">open the document ↗</a><img class="srcimg" src="${o.img}"></div>`;}).join("")
+    const o=ALLSRC[key];if(!o)return "";return `<div class="srcitem"><span class="t">${o.kind}:</span> ${o.t}<br><a href="${o.file}" target="_blank">open the document ↗</a>${o.img?`<img class="srcimg" src="${o.img}">`:""}</div>`;}).join("")
     ||'<div class="srcitem" style="color:#a39a88">No source attached yet — a research target.</div>';
   const liv=(p.living===true||p.living==="y");
   body.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates}${p.place?" · "+p.place:""}</div>

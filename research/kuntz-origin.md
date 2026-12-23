@@ -1,3 +1,7 @@
+> **RESOLVED (2026-12-23):** this immigrant Kuntz line is **NOT** Sam's documented ancestry —
+> the Ancestry tree grafted it on wrongly. See `findings-deep-spine-kuntz-bridge.md`. Kept below
+> as reference for the immigrant branch itself.
+
 # Kuntz / Kuhns immigrant origin — from the Lehigh County history
 
 All facts below are as stated in SRC-lehigh (History of Lehigh County, PA, pp. 759–760).
