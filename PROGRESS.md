@@ -3,29 +3,28 @@
 Read this first each session. Newest entry on top.
 
 ## Current state
-- **Phase:** Step 2 (record verification) largely done for the paternal line via a 5-agent
-  free-source research campaign. Tree + board reconciled to the evidence.
-- **Paternal line — now DOCUMENTED back to Jonathan Kuhns & Judith Lichtenwalner** (Montgomery
-  1909 + Jordan Lutheran cemetery). Elias→Orwin→Peter all proven (Find A Grave + Montgomery).
-  Corrections applied: Lydia **Tagert** (not Fagert); Jonathan's wife = **Judith Lichtenwalner**;
-  dropped unsupported "George".
-- **Immigrant bridge DEBUNKED:** the Ancestry tree's chain from Johan Philip Kuntz (1762) up to
-  the 1692 immigrant John Jacob Kuntz is unsupported — it grafted the wrong Philip (b.1747, who
-  moved to western PA). Philip-1762 is real but only a *possible* father of Jonathan. "Maria
-  Steininger" as his wife is unsupported (cemetery says "Eva"). See
-  `research/findings-deep-spine-kuntz-bridge.md`.
-- **Walter/Grace branch (Robert's mother's side): UNVERIFIED** — open claim pending records.
-- **Maternal (Mobley): not-found** — unsearchable without anchors. Still needs state/decade +
-  grandfather's name from Sam.
-- **Sources archived:** Montgomery Berks Annals bio, Jordan Lutheran cemetery transcription,
-  Shaub 1910 Kuhns Genealogy PDF, Roberts 1914 Lehigh County history (citation + full Kuntz text).
-- **Next actions (browser pass — Ancestry/FamilySearch login):**
-  1. Jordan Lutheran baptism register (FamilySearch cat. 293199) → Jonathan's father (settles Philip-1762 link).
-  2. Census: Peter in Orwin's household (1910/1920), Orwin's 1900 birth year, Elias/Jonathan 1850–1870 Upper Macungie.
-  3. Walter branch: FindAGrave (follow Peter's memorial→spouse) + census for Grace & Thomas Walter.
-  4. 1863 tax image permalink (FamilySearch coll. 2075263, PA Dist. 6, Roll 29).
-- **Browser:** setup prepped (`tools/browser-setup.md`); user chose "reuse real Chrome" via a
-  dedicated logged-in profile. Wire up after login (Playwright MCP + restart).
+- **Phase:** Step 2 (record verification). Both lines now built out via a browser pass driving the
+  user's logged-in Chrome over CDP (see `tools/browser-setup.md`). tree.json = 31 persons / 40 rels.
+- **Paternal (Kuhns) — spine Find A Grave–confirmed at Jordan Lutheran:** Peter (1908 Chapman →
+  1997 Coudersport) ← Orwin (1868–1940) & Anna Wisser (1871–1951) ← Elias (1829–1912) & Lydia
+  Tagert (1835–1925) ← Jonathan (1795 Fogelsville – 1881 Upper Macungie) & Judith Lichtenwalner
+  (1801–1876). **Jonathan→John Phillip Kuntz (1762–1832) upgraded weak→likely** (FG lists Kuntz as
+  his father); primary baptism register still needed. Immigrant-chain above Kuntz stays DEBUNKED.
+  New branches: **Wisser** (Jesse 1829–1911 & Malinda Muthhard 1833–1904) and **Walter** (Thomas
+  Shearman 1880–1937 & Helen May Miller 1888–1918). Grace Sarah Walter (1915–2004) VERIFIED.
+- **Maternal (Mobley) — UNLOCKED and built 6 generations deep** from Ramon Mobley's 2005 obituary
+  (Indianapolis) + Find A Grave: Ramona ← Ramon (1928–2005) & Martha Osborn (1932–2011) ← Irvin
+  Eugene (1898–1976) & Virgal Galbraith (1900–1973) ← Jacob (1865–1929) & Jennie Bottorff
+  (1867–1944) ← Jesse Ralph Mobley (1818–1895) & Elnora McFall / Milton Bottorff (1826–1926) &
+  Sarah Wilson ← John Lewis Mobley (1790–1842). See `research/findings-mobley-maternal.md`.
+- **Sources archived:** Montgomery Berks Annals bio, Jordan Lutheran cemetery transcription, Shaub
+  1910 PDF, Roberts 1914 Lehigh history; Ramon Mobley obituary; FG captures (ramon, jacob).
+- **Open gaps / next actions:**
+  1. Jordan Lutheran baptism register (FamilySearch cat. 293199) → PROVE Jonathan's father (Kuntz).
+  2. Martha Osborn's parents; Virgal Galbraith's parents (census, Indianapolis ~1900–1940).
+  3. Census corroboration of the FG-linked generations (Mobley IN 1850–1880; Kuhns Upper Macungie).
+  4. Peter↔Grace marriage is still family-sourced (FG links no spouse) — find a marriage/census record.
+- **Browser:** WORKING via CDP scripts against the logged-in Chrome (:9222) — no MCP/restart needed.
 
 ## What I still need to start Step 1
 - Family name and line (surname; earliest ancestor known → which living-or-recent relative).
@@ -36,6 +35,13 @@ Read this first each session. Newest entry on top.
 - Target length and who the readers are.
 
 ## Log
+### 2026-12-23 — Browser pass: maternal line unlocked, paternal spine verified
+- Wired the logged-in Chrome via CDP scripts (read bot-walled legacy.com + Find A Grave).
+- Mobley obituary (Ramon, Indianapolis Star 2005) → built maternal line 6 generations deep.
+- Find A Grave pass confirmed the Kuhns spine at Jordan Lutheran; dated Jonathan (1795–1881);
+  upgraded Kuntz→Jonathan to likely; added Wisser & Walter branches; verified Grace Walter.
+- tree.json 31 persons/40 rels; board + detail sources updated; 2 findings docs added.
+
 ### 2026-12-23 — Docs ingested, paternal line built, board v1
 - Received the 3 Kuhns docs; archived to `sources/kuhns-paternal/` with `sources.md` manifest.
 - Read all three: Ancestry tree screenshot (full paternal spine), 1863 Upper Macungie tax list
