@@ -114,9 +114,11 @@ const P={
   "judith-lichtenwalner":{name:"Judith Lichtenwalner",sex:"F",birth:"1801",death:"1876",notes:"Wife of Jonathan Kuhns; bur. Jordan Lutheran. Resolves the old '[Lichtenwalter?]' card."},
   "john-phillip-kuntz":{name:"Johan Philip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"A REAL Lehigh man (bur. Jordan Lutheran) — but his link to Jonathan is only POSSIBLE, and the tree's chain from him up to the 1692 immigrant is UNSUPPORTED (wrong Philip — the documented one, b.1747, moved to western PA). NOT a confirmed ancestor."},
   "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765?",death:"1836?",notes:"Claimed wife of Philip Kuntz — UNSUPPORTED & contradicted (cemetery names Philip's wife 'Eva'). Unverified tree claim only."},
-  "ramona-mobley":{name:"Ramona Mobley",sex:"F",living:"y",notes:"Sam's mother (confirmed). 'Mobley' likely maiden name."},
-  "martha-mobley":{name:"Martha Mobley",sex:"F",living:"?",notes:"Ramona's mother. No dates/places yet."},
-  "mgf-unknown":{name:"[maternal grandfather — pending]",sex:"M",living:"?",notes:"Name not yet recalled."}
+  "ramona-mobley":{name:"Ramona (Mobley) Kuhns",sex:"F",living:"y",notes:"Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'."},
+  "ramon-mobley":{name:"Ramon L. \"Ray\" Mobley",sex:"M",birth:"Dec 15, 1928",death:"2005",place:"Southport / Indianapolis, IN",notes:"Sam's maternal grandfather. Army vet; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Entombed Crown Hill Cemetery."},
+  "martha-osborn":{name:"Martha (Osborn) Mobley",sex:"F",living:"?",notes:"Sam's maternal grandmother; maiden Osborn, of Indianapolis. m. Ramon July 3, 1953."},
+  "irvin-mobley":{name:"Irvin Mobley",sex:"M",place:"Indiana",notes:"Ramon's father (per obituary)."},
+  "virgil-mobley":{name:"Virgil Mobley",sex:"F",notes:"Ramon's mother (per obituary, 'Irvin and Virgil Mobley'). Name 'Virgil' as printed — verify."}
 };
 const LINKS=[
   ["kevin-kuhns","sam-kuhns","likely"],["ramona-mobley","sam-kuhns","likely"],
@@ -126,7 +128,8 @@ const LINKS=[
   ["elias-kuhns","orwin-kuhns","proven"],["lydia-tagert","orwin-kuhns","proven"],
   ["jonathan-kuhns","elias-kuhns","proven"],["judith-lichtenwalner","elias-kuhns","proven"],
   ["john-phillip-kuntz","jonathan-kuhns","weak"],["maria-steininger","jonathan-kuhns","weak"],
-  ["martha-mobley","ramona-mobley","weak"],["mgf-unknown","ramona-mobley","weak"]
+  ["ramon-mobley","ramona-mobley","proven"],["martha-osborn","ramona-mobley","proven"],
+  ["irvin-mobley","ramon-mobley","proven"],["virgil-mobley","ramon-mobley","proven"]
 ];
 const SRC={
   "SRC-tree":{t:"Ancestry tree (claims, not proof)",kind:"User tree",img:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",file:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",anchor:"robert-kuhns",tx:10,ty:-158},
@@ -138,7 +141,8 @@ const DSRC={
   "SRC-montgomery":{kind:"Published genealogy",t:"Montgomery, Berks County Annals (1909) — James A. Kuhns bio",file:"../sources/kuhns-paternal/montgomery-kuhns-biography.txt"},
   "SRC-jordanluth":{kind:"Cemetery transcription",t:"Jordan Lutheran Cemetery, Orefield (interment.net)",file:"../sources/kuhns-paternal/jordan-lutheran-cemetery-K.html"},
   "SRC-fag-orwin":{kind:"Gravestone index",t:"Find A Grave: Orwin Elias Kuhns (#173332391) + linked family",file:"https://www.findagrave.com/memorial/173332391/orwin-elias-kuhns"},
-  "SRC-shaub":{kind:"Published genealogy",t:"Shaub, Kuhns Genealogy (1910)",file:"../sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf"}
+  "SRC-shaub":{kind:"Published genealogy",t:"Shaub, Kuhns Genealogy (1910)",file:"../sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf"},
+  "SRC-ramon-obit":{kind:"Obituary",t:"Ramon L. 'Ray' Mobley obituary, Indianapolis Star, 2005",file:"../sources/mobley-maternal/ramon-mobley-obituary-2005.txt"}
 };
 const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral","SRC-tree"],"robert-kuhns":["oral","SRC-tree"],
   "jean-miller":["oral","SRC-tree"],"peter-kuhns":["SRC-fag-orwin","SRC-tree"],"grace-walter":["SRC-tree"],
@@ -146,7 +150,8 @@ const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral","SRC-tree"],"robert-kuhns
   "elias-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-tree"],"lydia-tagert":["SRC-montgomery","SRC-fag-orwin"],
   "jonathan-kuhns":["SRC-montgomery","SRC-jordanluth","SRC-tax1863","SRC-lehigh"],"judith-lichtenwalner":["SRC-montgomery","SRC-jordanluth"],
   "john-phillip-kuntz":["SRC-jordanluth","SRC-tree","SRC-lehigh"],"maria-steininger":["SRC-tree"],
-  "ramona-mobley":["oral"],"martha-mobley":["oral"],"mgf-unknown":[]};
+  "ramona-mobley":["SRC-ramon-obit","oral"],"ramon-mobley":["SRC-ramon-obit"],"martha-osborn":["SRC-ramon-obit"],
+  "irvin-mobley":["SRC-ramon-obit"],"virgil-mobley":["SRC-ramon-obit"]};
 const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5a3a",stated:"#9a9488"};
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 const ALLSRC=Object.assign({},SRC,DSRC);

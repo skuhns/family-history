@@ -28,9 +28,11 @@
     { "id": "john-phillip-kuntz", "name": "Johan Philip Kuntz", "sex": "M", "living": false, "birth": { "date": "1762-06-03" }, "death": { "date": "1832-01-03" }, "notes": "A REAL Lehigh man, bur. Jordan Lutheran — but his link to Jonathan is only POSSIBLE (circumstantial), and the Ancestry tree's chain from him to the 1692 immigrant John Jacob Kuntz is UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA). Not a confirmed ancestor.", "sourceRefs": ["SRC-jordanluth", "SRC-tree"] },
     { "id": "maria-steininger", "name": "Maria C. Steininger", "sex": "F", "living": false, "birth": { "date": "1765?" }, "death": { "date": "1836?" }, "notes": "Claimed wife of Philip Kuntz — UNSUPPORTED and contradicted: the cemetery names Philip's wife as 'Eva' (1788–1854). Retained only as an unverified tree claim.", "sourceRefs": ["SRC-tree"] },
 
-    { "id": "ramona-mobley", "name": "Ramona Mobley", "sex": "F", "living": "likely", "notes": "Sam's mother (confirmed). 'Mobley' likely maiden name. No records found — needs anchors.", "sourceRefs": ["oral-2026-12-23"] },
-    { "id": "martha-mobley", "name": "Martha Mobley", "sex": "F", "living": "unknown", "notes": "Ramona's mother. No dates/places; unsearchable until anchors provided.", "sourceRefs": ["oral-2026-12-23"] },
-    { "id": "mgf-unknown", "name": "[maternal grandfather — pending]", "sex": "M", "living": "unknown", "notes": "Martha's husband / Ramona's father. Name not yet recalled.", "sourceRefs": [] }
+    { "id": "ramona-mobley", "name": "Ramona (Mobley) Kuhns", "sex": "F", "living": "likely", "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley.", "sourceRefs": ["oral-2026-12-23", "SRC-ramon-obit"] },
+    { "id": "ramon-mobley", "name": "Ramon L. \"Ray\" Mobley", "sex": "M", "living": false, "birth": { "date": "1928-12-15", "place": "Southport (Indianapolis), Indiana" }, "death": { "date": "2005-09-02", "place": "Indianapolis, Indiana" }, "notes": "Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery.", "sourceRefs": ["SRC-ramon-obit"] },
+    { "id": "martha-osborn", "name": "Martha (Osborn) Mobley", "sex": "F", "living": "unknown", "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis. m. Ramon Mobley July 3, 1953. Living as of 2005.", "sourceRefs": ["SRC-ramon-obit", "oral-2026-12-23"] },
+    { "id": "irvin-mobley", "name": "Irvin Mobley", "sex": "M", "living": false, "birth": { "place": "Indiana" }, "notes": "Ramon's father (per obituary). Southport, Indianapolis area.", "sourceRefs": ["SRC-ramon-obit"] },
+    { "id": "virgil-mobley", "name": "Virgil Mobley", "sex": "F", "living": false, "notes": "Ramon's mother (per obituary, 'born... to Irvin and Virgil Mobley'). Given name 'Virgil' as printed — gender/role and maiden name need verification.", "sourceRefs": ["SRC-ramon-obit"] }
   ],
   "relationships": [
     { "type": "parent-child", "parent": "kevin-kuhns", "child": "sam-kuhns", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
@@ -51,8 +53,11 @@
     { "type": "spouse", "a": "jonathan-kuhns", "b": "judith-lichtenwalner", "evidence": "proven", "sourceRefs": ["SRC-montgomery", "SRC-jordanluth"] },
     { "type": "spouse", "a": "robert-kuhns", "b": "jean-miller", "evidence": "likely", "sourceRefs": ["oral-2026-12-23"] },
 
-    { "type": "parent-child", "parent": "martha-mobley", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": ["oral-2026-12-23"], "notes": "Oral only; maternal line unsearchable until anchors." },
-    { "type": "parent-child", "parent": "mgf-unknown", "child": "ramona-mobley", "evidence": "weak", "sourceRefs": [] }
+    { "type": "parent-child", "parent": "ramon-mobley", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "Obituary names Ramona Kuhns as Ramon's daughter." },
+    { "type": "parent-child", "parent": "martha-osborn", "child": "ramona-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
+    { "type": "parent-child", "parent": "irvin-mobley", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
+    { "type": "parent-child", "parent": "virgil-mobley", "child": "ramon-mobley", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"] },
+    { "type": "spouse", "a": "ramon-mobley", "b": "martha-osborn", "evidence": "proven", "sourceRefs": ["SRC-ramon-obit"], "notes": "m. July 3, 1953." }
   ],
   "sources": [
     { "id": "oral-2026-12-23", "type": "oral testimony", "title": "Family facts from Samuel Kuhns", "citation": "Samuel Kuhns, personal statement, 2026-12-23", "rights": "private" },
@@ -62,6 +67,7 @@
     { "id": "SRC-fag-orwin", "type": "gravestone index", "title": "Find A Grave: Orwin Elias Kuhns, memorial 173332391 (+ linked family)", "url": "https://www.findagrave.com/memorial/173332391/orwin-elias-kuhns", "rights": "FindAGrave; view/screenshot in browser, cite only", "notes": "Family-link record for Orwin's parents, spouse, children." },
     { "id": "SRC-lehigh", "type": "county history", "title": "Roberts et al., History of Lehigh County, PA (1914), vol. II, 'Kuntz Family', pp.759-761", "localFile": "sources/kuhns-paternal/history-of-lehigh-county-kuntz-kuhns.pdf", "url": "https://archive.org/details/historyoflehighc02robe", "pages": "759-761", "repository": "Internet Archive", "rights": "public domain", "notes": "Documents the Henry-Kuntz/Slatington immigrant branch — NOT Sam's Upper Macungie line. Mentions Jonathan & Judith Kuhns only incidentally." },
     { "id": "SRC-shaub", "type": "published genealogy", "title": "Shaub, Kuhns Genealogy (1910)", "localFile": "sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf", "url": "https://archive.org/details/kuhnsgenealogy00shau", "rights": "public domain", "notes": "Western-PA Kuhns branch; search for any Upper Macungie tie." },
-    { "id": "SRC-tax1863", "type": "tax assessment list", "title": "1863 U.S. IRS assessment list, Upper Macungie Twp., Lehigh Co., PA", "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg", "repository": "NARA M787, RG58; PA District 6 (Lehigh & Montgomery); 1863 annual list, Roll 29", "url": "https://www.familysearch.org/search/collection/2075263", "rights": "public domain (US federal record)" }
+    { "id": "SRC-tax1863", "type": "tax assessment list", "title": "1863 U.S. IRS assessment list, Upper Macungie Twp., Lehigh Co., PA", "localFile": "sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg", "repository": "NARA M787, RG58; PA District 6 (Lehigh & Montgomery); 1863 annual list, Roll 29", "url": "https://www.familysearch.org/search/collection/2075263", "rights": "public domain (US federal record)" },
+    { "id": "SRC-ramon-obit", "type": "obituary", "title": "Obituary of Ramon L. 'Ray' Mobley, Indianapolis Star, Sep 4 2005", "localFile": "sources/mobley-maternal/ramon-mobley-obituary-2005.txt", "url": "https://www.legacy.com/us/obituaries/indystar/name/ramon-mobley-obituary?id=48697383", "rights": "news obituary; cite, don't republish in full", "notes": "Unlocks the whole maternal Mobley line (Indianapolis/Southport, IN)." }
   ]
 }
