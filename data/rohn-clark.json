@@ -445,6 +445,62 @@
       "title": "Missouri State Archives — Hermann Derhake Declaration of Aliens, St. Louis City Court of Common Pleas",
       "url": "https://s1.sos.mo.gov/Records/Archives/ArchivesMvc/Naturalization/Detail?id=117702",
       "notes": "St. Louis City Court of Common Pleas (1841-1865), Declaration of Aliens; native country 'Prussia'. Reel C 25814, Vol R, p581. Earlier of the two Derhake naturalization cards; confirms the German/Prussian origin of the Derhake line."
+    },
+    {
+      "id": "SRC-fs-1930-derhake",
+      "class": "primary",
+      "type": "US census",
+      "title": "1930 US Census — John Derhake household, St. Ferdinand, St. Louis Co., MO",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:XHJS-3LV",
+      "notes": "1930 census, St. Ferdinand (Florissant), St. Louis Co.: John Derhake (head, b.~1882 Missouri) + wife Helen; children incl. Bernard (b.1918), Teresa, Henry, John, George, Rose, Francis, Josephine, Annie, Helen. Birth year matches John Henry Derhake Sr. CONFIRM: Loretta Derhake is not among the listed children here (married/moved by 1930, or a different household) — verify her place before wiring siblings. Separately, a record shows Herman Derhake's children as Rosalia, Helen, Mary, Herman (John Henry Sr's siblings)."
+    },
+    {
+      "id": "SRC-clare-carrigaholt-notes",
+      "class": "derivative",
+      "type": "parish-register transcription notes",
+      "title": "Clare County Library — Carrigaholt (Kilballyowen) RC register notes (Murray Ginnane)",
+      "url": "https://www.clarelibrary.ie/eolas/coclare/genealogy/don_tran/bmd/marriage_records_carrigaholt_notes.htm",
+      "notes": "Documents the Ginnane/Guinnane surname resident in RAHONA EAST townland, Carrigaholt (Kilballyowen)/Moyarta parish, Kilrush Union, Co. Clare, early-mid 1800s (intermarried with Murray, Hassett, Hedderman). The family's Clare home. An earlier Rahona East Patrick Ginnane (b.c.1808) m. Mary Murray 1843 is recorded but NOT yet proven as Lillian's direct line."
+    },
+    {
+      "id": "SRC-nli-cpr-02485",
+      "class": "derivative",
+      "type": "parish-register catalogue (points to primary images)",
+      "title": "NLI Catholic Parish Registers — Carrigaholt (Kilballyowen), microfilm 02485",
+      "url": "https://registers.nli.ie/registers/vtls000634672",
+      "notes": "Free primary register holding the immigrant-generation Guinnane baptisms: Carrigaholt/Kilballyowen RC parish, baptisms from 8 Feb 1853, marriages from 12 Jan 1852, to 1878. Images not text-searchable — browse for Guinnane/Ginnane baptisms (Patrick 'Patsy' + Sarah Dwyer's children)."
+    },
+    {
+      "id": "SRC-candeloro-chicago-heights",
+      "class": "derivative",
+      "type": "historical study",
+      "title": "Dominic Candeloro — Italians in Chicago Heights (Caccamo chain migration)",
+      "url": "https://libblogs.luc.edu/ccic/?p=282",
+      "notes": "'Caccamo near Termini Imerese ... sent 97 of its finest to Chicago Heights ... Immigrants from Caccamo preferred the East Side.' Documents the dense Caccamo→Chicago Heights chain migration that carried the Stanfa/Pagoria/Bova families. Peter & Margaret (Bova) Pagoria's home: 1527 Wallace St., Chicago Heights (the-pagorias.com)."
+    },
+    {
+      "id": "SRC-fs-1860-rohn",
+      "class": "primary",
+      "type": "US census",
+      "title": "1860 US Census — Ferdinand Rohn household, Lake, Cook Co., Illinois",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:MXH3-LDT",
+      "notes": "Household: Ferdinand Rohn (32, b. Bohemia), Theresa Rohn (35, b. Bohemia), Mary (9, b. Bohemia), Gustav (7, b. Bohemia), Anna (5, b. Illinois), John (3, b. Illinois), Julius (infant, b. Illinois). Mary & Gustav born in Bohemia, Anna born in Illinois ~1855 → the family emigrated ~1854. Gives Gustav Rohn's parents (Ferdinand + Theresa) — the immigrant generation."
+    },
+    {
+      "id": "SRC-fg-gustav-rohn",
+      "class": "derivative",
+      "type": "grave index",
+      "title": "Find A Grave Index — Gustav Adolph Rohn (1853-1937), Oak Woods Cemetery, Chicago",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:QK16-9JZV",
+      "notes": "Gustav Adolph Rohn, b. 27 Mar 1853, d. 2 Jan 1937, buried Oak Woods Cemetery, Chicago, Cook Co., IL. Fixes his exact dates."
+    },
+    {
+      "id": "SRC-fs-cookco-deaths-rohn",
+      "class": "derivative",
+      "type": "death index",
+      "title": "Illinois, Cook County Deaths 1871-1998 — children of Gustav Rohn & Mary (Zell) Rohn",
+      "url": "https://www.familysearch.org/search/record/results?q.surname=Rohn&f.collectionId=2542426",
+      "notes": "Multiple Cook Co. death records name Gustav Rohn as father and Mary Susan Zell as mother of: Helen R (Holson), Ada R (Callahan), Eva (Thompson), Catherine M (Tobin), Joseph Austin Rohn, Minnie Beatrice (Miller). Establishes Gustav Rohn m. Mary Susan Zell. (David Adolph Rohn — Madeline's line — to be confirmed as their son.)"
     }
   ],
   "persons": [
@@ -617,7 +673,8 @@
         "SRC-fg-nick-stanfa",
         "SRC-caccamo-series",
         "SRC-caccamo-indici",
-        "SRC-stanfa-forum-caccamo"
+        "SRC-stanfa-forum-caccamo",
+        "SRC-candeloro-chicago-heights"
       ]
     },
     {
@@ -748,7 +805,9 @@
       "sourceRefs": [
         "SRC-sacred-heart-cem",
         "SRC-fg-lillian-guinnane",
-        "SRC-nli-carrigaholt"
+        "SRC-nli-carrigaholt",
+        "SRC-clare-carrigaholt-notes",
+        "SRC-nli-cpr-02485"
       ]
     },
     {
@@ -972,15 +1031,18 @@
       "living": false,
       "birth": {
         "date": "1853-03-27",
-        "place": "Reichenberg, Austria (German Bohemia; now Liberec, Czech Rep.)"
+        "place": "Bohemia (Austria-Hungary)"
       },
       "death": {
         "date": "1937-01-02",
-        "place": "Chicago, Cook Co., IL"
+        "place": "Chicago, Cook Co., Illinois, USA"
       },
-      "notes": "David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.) Reichenberg/Liberec is North Bohemia; original RC registers held by SOA Litoměřice (matriky.soalitomerice.cz), NOT Porta fontium.",
+      "notes": "David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.) Reichenberg/Liberec is North Bohemia; original RC registers held by SOA Litoměřice (matriky.soalitomerice.cz), NOT Porta fontium. Born Bohemia; emigrated as a child ~1854 (in Cook Co., IL by the 1860 census). Parents Ferdinand & Theresa Rohn (both b. Bohemia). Married Mary Susan Zell. Buried Oak Woods Cemetery, Chicago. Siblings: Mary, Anna, John, Julius.",
       "sourceRefs": [
-        "SRC-fs-liberec-rohn"
+        "SRC-fs-liberec-rohn",
+        "SRC-fs-1860-rohn",
+        "SRC-fg-gustav-rohn",
+        "SRC-fs-cookco-deaths-rohn"
       ]
     },
     {
@@ -1136,7 +1198,8 @@
         "SRC-caccamo-nati-1873",
         "SRC-caccamo-matr-1909",
         "SRC-caccamo-indici",
-        "SRC-caccamo-series"
+        "SRC-caccamo-series",
+        "SRC-candeloro-chicago-heights"
       ]
     },
     {
@@ -1239,7 +1302,9 @@
       "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record). Surname Ginnane/Guinnane documented in Rahona East townland, Carrigaholt/Moyarta parish, Co. Clare — the parish register (NLI 02485) is the lead to search.",
       "sourceRefs": [
         "SRC-nli-carrigaholt",
-        "SRC-clare-ginnane"
+        "SRC-clare-ginnane",
+        "SRC-clare-carrigaholt-notes",
+        "SRC-nli-cpr-02485"
       ]
     },
     {
@@ -1385,7 +1450,8 @@
         "SRC-mo-dc-john-derhake-sr",
         "SRC-matricula-essen-oldb",
         "SRC-matricula-vechta",
-        "SRC-sacred-heart-florissant"
+        "SRC-sacred-heart-florissant",
+        "SRC-fs-1930-derhake"
       ]
     },
     {
@@ -1705,6 +1771,28 @@
         "SRC-matricula-vechta"
       ],
       "notes": "Mother of Henry Kloppenburg (b.1865), born in Germany, per his Find A Grave memorial. Maiden name Timme (an Oldenburg/Münsterland name)."
+    },
+    {
+      "id": "theresa-rohn",
+      "name": "Theresa Rohn",
+      "sex": "F",
+      "birth": {
+        "date": "1825",
+        "place": "Bohemia (Austria-Hungary)"
+      },
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ],
+      "notes": "Gustav Rohn's mother; b.~1825 Bohemia. Emigrated ~1854 with husband Ferdinand Rohn."
+    },
+    {
+      "id": "mary-zell-rohn",
+      "name": "Mary Susan (Zell) Rohn",
+      "sex": "F",
+      "sourceRefs": [
+        "SRC-fs-cookco-deaths-rohn"
+      ],
+      "notes": "Wife of Gustav Adolph Rohn; named as mother on the Cook Co. death records of their children (Helen, Ada, Eva, Catherine, Joseph, Minnie)."
     }
   ],
   "relationships": [
@@ -2787,6 +2875,25 @@
       "type": "spouse",
       "a": "henry-kloppenburg-sr",
       "b": "catherine-timme-kloppenburg"
+    },
+    {
+      "type": "parent-child",
+      "parent": "theresa-rohn",
+      "child": "gustav-rohn",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "ferdinand-rohn",
+      "b": "theresa-rohn"
+    },
+    {
+      "type": "spouse",
+      "a": "gustav-rohn",
+      "b": "mary-zell-rohn"
     }
   ]
 }
