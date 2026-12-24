@@ -358,7 +358,9 @@
         "SRC-tax1863",
         "SRC-lehigh",
         "SRC-fag-kuhns",
-        "SRC-fg-jonathan-kuhns"
+        "SRC-fg-jonathan-kuhns",
+        "SRC-humphrey-lehigh-births",
+        "SRC-roberts-fetterman"
       ],
       "media": [
         {
@@ -412,12 +414,16 @@
       "death": {
         "date": "1832"
       },
-      "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA). LINK TO JONATHAN KUHNS IS UNPROVEN (downgraded to weak). No source states the father-son relationship; support is only circumstantial - Johan Philip KUNTZ (b.3 Jun 1762, d.3 Jan 1832, per his Jordan Lutheran stone) is buried in the same cemetery as Jonathan and is chronologically plausible, but the stones even spell it KUNTZ vs KUHNS. The claimed immigrant 'John Jacob Kuntz (1692)' is wholly unsupported. Settle via the Jordan Lutheran baptismal register (~1795) or Kuntz's 1832 Lehigh Co. estate file.",
+      "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA). LINK TO JONATHAN KUHNS IS UNPROVEN (downgraded to weak). No source states the father-son relationship; support is only circumstantial - Johan Philip KUNTZ (b.3 Jun 1762, d.3 Jan 1832, per his Jordan Lutheran stone) is buried in the same cemetery as Jonathan and is chronologically plausible, but the stones even spell it KUNTZ vs KUHNS. The claimed immigrant 'John Jacob Kuntz (1692)' is wholly unsupported. Settle via the Jordan Lutheran baptismal register (~1795) or Kuntz's 1832 Lehigh Co. estate file. DOCUMENTARY UPDATE: Humphrey's Lehigh baptism transcription (to 1800) records NO Jonathan Kuhns -> evidence against this parentage; it shows a Philip Kuhns m. Cath. Steininger (son Daniel b.1791) and a Johann Philip Kunz & Catharina (children 1789,1800). 1810 census places the Kuntz family in Lehigh Twp, not Macungie. The record that would settle it: original Jordan Lutheran register 1776-1814 (FamilySearch cat. 293199) or Jordan Reformed baptisms 1765-1858 (GenPA item 8308 / FS cat. 264727).",
       "sourceRefs": [
         "SRC-jordanluth",
         "SRC-tree",
         "SRC-fag-kuhns",
-        "SRC-fg-john-phillip-kuntz"
+        "SRC-fg-john-phillip-kuntz",
+        "SRC-1820-lehigh-kuntz",
+        "SRC-1810-northampton-kuntz",
+        "SRC-humphrey-lehigh-births",
+        "SRC-roberts-kuntz-family"
       ]
     },
     {
@@ -579,9 +585,10 @@
         "date": "1929",
         "place": "Richmond, Wayne County, Indiana, USA"
       },
-      "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569. BIRTH-YEAR CONFLICT: 1865 vs 1862 (conflicting user trees) — needs a primary record.",
+      "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569. BIRTH-YEAR CONFLICT: 1865 vs 1862 (conflicting user trees) — needs a primary record. RESOLVED: grave (FG #8208569) gives b.1865 (not 1862).",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-fg-jacob-mobley"
       ],
       "media": [
         {
@@ -632,14 +639,14 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1818",
-        "place": "Whitley County, Indiana, USA"
+        "date": "1818-03-18",
+        "place": "Indiana"
       },
       "death": {
-        "date": "1895",
-        "place": "Bartholomew County, Indiana, USA"
+        "date": "1895-11-24",
+        "place": "Hartsville, Bartholomew County, Indiana, USA"
       },
-      "notes": "Jacob's father. FG #49399328. PLACE CONFLICT: recorded Whitley Co.; FindAGrave #49399328 & a user tree place him at Hartsville, Bartholomew Co., IN (buried College Cemetery), b. Williamsport, Fountain Co. — resolve with census/death record.",
+      "notes": "Jacob's father. FG #49399328. PLACE CONFLICT: recorded Whitley Co.; FindAGrave #49399328 & a user tree place him at Hartsville, Bartholomew Co., IN (buried College Cemetery), b. Williamsport, Fountain Co. — resolve with census/death record. RESOLVED: grave (Find A Grave #49399328, Hartsville College Cemetery, Bartholomew Co.) + 1895 obituary confirm Bartholomew Co. (Clifty/Haw Creek Twp), not Whitley.",
       "sourceRefs": [
         "SRC-fg-mobley",
         "SRC-jesse-mobley-fg"
@@ -666,7 +673,8 @@
       },
       "notes": "Jacob's mother; maiden McFall. FG #49399407.",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-fg-elnora-mcfall"
       ]
     },
     {
@@ -684,7 +692,8 @@
       },
       "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100. UNVERIFIED: the 'Sgt'/Civil War attribution is an assumption, not sourced. Check NARA pension / SUVCW Indiana / 1926 centenarian obituary.",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-1850-clark-bottorff"
       ],
       "media": [
         {
@@ -738,7 +747,9 @@
       "sourceRefs": [
         "SRC-fg-mobley",
         "SRC-fairfield-mobley",
-        "SRC-lewis-mobley-fg"
+        "SRC-lewis-mobley-fg",
+        "SRC-fg-johnlewis-mobley",
+        "SRC-1840-bartholomew-mobley"
       ]
     },
     {
@@ -754,7 +765,8 @@
       },
       "notes": "Jesse Ralph's mother; FG name 'Ruth Davage Elder' — maiden name uncertain.",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-fg-ruth-mobley"
       ]
     },
     {
@@ -1468,7 +1480,8 @@
       "collateral": true,
       "sourceRefs": [
         "SRC-fag-kuhns",
-        "SRC-fg-juliana-kuhns"
+        "SRC-fg-juliana-kuhns",
+        "SRC-roberts-fetterman"
       ],
       "birth": {
         "date": "1823"
@@ -7380,6 +7393,11 @@
       "type": "spouse",
       "a": "john-mobley-d1795",
       "b": "chloe-crouch-mobley"
+    },
+    {
+      "type": "spouse",
+      "a": "jesse-mobley",
+      "b": "elnora-mcfall"
     }
   ],
   "sources": [
@@ -7682,6 +7700,105 @@
       "url": "https://www.findagrave.com/memorial/79979526",
       "rights": "public web",
       "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-johnlewis-mobley",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "John Lewis Mobley — Find A Grave #49399254",
+      "url": "https://www.findagrave.com/memorial/49399254",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jesse Ralph Mobley family cluster (#49399328). Hartsville College Cemetery, Bartholomew Co., IN."
+    },
+    {
+      "id": "SRC-fg-jacob-mobley",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Jacob A. Mobley — Find A Grave #8208569",
+      "url": "https://www.findagrave.com/memorial/8208569",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jesse Ralph Mobley family cluster (#49399328). Hartsville, Bartholomew Co., IN."
+    },
+    {
+      "id": "SRC-fg-ruth-mobley",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Ruth (Elder?) Mobley — Find A Grave #8208681",
+      "url": "https://www.findagrave.com/memorial/8208681",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jesse Ralph Mobley family cluster (#49399328). Hartsville College Cemetery."
+    },
+    {
+      "id": "SRC-fg-elnora-mcfall",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Elnora \"Nellie\" (McFall) Mobley — Find A Grave #49399407",
+      "url": "https://www.findagrave.com/memorial/49399407",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jesse Ralph Mobley family cluster (#49399328). Hartsville College Cemetery."
+    },
+    {
+      "id": "SRC-1840-bartholomew-mobley",
+      "type": "federal census 1840",
+      "class": "primary",
+      "title": "1840 U.S. Census, Clifty Twp, Bartholomew Co., IN — John (Lewis) Mobley household",
+      "url": "https://www.us-census.org/pub/usgenweb/census/in/bartholomew/1840/pg0099.txt",
+      "rights": "public record (free transcription)",
+      "notes": "USGenWeb transcription. Only Mobley in the 1840 Bartholomew index; John Mobley heading a Clifty Twp household (1840 = tick-marks, no ages). Early Hartsville-area settler generation."
+    },
+    {
+      "id": "SRC-1850-clark-bottorff",
+      "type": "federal census 1850",
+      "class": "primary",
+      "title": "1850 U.S. Census, Charlestown Twp, Clark Co., IN — Milton Bottorff household (#525)",
+      "url": "https://www.us-census.org/pub/usgenweb/census/in/clark/1850/pg0127a.txt",
+      "rights": "public record (free transcription)",
+      "notes": "USGenWeb transcription, family 525: Milton Bottorff 23 M Cooper (b.~1826/27 IN), wife Sarah A. 21, son Simon A. 1. Confirms Milton's age/occupation. (Clark Co. has many Bottorffs; matched by wife Sarah A. + son Simon A.)"
+    },
+    {
+      "id": "SRC-1820-lehigh-kuntz",
+      "type": "federal census 1820",
+      "class": "primary",
+      "title": "1820 U.S. Census, Macungie & Weisenburg Twps, Lehigh Co., PA — Kuntz households (Phillip Kuntz cluster)",
+      "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-147-to-183.txt",
+      "rights": "public record (free transcription)",
+      "notes": "USGenWeb index: two 'Kuntz Phillip' households + 'Kuntz Henry (son of Phillip)' in Macungie Twp 1820; 'Kuntz Daniel' in Weisenburg. No Jonathan as a separate head (he'd be ~25, likely still in a father's household)."
+    },
+    {
+      "id": "SRC-1810-northampton-kuntz",
+      "type": "federal census 1810",
+      "class": "primary",
+      "title": "1810 U.S. Census, Northampton Co., PA — Kuntz/Kunns index (pre-Lehigh-Co. split)",
+      "url": "https://www.us-census.org/pub/usgenweb/census/pa/northampton/1810/_indx-h-k.txt",
+      "rights": "public record (free transcription)",
+      "notes": "USGenWeb index: in 1810 the Kuntz family indexes to 'Lehigh Township', Northampton Co. (NOT Macungie); Philip Kuntz households appear in Macungie Twp only by 1820. Township correction for John Philip Kuntz."
+    },
+    {
+      "id": "SRC-humphrey-lehigh-births",
+      "type": "church baptism transcription",
+      "class": "published",
+      "title": "John T. Humphrey, Pennsylvania Births, Lehigh County 1734-1800 (GenPA digitized; incl. Jordan Lutheran)",
+      "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LehighCountyBirths_Jacobi-Meyer_126-185.pdf",
+      "rights": "published transcription",
+      "notes": "Comprehensive transcription of Lehigh Co. church baptisms to 1800. Records NO Jonathan Kuhns/Kuntz under any spelling (evidence AGAINST the presumed Kuntz parentage). Does record 'Kuhns Daniel 6 Jul 1791, father Philip, mother Cath. (Steininger)' and 'Kunz' children of a Johann Philip/Philip Kunz & Catharina bapt. 1789 & 1800 — but no son Jonathan ~1795. OCR column-misaligned; verify vs page images."
+    },
+    {
+      "id": "SRC-roberts-kuntz-family",
+      "type": "published genealogy",
+      "class": "published",
+      "title": "C. R. Roberts, History of Lehigh County PA (1914) vol II, 'Kuntz Family,' pp.759-761",
+      "url": "https://archive.org/details/historyoflehighc02robe",
+      "rights": "public (archive.org)",
+      "notes": "READ IN FULL. Documents immigrant John Jacob Kuntz (b.1692 Niederbronn, Alsace; ship Charming Nancy 1738) -> Bernhard Kuntz (1723) -> Cherryville/Slatington line. Does NOT name John Philip Kuntz (1762) or Jonathan Kuhns; its only early 'Philip' is Bernhard's son b.1747. THIS is the source of the misattributed '1692 immigrant' claim -- it is a DIFFERENT Kuntz family."
+    },
+    {
+      "id": "SRC-roberts-fetterman",
+      "type": "published genealogy",
+      "class": "published",
+      "title": "C. R. Roberts, History of Lehigh County PA (1914) vol II, 'Fetterman Family'",
+      "url": "https://archive.org/details/historyoflehighc02robe",
+      "rights": "public (archive.org)",
+      "notes": "Independently confirms 'Jonathan and Judith (Lichtenwalner) Kuhns' with daughter Julia Ann Kuhns b.28 Jun 1823, d.25 Feb 1908 (m. Levi Fetterman 1845). Gives Jonathan no parents."
     }
   ]
 }
