@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kuhns / Mobley Family Tree</title>
+<title>Kuhns & Rohn Family Tree</title>
 <style>
   :root{
     --paper:#f6f3ec; --ink:#2a2622; --muted:#8c8578; --line:#d8d1c3;
@@ -40,9 +40,13 @@
   body.show-coll .node.coll{display:block}
   svg .coll-link{display:none}
   body.show-coll svg .coll-link{display:inline}
-  #relbtn{margin-top:9px;margin-left:6px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);
+  #relbtn,#rohnbtn{margin-top:9px;margin-left:6px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);
     background:#fffdf8;color:var(--ink);font-family:-apple-system,sans-serif;font-size:12px;cursor:pointer;vertical-align:top}
   #relbtn.on{background:var(--likely);color:#fff;border-color:var(--likely)}
+  #rohnbtn.on{background:#8a6fc4;color:#fff;border-color:#8a6fc4}
+  .node.rohn{box-shadow:0 0 0 1px #c9bbe6 inset}
+  body.hide-rohn .node.rohn{display:none}
+  body.hide-rohn svg .rohn-link,body.hide-rohn svg .engaged-link{display:none}
   .relrow{font-size:12.5px;line-height:1.6;font-family:-apple-system,sans-serif}
   .relrow a{cursor:pointer;color:#3f7fc4}
   .relrow .dim{color:#a39a88;font-size:11px}
@@ -95,9 +99,9 @@
 </head>
 <body>
 <div id="hud">
-  <h1>Kuhns &amp; Mobley — family tree</h1>
-  <p>You are on the left; each column is a generation further back. Drag to pan, scroll to zoom. Framed records are the actual sources — zoom in to read them.</p>
-  <input id="search" placeholder="Search a name…"><button id="relbtn">+ show relatives</button>
+  <h1>Kuhns &amp; Rohn — family tree</h1>
+  <p>Sam (Kuhns/Mobley) is upper-left; Madeline (Rohn/Clark) lower-left, tied by the dashed engagement line. Each column is a generation further back. Drag to pan, scroll to zoom. Framed records are the actual sources — zoom in to read them.</p>
+  <input id="search" placeholder="Search a name…"><button id="relbtn">+ show relatives</button><button id="rohnbtn">– hide Madeline's side</button>
 </div>
 <div id="zoom"><button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button></div>
 <div id="legend">
@@ -319,7 +323,47 @@ const P={
   "georg-miller":{name:"Lieut Georg Miller",sex:"M",birth:"abt 1794",death:"abt 1869",notes:"Parent of charles-g-miller. Find A Grave #18881160."},
   "catharine-miller":{name:"Catharine Schantz Miller",sex:"F",birth:"abt 1799",death:"abt 1865",notes:"Parent of charles-g-miller. Find A Grave #31613653."},
   "daniel-wagner":{name:"Daniel Wagner",sex:"M",birth:"abt 1817",death:"abt 1886",notes:"Parent of ellen-wagner. Find A Grave #31613545."},
-  "judith-wagner":{name:"Judith Garman Wagner",sex:"F",birth:"abt 1817",death:"abt 1892",notes:"Parent of ellen-wagner. Find A Grave #31613374."}
+  "judith-wagner":{name:"Judith Garman Wagner",sex:"F",birth:"abt 1817",death:"abt 1892",notes:"Parent of ellen-wagner. Find A Grave #31613374."},
+  "madeline-rohn":{name:"Madeline Rose Rohn",sex:"F",living:"y",notes:"Sam Kuhns's fiancee. Daughter of Nicholas & Karen (Clark) Rohn; of New Lenox, IL (formerly Chicago Heights). One of 7 siblings."},
+  "nick-rohn":{name:"Nicholas \"Nick\" Rohn",sex:"M",living:"y",notes:"Madeline's father. Son of David A. Rohn III & Rita (Stanfa) Rohn. m. Karen Clark."},
+  "karen-clark":{name:"Karen (Clark) Rohn",sex:"F",living:"y",notes:"Madeline's mother. Daughter of John C. Clark & Kathleen (Derhake) Clark of the St. Louis -> Chicago area."},
+  "gabriel-rohn":{name:"Gabriel Rohn",sex:"M",living:"y",notes:"Madeline's brother."},
+  "liam-rohn":{name:"Liam Rohn",sex:"M",living:"y",notes:"Madeline's brother."},
+  "helen-rohn":{name:"Helen Rohn",sex:"F",living:"y",notes:"Madeline's sister."},
+  "charlotte-rohn":{name:"Charlotte Rohn",sex:"F",living:"y",notes:"Madeline's sister."},
+  "evelyn-rohn":{name:"Evelyn Rohn",sex:"F",living:"y",notes:"Madeline's sister."},
+  "nathan-rohn":{name:"Nathan Rohn",sex:"M",living:"y",notes:"Madeline's brother."},
+  "jennie-cannek":{name:"Jennie (Rohn) Cannek",sex:"F",living:"y",notes:"Madeline's paternal aunt. m. Larry Cannek."},
+  "larry-cannek":{name:"Larry Cannek",sex:"M",living:"y"},
+  "thomas-rohn":{name:"Thomas Rohn",sex:"M",living:"y",notes:"Madeline's paternal uncle. m. Elizabeth."},
+  "elizabeth-rohn":{name:"Elizabeth Rohn",sex:"F",living:"y"},
+  "peter-rohn":{name:"Peter Rohn",sex:"M",living:"y",notes:"Madeline's paternal uncle."},
+  "david-rohn-iii":{name:"David A. Rohn III",sex:"M",birth:"1948-04-21",death:"2011-09-13",place:"Chicago Heights, Cook Co., IL",notes:"Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)"},
+  "rita-stanfa":{name:"Rita (Stanfa) Rohn",sex:"F",living:"y",notes:"Madeline's paternal grandmother. Daughter of Nick Stanfa & Jennie (Pagoria) Stanfa. m. David A. Rohn III ~1973."},
+  "bruce-rohn":{name:"Bruce Rohn",sex:"M",living:"y",notes:"Brother of David A. Rohn III (per David's 2011 obituary guest book). m. Toni."},
+  "toni-rohn":{name:"Toni Rohn",sex:"F",living:"y"},
+  "david-rohn-jr":{name:"David A. Rohn Jr.",sex:"M",notes:"INFERRED parent of David A. Rohn III (the 'III' suffix) and Bruce Rohn; name and dates unconfirmed."},
+  "nick-stanfa-sr":{name:"Nick Stanfa",sex:"M",notes:"Rita's father (Chicago Heights). m. Jennie Pagoria. Namesake of grandson Nick Rohn."},
+  "jennie-pagoria":{name:"Jennie (Pagoria) Stanfa",sex:"F",notes:"Rita's mother (Chicago Heights, Italian family). Namesake of granddaughter Jennie Rohn Cannek."},
+  "joseph-stanfa":{name:"Joseph M. Stanfa",sex:"M",birth:"abt 1933",death:"2010-02-21",place:"Chicago Heights, IL",notes:"Rita's brother. (Chicago Sun-Times obituary, 2010.)"},
+  "nicholas-stanfa":{name:"Nicholas \"Nick\" P. Stanfa",sex:"M",death:"2015",notes:"Rita's brother. (Obituary, 2015.)"},
+  "john-clark":{name:"John C. Clark",sex:"M",birth:"1948-03-12",death:"2015-07-12",place:"St. Louis, MO \u2192 Aurora, IL",notes:"Madeline's maternal grandfather. Son of Charles & Lillian (Guinnane) Clark. In the Chicago area from 1980. (Friedrich-Jones obituary, 2015.)"},
+  "kathleen-derhake":{name:"Kathleen (Derhake) Clark",sex:"F",living:"y",notes:"Madeline's maternal grandmother (\"Kathy\"). m. John C. Clark ~1971 (44 years). Derhake family."},
+  "charles-clark":{name:"Charles Clark",sex:"M",notes:"John C. Clark's father (St. Louis). Madeline's maternal great-grandfather."},
+  "lillian-guinnane":{name:"Lillian (Guinnane) Clark",sex:"F",notes:"John C. Clark's mother (St. Louis). Guinnane family. Madeline's maternal great-grandmother."},
+  "mary-holthaus":{name:"Mary (Clark) Holthaus",sex:"F",living:"y",notes:"John C. Clark's sister. m. John Holthaus."},
+  "john-holthaus":{name:"John Holthaus",sex:"M",living:"y"},
+  "kathleen-patris":{name:"Sister Kathleen (Clark) Patris",sex:"F",living:"y",notes:"John C. Clark's sister; a religious sister (nun)."},
+  "david-clark":{name:"David Clark",sex:"M",living:"y",notes:"Madeline's maternal uncle. m. Carissa."},
+  "carissa-clark":{name:"Carissa Clark",sex:"F",living:"y"},
+  "katie-clark":{name:"Katie Clark",sex:"F",living:"y",notes:"Madeline's maternal aunt; her children are surnamed Brunkhorst."},
+  "laura-davis":{name:"Laura (Clark) Davis",sex:"F",living:"y",notes:"Madeline's maternal aunt. m. Chris Davis."},
+  "chris-davis":{name:"Chris Davis",sex:"M",living:"y"},
+  "alissa-brunkhorst":{name:"Alissa Brunkhorst",sex:"F",living:"y",notes:"Madeline's maternal first cousin (Katie's child)."},
+  "conrad-brunkhorst":{name:"Conrad Brunkhorst",sex:"M",living:"y",notes:"Madeline's maternal first cousin (Katie's child)."},
+  "owen-davis":{name:"Owen Davis",sex:"M",living:"y",notes:"Madeline's maternal first cousin (Laura & Chris's child)."},
+  "henry-davis":{name:"Henry Davis",sex:"M",living:"y",notes:"Madeline's maternal first cousin (Laura & Chris's child)."},
+  "bennett-davis":{name:"Bennett Davis",sex:"M",living:"y",notes:"Madeline's maternal first cousin (Laura & Chris's child)."}
 };
 const LINKS=[
   ["kevin-kuhns","sam-kuhns","likely"],
@@ -651,9 +695,61 @@ const LINKS=[
   ["georg-miller","charles-g-miller","weak"],
   ["catharine-miller","charles-g-miller","weak"],
   ["daniel-wagner","ellen-wagner","likely"],
-  ["judith-wagner","ellen-wagner","likely"]
+  ["judith-wagner","ellen-wagner","likely"],
+  ["nick-rohn","madeline-rohn","proven"],
+  ["karen-clark","madeline-rohn","proven"],
+  ["nick-rohn","gabriel-rohn","likely"],
+  ["karen-clark","gabriel-rohn","likely"],
+  ["nick-rohn","liam-rohn","likely"],
+  ["karen-clark","liam-rohn","likely"],
+  ["nick-rohn","helen-rohn","likely"],
+  ["karen-clark","helen-rohn","likely"],
+  ["nick-rohn","charlotte-rohn","likely"],
+  ["karen-clark","charlotte-rohn","likely"],
+  ["nick-rohn","evelyn-rohn","likely"],
+  ["karen-clark","evelyn-rohn","likely"],
+  ["nick-rohn","nathan-rohn","likely"],
+  ["karen-clark","nathan-rohn","likely"],
+  ["david-rohn-iii","nick-rohn","proven"],
+  ["rita-stanfa","nick-rohn","proven"],
+  ["david-rohn-iii","jennie-cannek","proven"],
+  ["rita-stanfa","jennie-cannek","proven"],
+  ["david-rohn-iii","thomas-rohn","proven"],
+  ["rita-stanfa","thomas-rohn","proven"],
+  ["david-rohn-iii","peter-rohn","proven"],
+  ["rita-stanfa","peter-rohn","proven"],
+  ["david-rohn-jr","david-rohn-iii","weak"],
+  ["david-rohn-jr","bruce-rohn","weak"],
+  ["nick-stanfa-sr","rita-stanfa","proven"],
+  ["jennie-pagoria","rita-stanfa","proven"],
+  ["nick-stanfa-sr","joseph-stanfa","likely"],
+  ["nick-stanfa-sr","nicholas-stanfa","likely"],
+  ["john-clark","karen-clark","proven"],
+  ["kathleen-derhake","karen-clark","proven"],
+  ["john-clark","david-clark","proven"],
+  ["kathleen-derhake","david-clark","proven"],
+  ["john-clark","katie-clark","proven"],
+  ["kathleen-derhake","katie-clark","proven"],
+  ["john-clark","laura-davis","proven"],
+  ["kathleen-derhake","laura-davis","proven"],
+  ["charles-clark","john-clark","proven"],
+  ["lillian-guinnane","john-clark","proven"],
+  ["charles-clark","mary-holthaus","likely"],
+  ["lillian-guinnane","mary-holthaus","likely"],
+  ["charles-clark","kathleen-patris","likely"],
+  ["lillian-guinnane","kathleen-patris","likely"],
+  ["katie-clark","alissa-brunkhorst","likely"],
+  ["katie-clark","conrad-brunkhorst","likely"],
+  ["laura-davis","owen-davis","likely"],
+  ["chris-davis","owen-davis","likely"],
+  ["laura-davis","henry-davis","likely"],
+  ["chris-davis","henry-davis","likely"],
+  ["laura-davis","bennett-davis","likely"],
+  ["chris-davis","bennett-davis","likely"]
 ];
-const SPOUSES=[["orwin-kuhns","anna-wisser"],["jesse-wisser","malinda-muthhard"],["thomas-walter","helen-miller-walter"],["jonathan-kuhns","judith-lichtenwalner"],["robert-kuhns","jean-miller"],["ramon-mobley","martha-osborn"],["irvin-mobley","virgal-galbraith"],["jacob-mobley","jennie-bottorff"],["milton-bottorff","sarah-wilson"],["johnlewis-mobley","ruth-mobley"],["elias-kuhns","esther-roth"],["merritt-osborn","hazel-osborn"],["james-galbraith","ada-galbraith"],["mordecai-mobley","elizabeth-brown-mobley"],["aeneas-galbraith","catharine-pumphrey"],["james-tagert","lydia-mohr"],["georg-lichtenwalner","maria-knauss"],["jacob-wisser","anna-davidheiser"],["allen-f-walter","sarah-doney"],["charles-g-miller","ellen-wagner"],["aeneas-galbraith-2","catherine-galbraith"],["armstead-pumphrey","thirsa-pumphrey"],["johannes-lichtenwalter","catharina-lichtenwalter"],["johannes-wieser","elizabeth-wieser"],["jacob-mohr","anna-mohr"],["thomas-walter-2","matilda-walter"],["jacob-doney","eva-doney"],["georg-miller","catharine-miller"],["daniel-wagner","judith-wagner"]];
+const SPOUSES=[["orwin-kuhns","anna-wisser"],["jesse-wisser","malinda-muthhard"],["thomas-walter","helen-miller-walter"],["jonathan-kuhns","judith-lichtenwalner"],["robert-kuhns","jean-miller"],["ramon-mobley","martha-osborn"],["irvin-mobley","virgal-galbraith"],["jacob-mobley","jennie-bottorff"],["milton-bottorff","sarah-wilson"],["johnlewis-mobley","ruth-mobley"],["elias-kuhns","esther-roth"],["merritt-osborn","hazel-osborn"],["james-galbraith","ada-galbraith"],["mordecai-mobley","elizabeth-brown-mobley"],["aeneas-galbraith","catharine-pumphrey"],["james-tagert","lydia-mohr"],["georg-lichtenwalner","maria-knauss"],["jacob-wisser","anna-davidheiser"],["allen-f-walter","sarah-doney"],["charles-g-miller","ellen-wagner"],["aeneas-galbraith-2","catherine-galbraith"],["armstead-pumphrey","thirsa-pumphrey"],["johannes-lichtenwalter","catharina-lichtenwalter"],["johannes-wieser","elizabeth-wieser"],["jacob-mohr","anna-mohr"],["thomas-walter-2","matilda-walter"],["jacob-doney","eva-doney"],["georg-miller","catharine-miller"],["daniel-wagner","judith-wagner"],["nick-rohn","karen-clark"],["david-rohn-iii","rita-stanfa"],["jennie-cannek","larry-cannek"],["thomas-rohn","elizabeth-rohn"],["bruce-rohn","toni-rohn"],["nick-stanfa-sr","jennie-pagoria"],["john-clark","kathleen-derhake"],["charles-clark","lillian-guinnane"],["mary-holthaus","john-holthaus"],["david-clark","carissa-clark"],["laura-davis","chris-davis"]];
+const ROHN=new Set(["madeline-rohn", "nick-rohn", "karen-clark", "gabriel-rohn", "liam-rohn", "helen-rohn", "charlotte-rohn", "evelyn-rohn", "nathan-rohn", "jennie-cannek", "larry-cannek", "thomas-rohn", "elizabeth-rohn", "peter-rohn", "david-rohn-iii", "rita-stanfa", "bruce-rohn", "toni-rohn", "david-rohn-jr", "nick-stanfa-sr", "jennie-pagoria", "joseph-stanfa", "nicholas-stanfa", "john-clark", "kathleen-derhake", "charles-clark", "lillian-guinnane", "mary-holthaus", "john-holthaus", "kathleen-patris", "david-clark", "carissa-clark", "katie-clark", "laura-davis", "chris-davis", "alissa-brunkhorst", "conrad-brunkhorst", "owen-davis", "henry-davis", "bennett-davis"]);
+const ENGAGED=[["madeline-rohn", "sam-kuhns"]];
 const SRC={
   "SRC-tree":{t:"Ancestry tree (claims, not proof)",kind:"User tree",img:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",file:"../sources/kuhns-paternal/ancestry-tree-screenshot.jpg",anchor:"robert-kuhns",tx:10,ty:-158},
   "SRC-tax1863":{t:"1863 U.S. tax list, Upper Macungie",kind:"Primary record",img:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",file:"../sources/kuhns-paternal/1863-us-tax-upper-macungie.jpg",anchor:"jonathan-kuhns",tx:10,ty:-158},
@@ -667,9 +763,11 @@ const DSRC={
   "SRC-fag-kuhns":{kind:"Find A Grave browser pass",t:"Kuhns spine + Wisser & Walter branches (Jordan Lutheran)",file:"../research/findings-kuhns-browser.md"},
   "SRC-shaub":{kind:"Published genealogy",t:"Shaub, Kuhns Genealogy (1910)",file:"../sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf"},
   "SRC-ramon-obit":{kind:"Obituary",t:"Ramon L. 'Ray' Mobley obituary, Indianapolis Star, 2005",file:"../sources/mobley-maternal/ramon-mobley-obituary-2005.txt"},
-  "SRC-fg-mobley":{kind:"Find A Grave memorials",t:"Mobley/Bottorff family, Crown Hill & Indiana (headstone dates)",file:"../research/findings-mobley-maternal.md"}
+  "SRC-fg-mobley":{kind:"Find A Grave memorials",t:"Mobley/Bottorff family, Crown Hill & Indiana (headstone dates)",file:"../research/findings-mobley-maternal.md"},
+  "SRC-clark-obit":{kind:"Obituary",t:"John C. Clark obituary, Friedrich-Jones Funeral Home, 2015 (St. Louis → Chicago; names parents, wife, children, grandchildren)",file:"../sources/rohn-clark/john-clark-obituary-2015.txt"},
+  "SRC-rohn-obit":{kind:"Obituary / research",t:"David A. Rohn III (2011) + Stanfa obituaries; Rohn/Stanfa of Chicago Heights",file:"../research/findings-rohn-clark.md"}
 };
-const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral", "SRC-tree"],"robert-kuhns":["oral", "SRC-tree"],"jean-miller":["oral", "SRC-tree"],"peter-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-fag-kuhns"],"grace-walter":["SRC-tree", "SRC-fag-kuhns"],"orwin-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"anna-wisser":["SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"jesse-wisser":["SRC-fag-kuhns"],"malinda-muthhard":["SRC-fag-kuhns"],"thomas-walter":["SRC-fag-kuhns"],"helen-miller-walter":["SRC-fag-kuhns"],"elias-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tree"],"lydia-tagert":["SRC-montgomery", "SRC-fag-orwin"],"jonathan-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tax1863", "SRC-lehigh", "SRC-fag-kuhns"],"judith-lichtenwalner":["SRC-montgomery", "SRC-jordanluth"],"john-phillip-kuntz":["SRC-jordanluth", "SRC-tree", "SRC-fag-kuhns"],"maria-steininger":["SRC-tree"],"ramona-mobley":["oral", "SRC-ramon-obit"],"ramon-mobley":["SRC-ramon-obit"],"martha-osborn":["SRC-ramon-obit", "SRC-fg-mobley"],"irvin-mobley":["SRC-ramon-obit", "SRC-fg-mobley"],"virgal-galbraith":["SRC-ramon-obit", "SRC-fg-mobley"],"jacob-mobley":["SRC-fg-mobley"],"jennie-bottorff":["SRC-fg-mobley"],"jesse-mobley":["SRC-fg-mobley"],"elnora-mcfall":["SRC-fg-mobley"],"milton-bottorff":["SRC-fg-mobley"],"sarah-wilson":["SRC-fg-mobley"],"johnlewis-mobley":["SRC-fg-mobley"],"ruth-mobley":["SRC-fg-mobley"],"david-mobley":["SRC-ramon-obit"],"betsy-wright":["SRC-ramon-obit"],"susan-prosser":["SRC-ramon-obit"],"ben-mobley":["SRC-ramon-obit"],"joey-prosser":["SRC-ramon-obit"],"stephen-kuhns":["SRC-ramon-obit"],"james-mobley":["SRC-fg-mobley"],"bobby-mobley":["SRC-fg-mobley"],"gerald-mobley":["SRC-fg-mobley"],"ozella-mobley":["SRC-fg-mobley"],"ethel-mobley":["SRC-fg-mobley"],"elsie-mobley":["SRC-fg-mobley"],"leroy-mobley":["SRC-fg-mobley"],"delbert-mobley":["SRC-fg-mobley"],"albert-mobley":["SRC-fg-mobley"],"johnl-mobley":["SRC-fg-mobley"],"jessej-mobley":["SRC-fg-mobley"],"elijah-mobley":["SRC-fg-mobley"],"williamh-mobley":["SRC-fg-mobley"],"phillip-mobley":["SRC-fg-mobley"],"daniel-mobley":["SRC-fg-mobley"],"andrew-mobley":["SRC-fg-mobley"],"elizabeth-mobley":["SRC-fg-mobley"],"maryalmedia-mobley":["SRC-fg-mobley"],"lucretia-mobley":["SRC-fg-mobley"],"johnhenry-mobley":["SRC-fg-mobley"],"mahala-mobley":["SRC-fg-mobley"],"sarahc-mobley":["SRC-fg-mobley"],"lewis-mobley":["SRC-fg-mobley"],"reason-mobley":["SRC-fg-mobley"],"simpson-bottorff":["SRC-fg-mobley"],"mattie-bottorff":["SRC-fg-mobley"],"mollie-bottorff":["SRC-fg-mobley"],"johnw-bottorff":["SRC-fg-mobley"],"jamesh-bottorff":["SRC-fg-mobley"],"williamr-bottorff":["SRC-fg-mobley"],"annab-bottorff":["SRC-fg-mobley"],"charles-bottorff":["SRC-fg-mobley"],"howard-kuhns":["SRC-fag-kuhns"],"mervin-kuhns":["SRC-fag-kuhns"],"oscar-kuhns":["SRC-fag-kuhns"],"miltono-kuhns":["SRC-fag-kuhns"],"rosa-kuhns":["SRC-fag-kuhns"],"esther-roth":["SRC-fag-kuhns"],"jamesaaron-kuhns":["SRC-fag-kuhns"],"jane-kuhns":["SRC-fag-kuhns"],"maria-kuhns":["SRC-fag-kuhns"],"juliana-kuhns":["SRC-fag-kuhns"],"jonas-kuhns":["SRC-fag-kuhns"],"henry1826-kuhns":["SRC-fag-kuhns"],"annacarolina-kuhns":["SRC-fag-kuhns"],"elizaanna-kuhns":["SRC-fag-kuhns"],"simon-kuhns":["SRC-fag-kuhns"],"catharinea-kuhns":["SRC-fag-kuhns"],"phaon-kuhns":["SRC-fag-kuhns"],"catharine-steininger":["SRC-fag-kuhns"],"alvin-wisser":["SRC-fag-kuhns"],"maryj-wisser":["SRC-fag-kuhns"],"rosam-wisser":["SRC-fag-kuhns"],"ida-wisser":["SRC-fag-kuhns"],"alice-wisser":["SRC-fag-kuhns"],"allen-walter":["SRC-fag-kuhns"],"merritt-osborn":["SRC-census"],"hazel-osborn":["SRC-census"],"steven-osborn":["SRC-census"],"david-osborn":["SRC-census"],"james-galbraith":["SRC-census"],"ada-galbraith":["SRC-census"],"kemp-galbraith":["SRC-census"],"stephen-osborn":["SRC-census"],"harriet-osborn":["SRC-census"],"belle-osborn":["SRC-census"],"joyce-osborn":["SRC-census"],"elias-osborn":["SRC-census"],"margery-osborn":["SRC-census"],"silas-osborn":["SRC-census"],"mordecai-mobley":["SRC-fg-mobley"],"elizabeth-brown-mobley":["SRC-fg-mobley"],"aeneas-galbraith":["SRC-fg-mobley"],"catharine-pumphrey":["SRC-fg-mobley"],"james-tagert":["SRC-fag-kuhns"],"lydia-mohr":["SRC-fag-kuhns"],"georg-lichtenwalner":["SRC-fag-kuhns"],"maria-knauss":["SRC-fag-kuhns"],"jacob-wisser":["SRC-fag-kuhns"],"anna-davidheiser":["SRC-fag-kuhns"],"allen-f-walter":["SRC-fag-kuhns"],"sarah-doney":["SRC-fag-kuhns"],"charles-g-miller":["SRC-fag-kuhns"],"ellen-wagner":["SRC-fag-kuhns"],"milton-kuhns":["SRC-fag-kuhns"],"edward-mobley":["SRC-fag-kuhns"],"elizabeth-mantz":["SRC-fag-kuhns"],"elias-mobley":["SRC-fag-kuhns"],"chloeer-mcintire":["SRC-fag-kuhns"],"william-galbraith":["SRC-fag-kuhns"],"francis-galbraith":["SRC-fag-kuhns"],"mary-simmonds":["SRC-fag-kuhns"],"sena-grant":["SRC-fag-kuhns"],"andrew-galbraith":["SRC-fag-kuhns"],"sarah-galbraith":["SRC-fag-kuhns"],"cora-galbraith":["SRC-fag-kuhns"],"samuel-galbraith":["SRC-fag-kuhns"],"lillie-minor":["SRC-fag-kuhns"],"ida-mcclintic":["SRC-fag-kuhns"],"thomas-galbraith":["SRC-fag-kuhns"],"alameda-taylor":["SRC-fag-kuhns"],"catharine-galbraith":["SRC-fag-kuhns"],"william-mobley":["SRC-fag-kuhns"],"wesley-mobley":["SRC-fag-kuhns"],"john-tagert":["SRC-fag-kuhns"],"mary-hoffman":["SRC-fag-kuhns"],"james-tagert-2":["SRC-fag-kuhns"],"robert-tagert":["SRC-fag-kuhns"],"jane-fox":["SRC-fag-kuhns"],"maria-moll":["SRC-fag-kuhns"],"anna-fegely":["SRC-fag-kuhns"],"solomon-lichtenwalner":["SRC-fag-kuhns"],"charles-lichtenwalner":["SRC-fag-kuhns"],"lydia-snyder":["SRC-fag-kuhns"],"elias-lichtenwalter":["SRC-fag-kuhns"],"mary-henninger":["SRC-fag-kuhns"],"solomon-wisser":["SRC-fag-kuhns"],"abraham-wisser":["SRC-fag-kuhns"],"ezekiel-wisser":["SRC-fag-kuhns"],"emanuel-wisser":["SRC-fag-kuhns"],"william-wisser":["SRC-fag-kuhns"],"lewis-wisser":["SRC-fag-kuhns"],"amelia-reichenbach":["SRC-fag-kuhns"],"cynthia-iobst":["SRC-fag-kuhns"],"richmond-walter":["SRC-fag-kuhns"],"ralph-walter":["SRC-fag-kuhns"],"harry-walter":["SRC-fag-kuhns"],"fred-walter":["SRC-fag-kuhns"],"letitia-bergstresser":["SRC-fag-kuhns"],"eva-walter":["SRC-fag-kuhns"],"virginia-smoyer":["SRC-fag-kuhns"],"julia-held":["SRC-fag-kuhns"],"minnie-wickert":["SRC-fag-kuhns"],"agnes-hunsberger":["SRC-fag-kuhns"],"elmer-miller":["SRC-fag-kuhns"],"elanora-bixler":["SRC-fag-kuhns"],"meda-snyder":["SRC-fag-kuhns"],"ellsworth-miller":["SRC-fag-kuhns"],"lulu-knappenberger":["SRC-fag-kuhns"],"harvey-miller":["SRC-fag-kuhns"],"noble-miller":["SRC-fag-kuhns"],"harry-miller":["SRC-fag-kuhns"],"howard-miller":["SRC-fag-kuhns"],"augustus-miller":["SRC-fag-kuhns"],"mantana-lorish":["SRC-fag-kuhns"],"victor-miller":["SRC-fag-kuhns"],"laura-gross":["SRC-fag-kuhns"],"hannah-gingery":["SRC-fag-kuhns"],"george-miller":["SRC-fag-kuhns"],"aeneas-galbraith-2":["SRC-fg-mobley"],"catherine-galbraith":["SRC-fg-mobley"],"armstead-pumphrey":["SRC-fg-mobley"],"thirsa-pumphrey":["SRC-fg-mobley"],"johannes-lichtenwalter":["SRC-fag-kuhns"],"catharina-lichtenwalter":["SRC-fag-kuhns"],"johannes-wieser":["SRC-fag-kuhns"],"elizabeth-wieser":["SRC-fag-kuhns"],"henry-davidheiser":["SRC-fag-kuhns"],"jacob-mohr":["SRC-fag-kuhns"],"anna-mohr":["SRC-fag-kuhns"],"thomas-walter-2":["SRC-fag-kuhns"],"matilda-walter":["SRC-fag-kuhns"],"jacob-doney":["SRC-fag-kuhns"],"eva-doney":["SRC-fag-kuhns"],"georg-miller":["SRC-fag-kuhns"],"catharine-miller":["SRC-fag-kuhns"],"daniel-wagner":["SRC-fag-kuhns"],"judith-wagner":["SRC-fag-kuhns"]};
+const PSRC={"sam-kuhns":["oral"],"kevin-kuhns":["oral", "SRC-tree"],"robert-kuhns":["oral", "SRC-tree"],"jean-miller":["oral", "SRC-tree"],"peter-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-fag-kuhns"],"grace-walter":["SRC-tree", "SRC-fag-kuhns"],"orwin-kuhns":["SRC-tree", "SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"anna-wisser":["SRC-fag-orwin", "SRC-montgomery", "SRC-fag-kuhns"],"jesse-wisser":["SRC-fag-kuhns"],"malinda-muthhard":["SRC-fag-kuhns"],"thomas-walter":["SRC-fag-kuhns"],"helen-miller-walter":["SRC-fag-kuhns"],"elias-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tree"],"lydia-tagert":["SRC-montgomery", "SRC-fag-orwin"],"jonathan-kuhns":["SRC-montgomery", "SRC-jordanluth", "SRC-tax1863", "SRC-lehigh", "SRC-fag-kuhns"],"judith-lichtenwalner":["SRC-montgomery", "SRC-jordanluth"],"john-phillip-kuntz":["SRC-jordanluth", "SRC-tree", "SRC-fag-kuhns"],"maria-steininger":["SRC-tree"],"ramona-mobley":["oral", "SRC-ramon-obit"],"ramon-mobley":["SRC-ramon-obit"],"martha-osborn":["SRC-ramon-obit", "SRC-fg-mobley"],"irvin-mobley":["SRC-ramon-obit", "SRC-fg-mobley"],"virgal-galbraith":["SRC-ramon-obit", "SRC-fg-mobley"],"jacob-mobley":["SRC-fg-mobley"],"jennie-bottorff":["SRC-fg-mobley"],"jesse-mobley":["SRC-fg-mobley"],"elnora-mcfall":["SRC-fg-mobley"],"milton-bottorff":["SRC-fg-mobley"],"sarah-wilson":["SRC-fg-mobley"],"johnlewis-mobley":["SRC-fg-mobley"],"ruth-mobley":["SRC-fg-mobley"],"david-mobley":["SRC-ramon-obit"],"betsy-wright":["SRC-ramon-obit"],"susan-prosser":["SRC-ramon-obit"],"ben-mobley":["SRC-ramon-obit"],"joey-prosser":["SRC-ramon-obit"],"stephen-kuhns":["SRC-ramon-obit"],"james-mobley":["SRC-fg-mobley"],"bobby-mobley":["SRC-fg-mobley"],"gerald-mobley":["SRC-fg-mobley"],"ozella-mobley":["SRC-fg-mobley"],"ethel-mobley":["SRC-fg-mobley"],"elsie-mobley":["SRC-fg-mobley"],"leroy-mobley":["SRC-fg-mobley"],"delbert-mobley":["SRC-fg-mobley"],"albert-mobley":["SRC-fg-mobley"],"johnl-mobley":["SRC-fg-mobley"],"jessej-mobley":["SRC-fg-mobley"],"elijah-mobley":["SRC-fg-mobley"],"williamh-mobley":["SRC-fg-mobley"],"phillip-mobley":["SRC-fg-mobley"],"daniel-mobley":["SRC-fg-mobley"],"andrew-mobley":["SRC-fg-mobley"],"elizabeth-mobley":["SRC-fg-mobley"],"maryalmedia-mobley":["SRC-fg-mobley"],"lucretia-mobley":["SRC-fg-mobley"],"johnhenry-mobley":["SRC-fg-mobley"],"mahala-mobley":["SRC-fg-mobley"],"sarahc-mobley":["SRC-fg-mobley"],"lewis-mobley":["SRC-fg-mobley"],"reason-mobley":["SRC-fg-mobley"],"simpson-bottorff":["SRC-fg-mobley"],"mattie-bottorff":["SRC-fg-mobley"],"mollie-bottorff":["SRC-fg-mobley"],"johnw-bottorff":["SRC-fg-mobley"],"jamesh-bottorff":["SRC-fg-mobley"],"williamr-bottorff":["SRC-fg-mobley"],"annab-bottorff":["SRC-fg-mobley"],"charles-bottorff":["SRC-fg-mobley"],"howard-kuhns":["SRC-fag-kuhns"],"mervin-kuhns":["SRC-fag-kuhns"],"oscar-kuhns":["SRC-fag-kuhns"],"miltono-kuhns":["SRC-fag-kuhns"],"rosa-kuhns":["SRC-fag-kuhns"],"esther-roth":["SRC-fag-kuhns"],"jamesaaron-kuhns":["SRC-fag-kuhns"],"jane-kuhns":["SRC-fag-kuhns"],"maria-kuhns":["SRC-fag-kuhns"],"juliana-kuhns":["SRC-fag-kuhns"],"jonas-kuhns":["SRC-fag-kuhns"],"henry1826-kuhns":["SRC-fag-kuhns"],"annacarolina-kuhns":["SRC-fag-kuhns"],"elizaanna-kuhns":["SRC-fag-kuhns"],"simon-kuhns":["SRC-fag-kuhns"],"catharinea-kuhns":["SRC-fag-kuhns"],"phaon-kuhns":["SRC-fag-kuhns"],"catharine-steininger":["SRC-fag-kuhns"],"alvin-wisser":["SRC-fag-kuhns"],"maryj-wisser":["SRC-fag-kuhns"],"rosam-wisser":["SRC-fag-kuhns"],"ida-wisser":["SRC-fag-kuhns"],"alice-wisser":["SRC-fag-kuhns"],"allen-walter":["SRC-fag-kuhns"],"merritt-osborn":["SRC-census"],"hazel-osborn":["SRC-census"],"steven-osborn":["SRC-census"],"david-osborn":["SRC-census"],"james-galbraith":["SRC-census"],"ada-galbraith":["SRC-census"],"kemp-galbraith":["SRC-census"],"stephen-osborn":["SRC-census"],"harriet-osborn":["SRC-census"],"belle-osborn":["SRC-census"],"joyce-osborn":["SRC-census"],"elias-osborn":["SRC-census"],"margery-osborn":["SRC-census"],"silas-osborn":["SRC-census"],"mordecai-mobley":["SRC-fg-mobley"],"elizabeth-brown-mobley":["SRC-fg-mobley"],"aeneas-galbraith":["SRC-fg-mobley"],"catharine-pumphrey":["SRC-fg-mobley"],"james-tagert":["SRC-fag-kuhns"],"lydia-mohr":["SRC-fag-kuhns"],"georg-lichtenwalner":["SRC-fag-kuhns"],"maria-knauss":["SRC-fag-kuhns"],"jacob-wisser":["SRC-fag-kuhns"],"anna-davidheiser":["SRC-fag-kuhns"],"allen-f-walter":["SRC-fag-kuhns"],"sarah-doney":["SRC-fag-kuhns"],"charles-g-miller":["SRC-fag-kuhns"],"ellen-wagner":["SRC-fag-kuhns"],"milton-kuhns":["SRC-fag-kuhns"],"edward-mobley":["SRC-fag-kuhns"],"elizabeth-mantz":["SRC-fag-kuhns"],"elias-mobley":["SRC-fag-kuhns"],"chloeer-mcintire":["SRC-fag-kuhns"],"william-galbraith":["SRC-fag-kuhns"],"francis-galbraith":["SRC-fag-kuhns"],"mary-simmonds":["SRC-fag-kuhns"],"sena-grant":["SRC-fag-kuhns"],"andrew-galbraith":["SRC-fag-kuhns"],"sarah-galbraith":["SRC-fag-kuhns"],"cora-galbraith":["SRC-fag-kuhns"],"samuel-galbraith":["SRC-fag-kuhns"],"lillie-minor":["SRC-fag-kuhns"],"ida-mcclintic":["SRC-fag-kuhns"],"thomas-galbraith":["SRC-fag-kuhns"],"alameda-taylor":["SRC-fag-kuhns"],"catharine-galbraith":["SRC-fag-kuhns"],"william-mobley":["SRC-fag-kuhns"],"wesley-mobley":["SRC-fag-kuhns"],"john-tagert":["SRC-fag-kuhns"],"mary-hoffman":["SRC-fag-kuhns"],"james-tagert-2":["SRC-fag-kuhns"],"robert-tagert":["SRC-fag-kuhns"],"jane-fox":["SRC-fag-kuhns"],"maria-moll":["SRC-fag-kuhns"],"anna-fegely":["SRC-fag-kuhns"],"solomon-lichtenwalner":["SRC-fag-kuhns"],"charles-lichtenwalner":["SRC-fag-kuhns"],"lydia-snyder":["SRC-fag-kuhns"],"elias-lichtenwalter":["SRC-fag-kuhns"],"mary-henninger":["SRC-fag-kuhns"],"solomon-wisser":["SRC-fag-kuhns"],"abraham-wisser":["SRC-fag-kuhns"],"ezekiel-wisser":["SRC-fag-kuhns"],"emanuel-wisser":["SRC-fag-kuhns"],"william-wisser":["SRC-fag-kuhns"],"lewis-wisser":["SRC-fag-kuhns"],"amelia-reichenbach":["SRC-fag-kuhns"],"cynthia-iobst":["SRC-fag-kuhns"],"richmond-walter":["SRC-fag-kuhns"],"ralph-walter":["SRC-fag-kuhns"],"harry-walter":["SRC-fag-kuhns"],"fred-walter":["SRC-fag-kuhns"],"letitia-bergstresser":["SRC-fag-kuhns"],"eva-walter":["SRC-fag-kuhns"],"virginia-smoyer":["SRC-fag-kuhns"],"julia-held":["SRC-fag-kuhns"],"minnie-wickert":["SRC-fag-kuhns"],"agnes-hunsberger":["SRC-fag-kuhns"],"elmer-miller":["SRC-fag-kuhns"],"elanora-bixler":["SRC-fag-kuhns"],"meda-snyder":["SRC-fag-kuhns"],"ellsworth-miller":["SRC-fag-kuhns"],"lulu-knappenberger":["SRC-fag-kuhns"],"harvey-miller":["SRC-fag-kuhns"],"noble-miller":["SRC-fag-kuhns"],"harry-miller":["SRC-fag-kuhns"],"howard-miller":["SRC-fag-kuhns"],"augustus-miller":["SRC-fag-kuhns"],"mantana-lorish":["SRC-fag-kuhns"],"victor-miller":["SRC-fag-kuhns"],"laura-gross":["SRC-fag-kuhns"],"hannah-gingery":["SRC-fag-kuhns"],"george-miller":["SRC-fag-kuhns"],"aeneas-galbraith-2":["SRC-fg-mobley"],"catherine-galbraith":["SRC-fg-mobley"],"armstead-pumphrey":["SRC-fg-mobley"],"thirsa-pumphrey":["SRC-fg-mobley"],"johannes-lichtenwalter":["SRC-fag-kuhns"],"catharina-lichtenwalter":["SRC-fag-kuhns"],"johannes-wieser":["SRC-fag-kuhns"],"elizabeth-wieser":["SRC-fag-kuhns"],"henry-davidheiser":["SRC-fag-kuhns"],"jacob-mohr":["SRC-fag-kuhns"],"anna-mohr":["SRC-fag-kuhns"],"thomas-walter-2":["SRC-fag-kuhns"],"matilda-walter":["SRC-fag-kuhns"],"jacob-doney":["SRC-fag-kuhns"],"eva-doney":["SRC-fag-kuhns"],"georg-miller":["SRC-fag-kuhns"],"catharine-miller":["SRC-fag-kuhns"],"daniel-wagner":["SRC-fag-kuhns"],"judith-wagner":["SRC-fag-kuhns"],"madeline-rohn":["SRC-rohn-obit"],"nick-rohn":["SRC-rohn-obit"],"karen-clark":["SRC-clark-obit", "SRC-rohn-obit"],"gabriel-rohn":["SRC-rohn-obit"],"liam-rohn":["SRC-rohn-obit"],"helen-rohn":["SRC-rohn-obit"],"charlotte-rohn":["SRC-rohn-obit"],"evelyn-rohn":["SRC-rohn-obit"],"nathan-rohn":["SRC-rohn-obit"],"jennie-cannek":["SRC-rohn-obit"],"larry-cannek":["SRC-rohn-obit"],"thomas-rohn":["SRC-rohn-obit"],"elizabeth-rohn":["SRC-rohn-obit"],"peter-rohn":["SRC-rohn-obit"],"david-rohn-iii":["SRC-rohn-obit"],"rita-stanfa":["SRC-rohn-obit"],"bruce-rohn":["SRC-rohn-obit"],"toni-rohn":["SRC-rohn-obit"],"david-rohn-jr":["SRC-rohn-obit"],"nick-stanfa-sr":["SRC-rohn-obit"],"jennie-pagoria":["SRC-rohn-obit"],"joseph-stanfa":["SRC-rohn-obit"],"nicholas-stanfa":["SRC-rohn-obit"],"john-clark":["SRC-clark-obit"],"kathleen-derhake":["SRC-clark-obit"],"charles-clark":["SRC-clark-obit"],"lillian-guinnane":["SRC-clark-obit"],"mary-holthaus":["SRC-clark-obit"],"john-holthaus":["SRC-clark-obit"],"kathleen-patris":["SRC-clark-obit"],"david-clark":["SRC-clark-obit"],"carissa-clark":["SRC-clark-obit"],"katie-clark":["SRC-clark-obit"],"laura-davis":["SRC-clark-obit"],"chris-davis":["SRC-clark-obit"],"alissa-brunkhorst":["SRC-clark-obit"],"conrad-brunkhorst":["SRC-clark-obit"],"owen-davis":["SRC-clark-obit"],"henry-davis":["SRC-clark-obit"],"bennett-davis":["SRC-clark-obit"]};
 const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5a3a",stated:"#9a9488"};
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 const ALLSRC=Object.assign({},SRC,DSRC);
@@ -677,16 +775,20 @@ const ALLSRC=Object.assign({},SRC,DSRC);
 /* ---------- left-to-right pedigree layout (tidy tree) ---------- */
 const parents={}, childEv={}, childrenOf={};
 LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);(childrenOf[p]=childrenOf[p]||[]).push(c);childEv[p]=e;});
-const gen={}; (function g(id,d){gen[id]=d;(parents[id]||[]).forEach(p=>g(p,d+1));})("sam-kuhns",0);
+const ROOTS=["sam-kuhns"].concat(P["madeline-rohn"]?["madeline-rohn"]:[]);
+const gen={}; const genwalk=(id,d)=>{gen[id]=d;(parents[id]||[]).forEach(p=>genwalk(p,d+1));};
+ROOTS.forEach(r=>genwalk(r,0));
 const isAnc=id=>id in gen;
 const COLW=300, ROWH=90, NODEW=168;
 const X={}, Y={}; let yc=0;
-(function layout(id){ X[id]=gen[id]*COLW;
+function layout(id){ X[id]=gen[id]*COLW;
   const kids=(parents[id]||[]).slice().sort((A,B)=>(P[A].sex==="M"?0:1)-(P[B].sex==="M"?0:1)); // father on top
   if(!kids.length){ Y[id]=yc*ROWH; yc++; return; }
   kids.forEach(layout);
   Y[id]=(Y[kids[0]]+Y[kids[kids.length-1]])/2;
-})("sam-kuhns");
+}
+layout("sam-kuhns");
+if(P["madeline-rohn"]){ yc+=3; layout("madeline-rohn"); } // Madeline's pedigree stacks below Sam's
 
 /* collateral relatives (siblings, cousins) stack just below their ancestor sibling, same column */
 const coll={}, collOf={};
@@ -702,14 +804,16 @@ const xy=id=>[X[id],Y[id]];
 const tiles={};
 Object.keys(SRC).forEach(k=>{const s=SRC[k];tiles[k]=[X[s.anchor]+(s.tx??190), Y[s.anchor]+(s.ty??0)];});
 
-let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9, aMinY=1e9,aMaxY=-1e9;
+let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9, aMinY=1e9,aMaxY=-1e9, saMinY=1e9,saMaxY=-1e9;
 const acc=(x,y,px,py)=>{minX=Math.min(minX,x-px);minY=Math.min(minY,y-py);maxX=Math.max(maxX,x+px);maxY=Math.max(maxY,y+py);};
-Object.keys(gen).forEach(id=>{acc(X[id],Y[id],NODEW/2+20,55);aMinY=Math.min(aMinY,Y[id]);aMaxY=Math.max(aMaxY,Y[id]);});
+Object.keys(gen).forEach(id=>{acc(X[id],Y[id],NODEW/2+20,55);aMinY=Math.min(aMinY,Y[id]);aMaxY=Math.max(aMaxY,Y[id]);
+  if(!ROHN.has(id)){saMinY=Math.min(saMinY,Y[id]);saMaxY=Math.max(saMaxY,Y[id]);}});
 Object.keys(coll).forEach(id=>acc(X[id],Y[id],NODEW/2+20,55));
 Object.keys(tiles).forEach(k=>acc(tiles[k][0],tiles[k][1],100,110));
 const maxGen=Math.max(...Object.values(gen));
 const OX=-minX+40, OY=-minY+70, W=maxX-minX+80, H=maxY-minY+110;
-const AITOP=(aMinY+OY)-70, AIH=(aMaxY-aMinY)+150; // ancestor band, for the initial fit
+const AITOP=(aMinY+OY)-70, AIH=(aMaxY-aMinY)+150; // full ancestor band (both sides)
+const SAITOP=(saMinY+OY)-70, SAIH=(saMaxY-saMinY)+150; // Sam-only band, when Madeline's side is hidden
 
 /* ---------- render ---------- */
 const world=document.getElementById("world"), svg=document.getElementById("links");
@@ -718,7 +822,11 @@ const GENLAB=["You","Parents","Grandparents","Great-grandparents","2× great","3
 let s="";
 // orthogonal elbow connectors from each child out to each parent
 LINKS.forEach(([p,c,e])=>{if(X[c]===undefined||X[p]===undefined)return;const cx=X[c]+NODEW/2+OX, cy=Y[c]+OY, px=X[p]-NODEW/2+OX, py=Y[p]+OY; const mx=(cx+px)/2;
-  s+=`<path class="${coll[c]?'coll-link':''}" d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${EVCOL[e]}" stroke-width="1.7" opacity=".6"/>`;});
+  const cls=(coll[c]?'coll-link ':'')+((ROHN.has(c)||ROHN.has(p))?'rohn-link':'');
+  s+=`<path class="${cls.trim()}" d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${EVCOL[e]}" stroke-width="1.7" opacity=".6"/>`;});
+// engagement tie between Sam and Madeline (two roots)
+ENGAGED.forEach(([a,b])=>{if(X[a]===undefined||X[b]===undefined)return;const ax=X[a]+OX, ay=Y[a]+OY, bx=X[b]+OX, by=Y[b]+OY;
+  s+=`<path class="engaged-link" d="M${ax},${ay} L${ax-46},${ay} L${ax-46},${by} L${bx},${by}" fill="none" stroke="#8a6fc4" stroke-width="2" stroke-dasharray="2 5" opacity=".9"/>`;});
 // dashed ties to the inlaid documents
 Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor;const ax=X[a]+NODEW/2+OX, ay=Y[a]+OY;const[tx0,ty0]=tiles[k];
   s+=`<line x1="${ax}" y1="${ay}" x2="${tx0+OX}" y2="${ty0+OY}" stroke="var(--doc)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".75"/>`;});
@@ -731,7 +839,7 @@ for(let g=0;g<=maxGen;g++){const l=document.createElement("div");l.className="co
 const nodeEls={};
 Object.keys(P).forEach(id=>{if(X[id]===undefined)return;const p=P[id],[x,y]=xy(id);const ev=childEv[id]||"stated";
   const d=document.createElement("div");
-  d.className="node ev-"+ev+(gen[id]===0?" center":"")+(coll[id]?" coll":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
+  d.className="node ev-"+ev+(gen[id]===0?" center":"")+(coll[id]?" coll":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"")+(ROHN.has(id)?" rohn":"");
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
   d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dates?`<div class="dt">${dates}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
   d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)"+(coll[id]?" scale(.82)":"");
@@ -749,8 +857,10 @@ Object.keys(SRC).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];
 /* ---------- pan & zoom ---------- */
 let tx=0,ty=0,scale=1;const stage=document.getElementById("stage");
 const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
-function fit(){const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/AIH,1)*0.95;
-  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-60)/2-(AITOP+AIH/2)*scale;apply();}
+function fit(){const hid=document.body.classList.contains("hide-rohn");
+  const top=hid?SAITOP:AITOP, h=hid?SAIH:AIH;
+  const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/h,1)*0.95;
+  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-60)/2-(top+h/2)*scale;apply();}
 let drag=false,sx,sy;
 stage.addEventListener("mousedown",e=>{drag=true;stage.classList.add("drag");sx=e.clientX-tx;sy=e.clientY-ty;});
 addEventListener("mousemove",e=>{if(drag){tx=e.clientX-sx;ty=e.clientY-sy;apply();}});
@@ -789,6 +899,12 @@ function closePanel(){panel.classList.remove("open");Object.values(nodeEls).forE
 let relOn=false;const relbtn=document.getElementById("relbtn");
 relbtn.onclick=()=>{relOn=!relOn;relbtn.classList.toggle("on",relOn);
   relbtn.textContent=relOn?"– hide relatives":"+ show relatives";document.body.classList.toggle("show-coll",relOn);};
+
+/* ---------- hide/show Madeline's (Rohn/Clark) side ---------- */
+const rohnbtn=document.getElementById("rohnbtn");
+rohnbtn.onclick=()=>{const hid=document.body.classList.toggle("hide-rohn");
+  rohnbtn.classList.toggle("on",hid);
+  rohnbtn.textContent=hid?"+ show Madeline's side":"– hide Madeline's side";fit();};
 
 /* ---------- search ---------- */
 document.getElementById("search").addEventListener("input",e=>{const q=e.target.value.trim().toLowerCase();
