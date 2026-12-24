@@ -597,7 +597,8 @@
       "sourceRefs": [
         "SRC-fg-mobley",
         "SRC-fg-jacob-mobley",
-        "SRC-mobley-elijah-84ind"
+        "SRC-mobley-elijah-84ind",
+        "SRC-jesse-mobley-republic-1895"
       ],
       "media": [
         {
@@ -658,7 +659,9 @@
       "notes": "Jacob's father. FG #49399328. PLACE CONFLICT: recorded Whitley Co.; FindAGrave #49399328 & a user tree place him at Hartsville, Bartholomew Co., IN (buried College Cemetery), b. Williamsport, Fountain Co. — resolve with census/death record. RESOLVED: grave (Find A Grave #49399328, Hartsville College Cemetery, Bartholomew Co.) + 1895 obituary confirm Bartholomew Co. (Clifty/Haw Creek Twp), not Whitley.",
       "sourceRefs": [
         "SRC-fg-mobley",
-        "SRC-jesse-mobley-fg"
+        "SRC-jesse-mobley-fg",
+        "SRC-jesse-mobley-daily-times-1895",
+        "SRC-jesse-mobley-republic-1895"
       ],
       "media": [
         {
@@ -699,10 +702,11 @@
         "date": "1926",
         "place": "Hartsville, Bartholomew County, Indiana, USA"
       },
-      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100. UNVERIFIED: the 'Sgt'/Civil War attribution is an assumption, not sourced. Check NARA pension / SUVCW Indiana / 1926 centenarian obituary.",
+      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100. UNVERIFIED: the 'Sgt'/Civil War attribution is an assumption, not sourced. Check NARA pension / SUVCW Indiana / 1926 centenarian obituary. [UNVERIFIED] His 1826-1926 'centenarian' dates and 'Sgt/Civil War' rank are NOT documented: no death record, obituary, FindAGrave memorial, or service record found, and the Bottorff Family Cemetery (Clark Co.) has no Milton. Mobley-Bottorff tie is more likely via Jacob Mobley (1862-1929) m. Jennie Bottorff (uncited lead).",
       "sourceRefs": [
         "SRC-fg-mobley",
-        "SRC-1850-clark-bottorff"
+        "SRC-1850-clark-bottorff",
+        "SRC-bottorff-cem-84400"
       ],
       "media": [
         {
@@ -758,7 +762,8 @@
         "SRC-fairfield-mobley",
         "SRC-lewis-mobley-fg",
         "SRC-fg-johnlewis-mobley",
-        "SRC-1840-bartholomew-mobley"
+        "SRC-1840-bartholomew-mobley",
+        "SRC-mobley-obit-1902"
       ]
     },
     {
@@ -7954,6 +7959,38 @@
       "title": "Directory and Soldiers' Register of Wayne County, Indiana, 1865 — Elijah Mobley",
       "url": "https://ldsgenealogy.com/IN/books/Directory-and-soldiers-register-of-Wayne-County-Indiana-1865-part-54.htm",
       "notes": "'Mobley, Elijah enlisted in Co I, 84th Reg[iment] physical disability' — an Elijah Mobley in the 84th Indiana Infantry. Relation to the Bartholomew Co. Mobleys (Jacob/Jesse) not established."
+    },
+    {
+      "id": "SRC-jesse-mobley-daily-times-1895",
+      "class": "derivative",
+      "type": "newspaper death notice (transcribed)",
+      "title": "Columbus Daily Times, Columbus IN, 29 Nov 1895 — Jesse Mobley death notice",
+      "url": "https://www.findagrave.com/memorial/49399328/jesse_ralph_mobley",
+      "notes": "Transcription (on FindAGrave, not an original scan): 'Mr. Jesse Mobley who came to town this fall to live with his son, John Mobley, died Sunday and was buried Tuesday in the College Cemetery. Mr. Mobley was an early pioneer of this county and died at a very old age.'"
+    },
+    {
+      "id": "SRC-jesse-mobley-republic-1895",
+      "class": "derivative",
+      "type": "newspaper obituary (transcribed)",
+      "title": "The Republic, Columbus IN, 30 Nov 1895 — Jesse Mobley obituary",
+      "url": "https://www.findagrave.com/memorial/49399328/jesse_ralph_mobley",
+      "notes": "Transcription: 'Jesse Mobley, aged 78, died Sunday at the home of his son Jacob, of Bright's Disease and heart failure. He was buried Tuesday in the College Cemetery after funeral [exercises] by Rev. J. W. Allen.' Corroborates Jacob Mobley as his son."
+    },
+    {
+      "id": "SRC-mobley-obit-1902",
+      "class": "derivative",
+      "type": "newspaper obituary (transcribed)",
+      "title": "Lewis Mobley obituary, Columbus (Republican), IN, ~Jan 1902",
+      "url": "https://www.findagrave.com/memorial/8208654/lewis_mobley",
+      "notes": "Transcription (FindAGrave, from the Columbus Republican ~30 Jan 1902): 'Lewis Mobley, seventy-two years old, whose death occurred here last night was the founder of Hartsville College.' Also editor of the Bartholomew County Guide and on the State Sunday-school Association executive committee; born near Madison IN, taken to Hartsville as a young child. Reached via search preview (page 403s bots); original scan (Hoosier State Chronicles) still to pull. NOTE: a modern Hartsville College history does not mention a Mobley founder — corroborate the 'founder' claim with the primary."
+    },
+    {
+      "id": "SRC-bottorff-cem-84400",
+      "class": "derivative",
+      "type": "cemetery transcription",
+      "title": "Bottorff (John Bottorff) Family Cemetery transcription, Charlestown, Clark Co. IN",
+      "url": "https://usgennet.org/usa/in/county/clark/cemeteries/bottorffcem.html",
+      "notes": "Full transcription (fetched): ~16-17 Bottorff burials incl. John Bottorff (1779-1867), Gabriel (1819-1909), Lewis (1788-1837). NONE named Milton or Milton Smyser Bottorff. This cemetery (FG #84400) is in CLARK Co., not Bartholomew. Baird's History of Clark Co. (1909) notes an unnamed Bottorff sibling b.17 Feb 1826 — a plausible but unproven match for 'Milton (1826)'."
     }
   ]
 }
