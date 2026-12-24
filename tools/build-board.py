@@ -38,6 +38,7 @@ def person_js(p):
     if p.get("media"):
         m=[{"type":x["type"],"file":"../"+x["file"]} for x in p["media"]]
         parts.append("media:"+json.dumps(m))
+    if p.get("facebook"): parts.append(f'fb:{J(p["facebook"])}')
     if p.get("notes"): parts.append(f'notes:{J(p["notes"])}')
     return f'  {J(p["id"])}:{{{",".join(parts)}}}'
 

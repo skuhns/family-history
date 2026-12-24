@@ -18,7 +18,8 @@
       },
       "sourceRefs": [
         "oral-2026-12-23"
-      ]
+      ],
+      "facebook": "https://www.facebook.com/sam.kuhns.5"
     },
     {
       "id": "kevin-kuhns",
@@ -32,7 +33,8 @@
       "sourceRefs": [
         "oral-2026-12-23",
         "SRC-tree"
-      ]
+      ],
+      "facebook": "https://www.facebook.com/kevin.kuhns"
     },
     {
       "id": "robert-kuhns",
@@ -58,7 +60,8 @@
       "sourceRefs": [
         "oral-2026-12-23",
         "SRC-tree"
-      ]
+      ],
+      "facebook": "https://www.facebook.com/jean.kuhns.3"
     },
     {
       "id": "peter-kuhns",
@@ -731,7 +734,8 @@
       "sourceRefs": [
         "SRC-ramon-obit"
       ],
-      "living": "likely"
+      "living": "likely",
+      "notes": " Husband of Jan Mobley and father of Meg (Mobley) Freistedt (Sam confirmed 2026-12-23). Aggregator lead: b. 1954-02-12, Tulsa, OK; relatives Scott, Michael, Emily Mobley (possible other children, unconfirmed)."
     },
     {
       "id": "betsy-wright",
@@ -761,7 +765,8 @@
       "sourceRefs": [
         "SRC-ramon-obit"
       ],
-      "living": "likely"
+      "living": "likely",
+      "notes": " Aggregator lead: Benjamin G. Mobley, b. 1960, Indianapolis/Bargersville, IN, associated with Tamara Lynn Mobley."
     },
     {
       "id": "joey-prosser",
@@ -781,7 +786,8 @@
       "sourceRefs": [
         "SRC-ramon-obit"
       ],
-      "living": false
+      "living": false,
+      "notes": " Son of Kevin and Ramona; predeceased grandchild in Ramon/Martha Mobley obituaries. Kevin's church bio says one of their five children died in 1991 — likely Stephen, unconfirmed."
     },
     {
       "id": "james-mobley",
@@ -3371,6 +3377,346 @@
       "death": {
         "date": "abt 1892"
       }
+    },
+    {
+      "id": "elizabeth-matchett",
+      "name": "Elizabeth Grace (Kuhns) Matchett",
+      "sex": "F",
+      "living": true,
+      "birth": {
+        "place": "West Lafayette, Indiana (from, per Facebook)"
+      },
+      "facebook": "https://www.facebook.com/elizabeth.matchett.2025",
+      "notes": "Sam's sister. Listed as Sister on Sam's Facebook profile and Daughter on Kevin Kuhns's; her profile lists Kevin as father, Sam and Philip as brothers, Meg Freistedt as cousin. Birthday April 5 (year not shown). Indianapolis per Facebook. Mother not yet confirmed in records — do not assume Ramona without Sam/record confirmation. Spouse (Matchett) not yet identified. Mother Ramona (Mobley) Kuhns confirmed by Sam 2026-12-23.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "philip-kuhns",
+      "name": "Philip Kuhns",
+      "sex": "M",
+      "living": true,
+      "birth": {
+        "date": "1993-09-27"
+      },
+      "facebook": "https://www.facebook.com/philip.kuhns.5",
+      "notes": "Sam's brother. Listed as Son on Kevin Kuhns's Facebook profile and Brother on Elizabeth Matchett's. Indianapolis per Facebook. Mother not yet confirmed in records — do not assume Ramona without Sam/record confirmation. Mother Ramona (Mobley) Kuhns confirmed by Sam 2026-12-23.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "carol-kuhns",
+      "name": "Carol Kuhns",
+      "sex": "F",
+      "living": true,
+      "facebook": "https://www.facebook.com/carol.kuhns.3",
+      "notes": "Sam's sister-in-law; wife of Philip Kuhns per his Facebook profile (married 2021-10-12). Maiden name not yet known.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "meg-freistedt",
+      "name": "Meg (Mobley) Freistedt",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "facebook": "https://www.facebook.com/megmobley96",
+      "notes": "Sam's cousin; maiden name Mobley (Sam confirmed 2026-12-23). Listed as cousin on Elizabeth Matchett's Facebook family list. Degree and parents unconfirmed — no parent link added yet. Oklahoma City, from Tulsa, OK; University of Tulsa. Married to Zachary Freistedt since June 2019. Aunts listed: Anna Chambers and Mary Mobley Chambers. Parents not listed. Parents David and Jan Mobley (Sam confirmed 2026-12-23); first cousin of Sam via Ramona/David sibling link.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "david-kuhns",
+      "name": "David Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's brother (Sam confirmed 2026-12-23; sibling of Sam, Philip, Elizabeth). Mother not yet confirmed in records. Indiana University Bloomington per Facebook. No spouse/children listed. Mother Ramona (Mobley) Kuhns confirmed by Sam 2026-12-23.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/david.kuhns.748750",
+      "birth": {
+        "date": "1995-07-06",
+        "place": "West Lafayette, Indiana (from, per Facebook)"
+      }
+    },
+    {
+      "id": "brian-matchett",
+      "name": "Brian Matchett",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's brother-in-law; husband of Elizabeth (Sam confirmed 2026-12-23). No Facebook profile found; may not be on Facebook. Elizabeth's Matchett friends Mary Ann, Jay, Sue, Nancy are likely in-laws (inference).",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "timothy-kuhns",
+      "name": "Timothy Edwin Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's paternal uncle (Kevin's brother, per family tree); father of Jeffrey and James Kuhns (Sam confirmed 2026-12-23). Candidate Facebook profile tim.kuhns.736694 (Lizton, IN, married to Cindy Berger since 1984, children Justin and Barbara) is UNCONFIRMED as this Tim — may be remarried or a different Tim. Do not merge yet.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "douglas-kuhns",
+      "name": "Douglas Allen Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's paternal uncle (Kevin's brother, per family tree). Facebook identity as Douglas Kuhns is likely but not yet confirmed by listed family. Garner, NC, from Rocky Mount, NC. Husband of Allison, father of Max and Nick (listed).",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/douglas.kuhns"
+    },
+    {
+      "id": "jeffrey-kuhns",
+      "name": "Jeffrey Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's cousin, son of Tim Kuhns, brother of James Kuhns (Sam confirmed 2026-12-23). Son of Tim Kuhns (Sam) and Karen Ann (listed).",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/jeffrey.kuhns.98",
+      "birth": {
+        "date": "2001-04-22"
+      }
+    },
+    {
+      "id": "james-kuhns",
+      "name": "James Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Sam's cousin, son of Tim Kuhns, brother of Jeffrey Kuhns (Sam confirmed 2026-12-23). Facebook profile not yet identified. Son of Karen Ann (listed). No Facebook profile found.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "allison-kuhns",
+      "name": "Allison Kuhns",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Garner, NC. Wife of Douglas Kuhns (m. 1990-06-16, listed), mother of Max and Nick (listed). Sam's aunt by marriage.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/allison.kuhns.1",
+      "birth": {
+        "date": "1965-05-13"
+      }
+    },
+    {
+      "id": "max-kuhns",
+      "name": "Max Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Garner, NC. Son of Douglas and Allison (listed); brother of Nick, Mike, Austin.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/max.kuhns.31",
+      "birth": {
+        "date": "June 28"
+      }
+    },
+    {
+      "id": "nick-kuhns",
+      "name": "Nick Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. A second Nick Kuhns account exists among Kevin's friends. Raleigh/Garner, NC. Son of Douglas and Allison, brother of Max (listed). Also facebook.com/nick.kuhns.1 (Nick Ballislife Kuhns). Married to Leila.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/nick.kuhns.12"
+    },
+    {
+      "id": "karen-ann-kuhns",
+      "name": "Karen Ann (Leier) Kuhns",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Raleigh, NC, from Rye, NY; maiden name Leier; married 1993-11-06 (spouse unnamed on profile). Mother of Jeffrey and James (listed); inferred wife/former wife of Tim Kuhns.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/karen.a.kuhns"
+    },
+    {
+      "id": "tamara-mobley",
+      "name": "Tamara Lynn (Pitman) Mobley",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Mobley relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. University of Indianapolis class of 1989. Placement unknown; possibly Ramona's sister or sister-in-law (inference). Aggregator leads: Tamara Lynn Pitman Mobley, b. June 1960, Indianapolis/Bargersville, IN, associated with Benjamin G. Mobley at same addresses — likely wife of Ben Mobley (Sam's aunt by marriage), weak evidence, verify.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23",
+        "SRC-aggregators-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/tamara.mobley.7"
+    },
+    {
+      "id": "jan-mobley",
+      "name": "Jan Mobley",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Mobley relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Second account: facebook.com/jan.mobley.94. Tulsa, OK; married since 1977 (spouse unnamed). Mutual friends include Meg Freistedt; Tulsa link suggests she may be Meg's mother/grandmother/aunt by marriage (inference, unconfirmed). Wife of David Mobley and mother of Meg (Sam confirmed 2026-12-23). Maiden name unknown.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/profile.php?id=100004721146413",
+      "birth": {
+        "date": "1953-09-06"
+      }
+    },
+    {
+      "id": "richard-miller",
+      "name": "Richard \"Rick\" Miller",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Miller relative (Sam confirmed family 2026-12-23); relationship to Jean Fay Miller Kuhns unconfirmed. Lincoln, NE; Emmaus HS 1965 (Emmaus, PA). Father of Eleanor (listed). Inference: brother of Jean Fay Miller Kuhns (Sam's great-uncle) — unconfirmed.",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/richard.miller.71732"
+    },
+    {
+      "id": "eleanor-miller",
+      "name": "Eleanor Miller",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Miller relative (Sam confirmed family 2026-12-23); relationship to Jean Fay Miller Kuhns unconfirmed. New York, NY. Daughter of Richard Miller (listed).",
+      "sourceRefs": [
+        "oral-2026-12-23",
+        "SRC-facebook-2026-12-23"
+      ],
+      "facebook": "https://www.facebook.com/ellieam"
+    },
+    {
+      "id": "leila-kuhns",
+      "name": "Leila Kuhns",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Wife of Nick Kuhns (Facebook). Maiden name unknown; a joint 'Nick and Leila G Kuhns' account exists.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "zachary-freistedt",
+      "name": "Zachary Freistedt",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Husband of Meg (Mobley) Freistedt since June 2019 (Facebook).",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "mike-kuhns",
+      "name": "Mike Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Brother of Max Kuhns (listed on Max's Facebook); presumed son of Douglas/Allison, unconfirmed. Sam does not know Mike/Austin (2026-12-23); keep flagged unconfirmed.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "austin-kuhns",
+      "name": "Austin Kuhns",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Brother of Max Kuhns (listed on Max's Facebook); presumed son of Douglas/Allison, unconfirmed. Sam does not know Mike/Austin (2026-12-23); keep flagged unconfirmed.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "id": "mary-mobley-chambers",
+      "name": "Mary (Mobley) Chambers",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Aunt of Meg Freistedt (listed on Meg's Facebook); a Mobley who married a Chambers (inference). Exact placement unconfirmed.",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ]
+    },
+    {
+      "id": "emily-mobley",
+      "name": "Emily Mobley",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Possible daughter of David/Jan Mobley and sister of Meg (aggregator relatives list includes Jan, David, Meg, Michael) — unconfirmed.",
+      "sourceRefs": [
+        "SRC-aggregators-2026-12-23"
+      ]
+    },
+    {
+      "id": "scott-mobley",
+      "name": "Scott Mobley",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Possible son of David/Jan Mobley (aggregator relatives) — unconfirmed.",
+      "sourceRefs": [
+        "SRC-aggregators-2026-12-23"
+      ]
+    },
+    {
+      "id": "michael-mobley",
+      "name": "Michael Mobley",
+      "sex": "M",
+      "living": true,
+      "collateral": true,
+      "notes": "Possible son of David/Jan Mobley (aggregator relatives) — unconfirmed.",
+      "sourceRefs": [
+        "SRC-aggregators-2026-12-23"
+      ]
     }
   ],
   "relationships": [
@@ -6607,6 +6953,303 @@
       "sourceRefs": [
         "SRC-fag-kuhns"
       ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "kevin-kuhns",
+      "child": "elizabeth-matchett",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed as daughter on Kevin's Facebook profile."
+    },
+    {
+      "type": "parent-child",
+      "parent": "kevin-kuhns",
+      "child": "philip-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed as son on Kevin's Facebook profile."
+    },
+    {
+      "type": "spouse",
+      "a": "philip-kuhns",
+      "b": "carol-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Married 2021-10-12 per Philip's Facebook profile."
+    },
+    {
+      "type": "parent-child",
+      "parent": "kevin-kuhns",
+      "child": "david-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed David is his brother; father link follows Kevin as father of the sibling set, mother unconfirmed."
+    },
+    {
+      "type": "spouse",
+      "a": "elizabeth-matchett",
+      "b": "brian-matchett",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed 2026-12-23."
+    },
+    {
+      "type": "parent-child",
+      "parent": "robert-kuhns",
+      "child": "timothy-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-tree",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jean-miller",
+      "child": "timothy-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-tree",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "robert-kuhns",
+      "child": "douglas-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-tree",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jean-miller",
+      "child": "douglas-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-tree",
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "timothy-kuhns",
+      "child": "jeffrey-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "timothy-kuhns",
+      "child": "james-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "douglas-kuhns",
+      "child": "max-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "allison-kuhns",
+      "child": "max-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "douglas-kuhns",
+      "child": "nick-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "allison-kuhns",
+      "child": "nick-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-ann-kuhns",
+      "child": "jeffrey-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-ann-kuhns",
+      "child": "james-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "parent-child",
+      "parent": "richard-miller",
+      "child": "eleanor-miller",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Listed family relationship on Facebook."
+    },
+    {
+      "type": "spouse",
+      "a": "douglas-kuhns",
+      "b": "allison-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Married 1990-06-16 (listed)."
+    },
+    {
+      "type": "spouse",
+      "a": "nick-kuhns",
+      "b": "leila-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Married (Facebook)."
+    },
+    {
+      "type": "spouse",
+      "a": "meg-freistedt",
+      "b": "zachary-freistedt",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Married June 2019 (Facebook)."
+    },
+    {
+      "type": "spouse",
+      "a": "timothy-kuhns",
+      "b": "karen-ann-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-facebook-2026-12-23"
+      ],
+      "notes": "Inference: parents of Jeffrey/James; Karen married 1993-11-06, spouse unnamed on profile. Wife/former wife unconfirmed."
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramona-mobley",
+      "child": "david-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed Ramona is mother of the sibling set."
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramona-mobley",
+      "child": "elizabeth-matchett",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed Ramona is mother of the sibling set."
+    },
+    {
+      "type": "parent-child",
+      "parent": "ramona-mobley",
+      "child": "philip-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed Ramona is mother of the sibling set."
+    },
+    {
+      "type": "spouse",
+      "a": "kevin-kuhns",
+      "b": "ramona-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-urcf-kevin",
+        "oral-2026-12-23"
+      ],
+      "notes": "Married 1986 (church bio)."
+    },
+    {
+      "type": "spouse",
+      "a": "david-mobley",
+      "b": "jan-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ],
+      "notes": "Sam confirmed David and Jan are Meg's parents."
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-mobley",
+      "child": "meg-freistedt",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "jan-mobley",
+      "child": "meg-freistedt",
+      "evidence": "likely",
+      "sourceRefs": [
+        "oral-2026-12-23"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "ben-mobley",
+      "b": "tamara-mobley",
+      "evidence": "weak",
+      "sourceRefs": [
+        "SRC-aggregators-2026-12-23"
+      ],
+      "notes": "Aggregator association only; verify."
     }
   ],
   "sources": [
