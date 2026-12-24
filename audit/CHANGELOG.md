@@ -1,5 +1,13 @@
 # Source-audit changelog
 
+## 2026-12-23 — Deep-documents round: ships, militia, tax, German parishes, dad's Ancestry tree
+- **Immigration ships (Strassburger-Hinke via OliveTree):** Charming Nancy 1738 (Hans Jacob Kuntz 42 & 21 — Berks/Bernhard line, disambiguation only), Samuel 1737 (Jacob Kuntz), Samuel 1733 (Jacob Fegely + family). Cited on john-phillip-kuntz; no false links made.
+- **Revolutionary War + tax:** SAR patriot records Jacob Kuntz (Pvt) & George Kuntz (1st Lt), 4th Bn Northampton Co. militia, Lehigh Twp (cite PA Archives 5th Ser. Vol.8); Capt. Frederick Kuntz, 8th Co, 1783. Confirmed the 1782 & 1783 Lehigh Township supply-tax lists survive (Northampton Co. Archives). Elijah Mobley, Co. I, 84th Indiana Inf.
+- **German church records (the Bavaria ask — honestly NW Germany):** the Kloppenburg/Derhake families are Oldenburg-Münsterland; their Catholic registers are FREE on Matricula (region `vechta`). Wired Cloppenburg St. Andreas + Essen(Oldb) St. Bartholomäus as candidate origin parishes. Added Henry Kloppenburg's German-born parents (Henry Sr + Catherine Timme, grave #47786074). Birth village still needed (via US naturalization papers).
+- **Dad's Ancestry tree now a cited source:** reclassified SRC to the family-maintained "Kuhns Family Tree" (live URL, tree 214054659, read via the logged-in browser — login-walled to web agents) as a family-confirmed secondary; added the Wisser/Muthart ancestors it shows (Jacob Wisser, Anna Debertheiser, Abraham Muthart, Leah Long) as tree-claims. Next: harvest the record images attached to its nodes.
+- **Lichtenwalner** immigrant origin: two conflicting unverified claims (Kolmberg vs Kreuth) recorded as leads; **Bottorff** "Sgt" Civil-War claim remains unverified (no record found).
+- Totals: tree.json 237 persons / 55 sources; rohn-clark.json 104 / 48; board 341 persons, 488 parent-child links.
+
 ## 2026-12-23 — Audit kickoff: infrastructure + Rohn/Clark wave 1
 
 ### Infrastructure (so every claim can be clicked through)

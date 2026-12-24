@@ -67,3 +67,15 @@ The Caccamo civil registers are fully digitized & free on **Portale Antenati** (
 - **P2** — Milton Smyser Bottorff (1826–1926, centenarian): IF a Civil War sergeant, there's a NARA pension file + likely a 1926 centenarian newspaper notice (Chronicling America, SUVCW Indiana). **"Sgt" is currently an unverified assumption — confirm or drop.**
 - **P2 needs browser** — Re-confirm Ramon (legacy 48697383) & Martha (legacy 22399313) obituaries against the on-file copies; harvest Osborn-line relationships.
 - Bottorff Family Cemetery, Clark Co. IN — FindAGrave cemetery #84400.
+
+## German-Catholic origins (Kloppenburg/Derhake/Korting/Roettger) — the Bavaria request, honestly NW Germany
+- **Region found:** the families are Oldenburg-Münsterland (NOT Bavaria). Their Catholic parish registers are FREE on **Matricula-Online** under region `vechta` (~50 parishes). Candidate origin parishes with live scans: **Cloppenburg, St. Andreas** and **Essen (Oldb.), St. Bartholomäus** (both wired as sources).
+- **P1 — the unlock = birth village.** Pull **US naturalization papers** (name the German birth town): Missouri State Archives naturalization DB; St. Louis County Library pre-1906 index (H–K); NARA-Kansas City. Targets: Henry Kloppenburg (b.1865, imm.), the Derhakes, William Korting, Gerhard Roettger. Then go straight to that parish's Matricula baptism volume.
+- Also: **Marxkors, Oldenburg-emigrant name index** (via SLCL) for ship + home village; **Henry Kloppenburg's parents** are now in the tree (Henry Sr + Catherine Timme, both b. Germany, per grave #47786074) — the pair (Kloppenburg + Timme) to search in the Cloppenburg/Essen registers.
+
+## Ancestry "Kuhns Family Tree" (dad's) — harvest attached records
+- Logged-in browser can read tree **214054659** (owner SK). The screenshot shows **record images attached to nodes** (Peter F. Kuhns, Elias Kuhns, the Walters, Charles C. Miller) — census pages / headstones. **P1: open each attached record and cite the underlying document** (census, cert), not just the tree. Branches to verify/expand from it: Wisser (Jesse→Jacob Wisser + Anna Debertheiser; Malinda→Abraham Muthart + Leah Long — just added as tree-claims), Walter/Doney/Weber, Miller/Hannah.
+
+## PA-German ships — confirm against the facsimile
+- Verify the OliveTree transcriptions against the **Strassburger-Hinke "Pennsylvania German Pioneers"** facsimile (archive.org); use **Vol. III surname index** for Wisser / Lichtenwalner / Steininger (none found on the transcribed Samuel lists yet). Check **Burgert's Northern Alsace** + **Werner Hacker** emigration volumes for the Kuntz/Wisser origin village.
+- Primary militia rolls: **PA Archives 5th Series Vol. VIII** pp. 304, 311, 519, 616 (free on archive.org) to confirm the SAR-indexed Kuntz service.

@@ -15,6 +15,7 @@
 - **David Adolph Rohn** — two FindAGrave memorials (224674289, 277136664) for the same name; risk of Sr/Jr conflation. Confirm which is which.
 - **John C. Clark burial**: data/notes implied Sacred Heart (Florissant); his 2015 Friedrich-Jones obituary says **Assumption Cemetery, Winfield IL**, St. Thomas the Apostle Parish, Naperville. → corrected.
 - **Nick Stanfa**: FindAGrave gives 1907 birth; family tree gives 1906-08-19. ID "strong but not certain" (no family links on FG).
+- **Johannes Lichtenwalner (immigrant) origin — two conflicting claims**: Hopkin-Thomas project says "Kreuth, Brandenburg" (implausible — likely a mis-transcription); a Forgotten-Books family history says "Kolmberg, Germany, ~1708, settled PA 1733". Neither verified against a register. Fix the real village via Meyers Gazetteer, then Matricula/Archion. Both now cited as leads on judith-lichtenwalner.
 - ~~Jesse Ralph Mobley county~~ **RESOLVED** → Bartholomew Co. (Hartsville College Cemetery, FG #49399328 + 1895 obituary); corrected in data (was Whitley). b.18 Mar 1818, d.24 Nov 1895.
 - ~~Jacob A. Mobley birth year~~ **RESOLVED** → 1865 (grave FG #8208569).
 - **Sgt Milton Smyser Bottorff**: the **"Sgt" / Civil War** attribution is an **unverified assumption**, not sourced. Confirm (NARA pension / SUVCW Indiana / 1926 obituary) or drop the rank.
