@@ -18,6 +18,107 @@
       "url": "https://www.friedrichjones.com/obituaries/John-C-Clark?obId=2803723",
       "localFile": "sources/rohn-clark/john-clark-obituary-2015.txt",
       "rights": "public obituary"
+    },
+    {
+      "id": "SRC-pagorias-oldtimers",
+      "type": "published genealogy",
+      "class": "published",
+      "title": "The Pagoria Family — 'old-timers' (the-pagorias.com)",
+      "url": "https://the-pagorias.com/pagoriaoldtimers.html",
+      "rights": "public web",
+      "notes": "Compiled from Caccamo civil/LDS records 1820-1910. Gives Pietro Pagoria b.2 Jul 1873 Caccamo d.19 Oct 1953, parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo; Margherita b.1 Sep 1888, parents Ignazio Bova & Filippa Stanfa."
+    },
+    {
+      "id": "SRC-pagorias-home",
+      "type": "published genealogy",
+      "class": "published",
+      "title": "The Pagoria Family Tree (home) — the-pagorias.com",
+      "url": "https://the-pagorias.com/",
+      "rights": "public web",
+      "notes": "All Pagorias originate in Caccamo, Sicily; tree built from Caccamo records ~1820-1910."
+    },
+    {
+      "id": "SRC-fs-caccamo-civil",
+      "type": "civil registration",
+      "class": "primary",
+      "title": "Registri dello stato civile di Caccamo (Palermo), 1820-1910 — FamilySearch catalog (= Portale Antenati)",
+      "url": "https://www.familysearch.org/search/catalog/481396",
+      "rights": "public record (microfilm)",
+      "notes": "PRIMARY Caccamo births/marriages/deaths. The record set to test the Stanfa endogamy. Italian, handwritten, high-reduction film — hard to read."
+    },
+    {
+      "id": "SRC-assumption-cem",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL — Find A Grave cemetery",
+      "url": "https://www.findagrave.com/cemetery/104564",
+      "rights": "public web",
+      "notes": "Burial place of Nick Stanfa (FG #199207704) & Margaret Bova Pagoria (FG #263486350); individual memorials unverified (403 to bots)."
+    },
+    {
+      "id": "SRC-sacred-heart-cem",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Sacred Heart Cemetery, Florissant, St. Louis Co., MO — Find A Grave cemetery #31279",
+      "url": "https://www.findagrave.com/cemetery/31279/sacred-heart-cemetery",
+      "rights": "public web",
+      "notes": "Catholic cemetery (est.1874). Burials: Charles & Lillian Clark, the Kloppenburg/Derhake cluster."
+    },
+    {
+      "id": "SRC-stanfa-joseph-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "Joseph M. Stanfa obituary (2010) — Chicago Sun-Times / legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/chicagosuntimes/name/joseph-stanfa-obituary?id=27809137",
+      "localFile": "sources/rohn-clark/joseph-stanfa-obituary-2010.txt",
+      "rights": "public obituary",
+      "notes": "Names parents 'Nick Stanfa & Jennie nee Pagoria'; ties the Stanfa siblings together."
+    },
+    {
+      "id": "SRC-stanfa-nicholas-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "Nicholas 'Nick' P. Stanfa obituary (2015) — SouthtownStar / legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/daily-southtown/name/nicholas-stanfa-obituary?id=23033738",
+      "localFile": "sources/rohn-clark/nicholas-stanfa-obituary-2015.txt",
+      "rights": "public obituary"
+    },
+    {
+      "id": "SRC-loretta-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "Loretta F. (Kloppenburg) Derhake obituary (2017) — Hutchens Funeral Homes, Florissant MO",
+      "url": "https://www.hutchensfuneralhomes.com/obituaries/Loretta-F-Derhake?obId=25216104",
+      "localFile": "sources/rohn-clark/loretta-derhake-obituary-2017.txt",
+      "rights": "public obituary",
+      "notes": "Dates 1923-09-05/2017-03-01; maiden Kloppenburg; widow of John H. Derhake; St. Ferdinand parish; bur. Sacred Heart."
+    },
+    {
+      "id": "SRC-knobbe-fg",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Christine (Roettger) Knobbe (1904-1993) — Find A Grave #47786101 (links the Roettger/Kloppenburg cluster)",
+      "url": "https://www.findagrave.com/memorial/47786101/christine-knobbe",
+      "rights": "public web",
+      "notes": "Family-members hub: corroborates Helen 'Lena' Korting Kloppenburg (1881-1961) & Loretta (1923-2017). Christine = Loretta's maternal half-sister (Helen Korting m1 Gerhard Roettger, m2 Henry Kloppenburg)."
+    },
+    {
+      "id": "SRC-myheritage-kloppenburg",
+      "type": "people-search aggregator (weak)",
+      "class": "derivative",
+      "title": "Henry Kloppenburg — MyHeritage name aggregation (cites BillionGraves)",
+      "url": "https://www.myheritage.com/names/henry_kloppenburg",
+      "rights": "aggregator",
+      "notes": "Henry Kloppenburg 1865-1934 m. Helen (Korting) b.1881; 5 children incl. Helen Elizabeth Kramer & George H.; bur. Sacred Heart Florissant. Weak/secondary; verify vs death cert."
+    },
+    {
+      "id": "SRC-mo-deathcerts",
+      "type": "death certificate",
+      "class": "primary",
+      "title": "Missouri Death Certificates 1910-1975 — Missouri State Archives / Missouri Digital Heritage (FREE, images)",
+      "url": "https://s1.sos.mo.gov/records/archives/archivesmvc/deathcertificates/",
+      "rights": "public record (free)",
+      "notes": "PRIMARY. Holds original death certs for Henry Kloppenburg (d.1934), Helen Korting Kloppenburg (d.1961), John Henry Derhake Sr (d.1965). Live AJAX search needed to get each cert number/image."
     }
   ],
   "persons": [
@@ -129,7 +230,10 @@
         "date": "2011-09-13",
         "place": "Chicago Heights, Cook Co., IL"
       },
-      "notes": "Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)"
+      "notes": "Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)",
+      "sourceRefs": [
+        "SRC-rohn-obit"
+      ]
     },
     {
       "id": "rita-stanfa",
@@ -171,7 +275,7 @@
       "name": "Nick Stanfa",
       "sex": "M",
       "living": false,
-      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found.",
+      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found. Parents UNKNOWN — dead-end. Possible Stanfa-Stanfa endogamy with Filippa (Stanfa) Bova (both Caccamo); test via Caccamo civil registers (FS film 481396). Not present on the-pagorias.com.",
       "birth": {
         "date": "1906-08-19",
         "place": "Italy (Sicily)"
@@ -179,7 +283,12 @@
       "death": {
         "date": "1969-07-26",
         "place": "Chicago Heights, Cook County, Illinois, USA"
-      }
+      },
+      "sourceRefs": [
+        "SRC-fs-caccamo-civil",
+        "SRC-assumption-cem",
+        "SRC-stanfa-joseph-obit"
+      ]
     },
     {
       "id": "jennie-pagoria",
@@ -194,7 +303,11 @@
       "death": {
         "date": "2003-11-02",
         "place": "Chicago Heights area, Cook County, Illinois, USA"
-      }
+      },
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-stanfa-joseph-obit"
+      ]
     },
     {
       "id": "joseph-stanfa",
@@ -209,7 +322,10 @@
         "date": "2010-02-21",
         "place": "Chicago Heights, Cook County, Illinois, USA"
       },
-      "notes": "Rita's brother; eldest in sibling list. Lifelong Chicago Heights resident, U.S. Army veteran, Cook County Jury Commissioner, Bloom Township Democratic committeeman, St. Agnes parishioner. Obituary (Chicago Sun-Times, Feb 2010) names parents 'late Nick and Jennie (nee Pagoria)', wife Janet (nee Buchmeier, d.2006) and nine siblings incl. Rita (David) Rohn. Birth 2 May 1932 (AncientFaces; obit age 77). Find A Grave #48830600 lists birth 1933 (no grave photo). Buried Assumption Catholic Cemetery & Mausoleum, Glenwood, IL. Source: legacy.suntimes.com obituary id=27809137."
+      "notes": "Rita's brother; eldest in sibling list. Lifelong Chicago Heights resident, U.S. Army veteran, Cook County Jury Commissioner, Bloom Township Democratic committeeman, St. Agnes parishioner. Obituary (Chicago Sun-Times, Feb 2010) names parents 'late Nick and Jennie (nee Pagoria)', wife Janet (nee Buchmeier, d.2006) and nine siblings incl. Rita (David) Rohn. Birth 2 May 1932 (AncientFaces; obit age 77). Find A Grave #48830600 lists birth 1933 (no grave photo). Buried Assumption Catholic Cemetery & Mausoleum, Glenwood, IL. Source: legacy.suntimes.com obituary id=27809137.",
+      "sourceRefs": [
+        "SRC-stanfa-joseph-obit"
+      ]
     },
     {
       "id": "nicholas-stanfa",
@@ -224,7 +340,10 @@
       "birth": {
         "date": "1946-06-11",
         "place": "Chicago Heights, Cook County, Illinois, USA"
-      }
+      },
+      "sourceRefs": [
+        "SRC-stanfa-nicholas-obit"
+      ]
     },
     {
       "id": "john-clark",
@@ -239,7 +358,10 @@
         "date": "2015-07-12",
         "place": "Aurora, IL"
       },
-      "notes": "Unverified burial lead: Google AI-overview summary states interment at Assumption Cemetery, Winfield, DuPage County, IL after a 17 Jul 2015 funeral Mass (Friedrich-Jones Funeral Home). NOT confirmed by a primary source; no Find A Grave memorial for John C. Clark exists as of this research (searched 2026)."
+      "notes": "Unverified burial lead: Google AI-overview summary states interment at Assumption Cemetery, Winfield, DuPage County, IL after a 17 Jul 2015 funeral Mass (Friedrich-Jones Funeral Home). NOT confirmed by a primary source; no Find A Grave memorial for John C. Clark exists as of this research (searched 2026). Per 2015 Friedrich-Jones obituary: member of St. Thomas the Apostle Parish, Naperville IL; buried Assumption Cemetery, Winfield IL (not Sacred Heart).",
+      "sourceRefs": [
+        "SRC-clark-obit"
+      ]
     },
     {
       "id": "kathleen-derhake",
@@ -267,6 +389,9 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/charles-clark-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-sacred-heart-cem"
       ]
     },
     {
@@ -288,6 +413,9 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/lillian-guinnane-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-sacred-heart-cem"
       ]
     },
     {
@@ -657,12 +785,17 @@
         "date": "1953-10-19",
         "place": "Chicago Heights, Cook County, Illinois, USA"
       },
-      "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com.",
+      "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com. the-pagorias.com: b.2 Jul 1873 Caccamo, d.19 Oct 1953; parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo.",
       "media": [
         {
           "type": "grave",
           "file": "sources/rohn-clark/graves/peter-pagoria-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-pagorias-home",
+        "SRC-fs-caccamo-civil"
       ]
     },
     {
@@ -678,7 +811,12 @@
         "date": "1966-03-18",
         "place": "Chicago, Cook County, Illinois, USA"
       },
-      "notes": "Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com."
+      "notes": "Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com. Birth-date conflict: 1888-08-30 (data) vs 1 Sep 1888 (the-pagorias.com) — reconcile vs Caccamo birth act.",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-fs-caccamo-civil",
+        "SRC-assumption-cem"
+      ]
     },
     {
       "id": "ignazio-bova",
@@ -693,7 +831,11 @@
         "date": "1941",
         "place": ""
       },
-      "notes": "Father of Margaret (Bova) Pagoria; great-great-grandfather of the Stanfa siblings. Find A Grave #263524111. Parent link via FG family links and the-pagorias.com."
+      "notes": "Father of Margaret (Bova) Pagoria; great-great-grandfather of the Stanfa siblings. Find A Grave #263524111. Parent link via FG family links and the-pagorias.com.",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-fs-caccamo-civil"
+      ]
     },
     {
       "id": "filippa-stanfa-bova",
@@ -708,7 +850,11 @@
         "date": "1947",
         "place": ""
       },
-      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com."
+      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com.",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-fs-caccamo-civil"
+      ]
     },
     {
       "id": "oscar-clark",
@@ -775,6 +921,9 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/john-h-derhake-3.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-loretta-obit"
       ]
     },
     {
@@ -803,6 +952,11 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/loretta-derhake-3.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-loretta-obit",
+        "SRC-knobbe-fg",
+        "SRC-sacred-heart-cem"
       ]
     },
     {
@@ -864,6 +1018,9 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/john-henry-derhake-sr-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-mo-deathcerts"
       ]
     },
     {
@@ -902,6 +1059,11 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/henry-kloppenburg-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-myheritage-kloppenburg",
+        "SRC-mo-deathcerts",
+        "SRC-sacred-heart-cem"
       ]
     },
     {
@@ -921,6 +1083,11 @@
           "type": "grave",
           "file": "sources/rohn-clark/graves/helen-korting-kloppenburg-1.jpg"
         }
+      ],
+      "sourceRefs": [
+        "SRC-knobbe-fg",
+        "SRC-myheritage-kloppenburg",
+        "SRC-mo-deathcerts"
       ]
     },
     {
@@ -929,6 +1096,33 @@
       "sex": "F",
       "living": true,
       "notes": "Grandchild of Loretta Derhake, listed as 'Sidney (Paul) Freitag-Fey'; married to Paul. Carries the Fey surname, so likely a child of Linda (Derhake) Fey Smith (who married Sid Fey) rather than of the Derhake sons. Parent link marked 'likely'. Source: Loretta F. Derhake obituary 2017; John C. Clark obituary 2015 ('Sid (Paul) Freitag-Fey')."
+    },
+    {
+      "id": "giovanni-pagoria",
+      "name": "Giovanni Pagoria",
+      "sex": "M",
+      "birth": {
+        "date": "1824",
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-fs-caccamo-civil"
+      ],
+      "notes": "Father of Pietro Pagoria, per the-pagorias.com (compiled from Caccamo civil/LDS records). Birth-year approximate; confirm via Caccamo stato civile."
+    },
+    {
+      "id": "giovanna-guzzo",
+      "name": "Giovanna (Guzzo) Pagoria",
+      "sex": "F",
+      "birth": {
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-fs-caccamo-civil"
+      ],
+      "notes": "Mother of Pietro Pagoria, per the-pagorias.com. Maiden name Guzzo. Dates unknown; confirm via Caccamo stato civile."
     }
   ],
   "relationships": [
@@ -1778,6 +1972,29 @@
       "parent": "linda-fey-smith",
       "child": "sidney-freitag-fey",
       "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "giovanni-pagoria",
+      "child": "peter-pagoria",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "giovanna-guzzo",
+      "child": "peter-pagoria",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "giovanni-pagoria",
+      "b": "giovanna-guzzo"
     }
   ]
 }

@@ -1,0 +1,20 @@
+# Flagged for human review — hard-to-read, blocked, or conflicting
+
+## Needs a logged-in / human browser (bots get HTTP 403, not in search index)
+- **All FindAGrave memorial & cemetery pages** — findagrave.com returns 403 to automated fetch and pages don't appear in web search. Every FG memorial number in the data is currently **cited but unverified**; a human (or the CDP browser) must open each to confirm it maps to the right person/dates. This affects most Rohn/Clark/Mobley/Kuhns grave citations.
+- **legacy.com obituaries** — also 403 to bots; readable only via search snippets or a human browser.
+- **Missouri death-certificate DB & St. Louis vital records** — server-side search forms; can't be queried by fetch, must be run interactively.
+
+## Hard-to-read primary records (flag at capture time)
+- **Caccamo stato civile (Antenati / FamilySearch film 481396)** — Italian, handwritten, "microfilm ad alta riduzione (42x)" high-reduction, poor legibility. Reading needed for the Stanfa/Pagoria/Bova births & the endogamy test. Save scans + flag for careful transcription.
+- **JS-rendered obituary pages** (e.g. friedrichjones.com) — fetch returns only the title; full text needs a rendered browser.
+
+## Conflicts to resolve with a primary
+- **Orwin Elias Kuhns birth year**: Montgomery 1909 says **1865**; FindAGrave says **1868**. (Also appears as 1868 in board.) Resolve with baptism/census.
+- **Margaret "Margherita" (Bova) Pagoria birth**: data **1888-08-30** vs the-pagorias.com **1888-09-01**. Reconcile against the Caccamo birth act.
+- **David Adolph Rohn** — two FindAGrave memorials (224674289, 277136664) for the same name; risk of Sr/Jr conflation. Confirm which is which.
+- **John C. Clark burial**: data/notes implied Sacred Heart (Florissant); his 2015 Friedrich-Jones obituary says **Assumption Cemetery, Winfield IL**, St. Thomas the Apostle Parish, Naperville. → corrected.
+- **Nick Stanfa**: FindAGrave gives 1907 birth; family tree gives 1906-08-19. ID "strong but not certain" (no family links on FG).
+
+## Endogamy — open question (flagged aggressively)
+- **Stanfa × Stanfa**: Rita's father **Nick Stanfa** (b.1906, parents unknown) and her maternal-line ancestor **Filippa (Stanfa) Bova** (b.~1865, Caccamo) are both Stanfas from the same tiny comune. No source connects or separates them. Only the **Caccamo civil registers (film 481396)** can decide — find Filippa's birth act + parents, and any Stanfa birth matching Nick's father. Until then: possible but unproven cousin marriage; the automated kinship check misses it because Nick Stanfa has no recorded parents.
