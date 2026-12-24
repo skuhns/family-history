@@ -366,3 +366,17 @@ External sources found:
 - Rick Miller: no external corroboration yet for Jean's-brother inference.
   Emmaus HS 1965 + Lincoln NE library career are consistent with the
   Nebraska Library Commission Richard Miller (Emmaus childhood home).
+
+## Pass 3 photos + Leier obituary — 2026-12-23
+
+Downloaded 5 family photos via Facebook's Download option into
+`sources/facebook-photos/` with provenance README (graduation 2019,
+Elizabeth/newborn 2018, Kuhns men by lake 2015, 7-person family group
+2015, Indianapolis wedding party 2018 — bride is not Elizabeth).
+Untagged woman in 2019/2015 photos likely Ramona (inference). Two men in
+2015 lake photo and others in family group unidentified — ask Sam.
+Kevin's other group photos were Todd Gentry friend groups, not family.
+
+George Leier Jr. obituary (Raleigh, Feb 2016) confirms Tim + Karen Ann
+married, James/Jeffrey grandchildren, Apex NC. Lizton IN Tim is a
+different person. George/Dorothy Leier added as Karen's parents.

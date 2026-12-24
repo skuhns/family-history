@@ -19,7 +19,17 @@
       "sourceRefs": [
         "oral-2026-12-23"
       ],
-      "facebook": "https://www.facebook.com/sam.kuhns.5"
+      "facebook": "https://www.facebook.com/sam.kuhns.5",
+      "media": [
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/sam-kuhns-1.jpg"
+        },
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/sam-kuhns-2.jpg"
+        }
+      ]
     },
     {
       "id": "kevin-kuhns",
@@ -34,7 +44,13 @@
         "oral-2026-12-23",
         "SRC-tree"
       ],
-      "facebook": "https://www.facebook.com/kevin.kuhns"
+      "facebook": "https://www.facebook.com/kevin.kuhns",
+      "media": [
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/kevin-kuhns-1.jpg"
+        }
+      ]
     },
     {
       "id": "robert-kuhns",
@@ -3391,6 +3407,12 @@
       "sourceRefs": [
         "SRC-facebook-2026-12-23",
         "oral-2026-12-23"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/elizabeth-matchett-1.jpg"
+        }
       ]
     },
     {
@@ -3406,6 +3428,12 @@
       "sourceRefs": [
         "SRC-facebook-2026-12-23",
         "oral-2026-12-23"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/philip-kuhns-1.jpg"
+        }
       ]
     },
     {
@@ -3716,6 +3744,32 @@
       "notes": "Possible son of David/Jan Mobley (aggregator relatives) — unconfirmed.",
       "sourceRefs": [
         "SRC-aggregators-2026-12-23"
+      ]
+    },
+    {
+      "id": "george-leier-jr",
+      "name": "George Leier Jr.",
+      "sex": "M",
+      "living": false,
+      "collateral": true,
+      "notes": "Father of Karen Ann (Leier) Kuhns; d. Feb 26, 2016, Raleigh NC, age 85; married Dorothy 58 years.",
+      "sourceRefs": [
+        "SRC-george-leier-obit"
+      ],
+      "death": {
+        "date": "2016-02-26",
+        "place": "Raleigh, NC"
+      }
+    },
+    {
+      "id": "dorothy-leier",
+      "name": "Dorothy Leier",
+      "sex": "F",
+      "living": true,
+      "collateral": true,
+      "notes": "Wife of George Leier Jr., mother of Karen Ann (Leier) Kuhns (2016 obituary).",
+      "sourceRefs": [
+        "SRC-george-leier-obit"
       ]
     }
   ],
@@ -7250,6 +7304,33 @@
         "SRC-aggregators-2026-12-23"
       ],
       "notes": "Aggregator association only; verify."
+    },
+    {
+      "type": "spouse",
+      "a": "george-leier-jr",
+      "b": "dorothy-leier",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-george-leier-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "george-leier-jr",
+      "child": "karen-ann-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-george-leier-obit"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "dorothy-leier",
+      "child": "karen-ann-kuhns",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-george-leier-obit"
+      ]
     }
   ],
   "sources": [

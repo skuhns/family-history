@@ -4,7 +4,7 @@ matching the filename prefix (before -N.ext) to the person id. Rebuilds the medi
 so it is safe to re-run after downloading more. Run: python3 -I tools/attach-media.py"""
 import json, os, re
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-KIND={"graves":"grave","census":"census","records":"record"}
+KIND={"graves":"grave","census":"census","records":"record","facebook":"photo"}
 
 def process(datafile, lines):
     path=os.path.join(ROOT,"data",datafile)
