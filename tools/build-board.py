@@ -60,10 +60,32 @@ def srcs(p):
 psrc_items=[f'{J(p["id"])}:{J(srcs(p))}' for p in PERSONS if p.get("sourceRefs")]
 PS="const PSRC={" + ",".join(psrc_items) + "};"
 
+# --- source registry (SREG): every catalogued source -> clickable link + class, for the panel ---
+CLS={"oral testimony":"oral","tax assessment list":"primary","federal census":"primary",
+     "ship manifest":"primary","naturalization":"primary","death certificate":"primary",
+     "birth certificate":"primary","marriage record":"primary","civil registration":"primary",
+     "probate":"primary","will":"primary","deed":"primary","draft registration":"primary",
+     "published genealogy":"published","county history":"published",
+     "cemetery transcription":"derivative","gravestone index":"derivative",
+     "cemetery memorial set":"derivative","obituary":"derivative","user family tree":"derivative",
+     "facebook (private)":"derivative","people-search aggregator (weak)":"derivative",
+     "organization bio":"derivative"}
+def sreg_entry(s):
+    cls=s.get("class") or CLS.get(s.get("type",""),"derivative")
+    e={"t":s.get("title",""),"kind":s.get("type",""),"cls":cls}
+    if s.get("url"): e["url"]=s["url"]
+    if s.get("localFile"): e["file"]="../"+s["localFile"]
+    return e
+CAT={}
+for s in tree.get("sources",[])+rohn.get("sources",[]): CAT[s["id"]]=sreg_entry(s)
+CAT["oral"]={"t":"Oral testimony — Samuel Kuhns, 2026","kind":"oral testimony","cls":"oral"}
+SREG="const SREG="+json.dumps(CAT,ensure_ascii=False)+";"
+PS=PS+"\n"+SREG
+
 html=re.sub(r"const P=\{.*?\n\};", lambda m: P, html, count=1, flags=re.S)
 # LINKS block (+ any SPOUSES/ROHN/ENGAGED already injected after it), then re-inject — idempotent
 html=re.sub(r"const LINKS=\[.*?\n\];(?:\s*const SPOUSES=\[.*?\];)?(?:\s*const ROHN=new Set\(.*?\);)?(?:\s*const ENGAGED=.*?;)?",
             lambda m: L+"\n"+S, html, count=1, flags=re.S)
-html=re.sub(r"const PSRC=\{.*?\};", lambda m: PS, html, count=1, flags=re.S)
+html=re.sub(r"const PSRC=\{.*?\};(?:\s*const SREG=\{.*?\};)?", lambda m: PS, html, count=1, flags=re.S)
 open(html_path,"w").write(html)
 print(f"board rebuilt: {len(PERSONS)} persons ({len(ROHN_IDS)} rohn-clark), {len(links)} parent-child links, {len(sp)} spouses")

@@ -1,5 +1,25 @@
 {
   "about": "Madeline Rose Rohn's family (Sam Kuhns's fiancee). Rohn + Stanfa (Chicago Heights) and Clark + Derhake (St. Louis -> Chicago) are sourced from public obituaries. Living people flagged living:true and kept private (never published).",
+  "sources": [
+    {
+      "id": "SRC-rohn-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "David A. Rohn III obituary (2011) — Legacy / Heartland Memorial Center",
+      "url": "https://www.legacy.com/us/obituaries/legacyremembers/david-rohn-obituary?id=2611849",
+      "localFile": "sources/rohn-clark/david-rohn-iii-obituary-2011.txt",
+      "rights": "public obituary"
+    },
+    {
+      "id": "SRC-clark-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "John C. Clark obituary (2015) — Friedrich-Jones Funeral Home, Naperville IL",
+      "url": "https://www.friedrichjones.com/obituaries/John-C-Clark?obId=2803723",
+      "localFile": "sources/rohn-clark/john-clark-obituary-2015.txt",
+      "rights": "public obituary"
+    }
+  ],
   "persons": [
     {
       "id": "madeline-rohn",
