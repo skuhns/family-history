@@ -142,17 +142,18 @@
       "living": false,
       "birth": {
         "date": "1868-11-28",
-        "place": "Lehigh County, PA"
+        "place": "Siesholtzville, Berks Co., Pennsylvania, USA"
       },
       "death": {
         "date": "1940-12-01"
       },
-      "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.) Birth year: prefer Nov 28, 1865 (Montgomery p.1183, specific date) over the ~1868 implied by cemetery 'Age 72' at 1940 death.",
+      "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.) Birth year: prefer Nov 28, 1865 (Montgomery p.1183, specific date) over the ~1868 implied by cemetery 'Age 72' at 1940 death. Birth year resolved to 1868 (28 Nov 1868, Siesholtzville, Berks Co.) by the 1891 marriage record + 1930 census + FindAGrave/NUMIDENT; Montgomery 1909's '1865' is the minority/erroneous reading. Married Anna Wisser 5 Dec 1891, Fogelsville.",
       "sourceRefs": [
         "SRC-tree",
         "SRC-fag-orwin",
         "SRC-montgomery",
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fs-pa-marriage-orwin"
       ],
       "media": [
         {
@@ -178,7 +179,8 @@
       "sourceRefs": [
         "SRC-fag-orwin",
         "SRC-montgomery",
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fs-pa-marriage-orwin"
       ],
       "media": [
         {
@@ -8017,6 +8019,14 @@
       "title": "Passenger list, ship Samuel (Hugh Percy), Philadelphia, qualified 17 Aug 1731 — Leonart Steininger",
       "url": "https://www.geocities.ws/dtbostwick/shiplists_pa1731.html",
       "notes": "Transcription (Strassburger-Hinke List 14B): 'Leonart Steininger' qualified at Philadelphia 17 Aug 1731 on the ship Samuel from Rotterdam. Candidate immigrant for the Steininger line (Maria C. Steininger, John Philip Kuntz's wife). Arrival only; no origin village. Verify against the printed S-H list (geocities 403s bots)."
+    },
+    {
+      "id": "SRC-fs-pa-marriage-orwin",
+      "class": "primary",
+      "type": "marriage record",
+      "title": "Pennsylvania County Marriages — Orwin E. Kuhns & Anna Wisser, 5 Dec 1891, Fogelsville, Lehigh Co.",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:VF4J-G4H",
+      "notes": "Orwin E. Kuhns (age 23 -> b.~1868) m. Anna (Matilda) Wisser, 5 Dec 1891, Fogelsville, Lehigh Co. Index gives his birth as 1868, Siesholtzville, Berks Co. Corroborated by the 1930 census (b.1868 PA) and his FindAGrave/NUMIDENT (b.28 Nov 1868)."
     }
   ]
 }

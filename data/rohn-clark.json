@@ -509,6 +509,22 @@
       "title": "Illinois, Cook County Deaths — Nick Stanfa (1906-1969), Chicago Heights",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MF-W5ZH",
       "notes": "Nick Stanfa b.19 Aug 1906 Pennsylvania, d.26 Jul 1969 Chicago Heights, buried 30 Jul 1969. Father Joseph Stanfa; Mother Gloria Bova; Spouse Jennie Pagoria. Confirms the 1906 (not 1907) birth and names Nick's immigrant parents."
+    },
+    {
+      "id": "SRC-ssaci-clark",
+      "class": "derivative",
+      "type": "SSA Applications & Claims Index",
+      "title": "SSA Applications & Claims Index — Oscar Clark & Ida Bennett family, St. Louis",
+      "url": "https://sortedbyname.com/letter_c/clark/oscar_clark_1.html",
+      "notes": "Charles B. / Charles Bennett Clark, b.20 Feb 1917 St. Louis, father OSCAR CLARK, mother IDA BENNETT (per his own SS application) — confirms the 'Bennett' middle name = mother's maiden name. Same parents: Paul (Paul Hall) Clark, b.26 Jul 1919 St. Louis."
+    },
+    {
+      "id": "SRC-oscar-clark-dc-1965-ruleout",
+      "class": "primary",
+      "type": "death certificate (rule-out)",
+      "title": "MO death cert — Oscar Clark #65-030099 (d.1965) — RULED OUT, not our Oscar",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1965/1965_00030099.pdf",
+      "notes": "This Oscar Clark (d.24 Jul 1965 St. Louis) is NOT Charles's father: wife Alena, parents William Clark + Fannie Wylie, b.1891 Mound City AR. Rule-out. The correct Oscar's own death cert (candidates #8176 d.1943, #37510 d.1935) still to retrieve via the live MO search."
     }
   ],
   "persons": [
@@ -771,7 +787,7 @@
       "name": "Charles Bennett Clark",
       "sex": "M",
       "living": false,
-      "notes": "John's father. Middle name 'Bennett' (from his mother's maiden name). Birth date & parents from SortedByName (SSA SS-5 / Death Master File data): son of Oscar Clark & Ida Bennett, b. 20 Feb 1917 St. Louis. Death date 7 Nov 1996 and burial from Find A Grave memorial 35632169 and the shared gravestone photo (Sacred Heart Cemetery, Florissant, MO). Birth/death dates PROVEN by the headstone ('DEAR FATHER CHARLES BENNETT FEB. 20, 1917 – NOV. 7, 1996'). Buried Sacred Heart Cemetery, Florissant, St. Louis County, MO, in a shared plot with wife Lillian. Death place recorded as burial locale (St. Louis County); exact death place not independently documented.",
+      "notes": "John's father. Middle name 'Bennett' (from his mother's maiden name). Birth date & parents from SortedByName (SSA SS-5 / Death Master File data): son of Oscar Clark & Ida Bennett, b. 20 Feb 1917 St. Louis. Death date 7 Nov 1996 and burial from Find A Grave memorial 35632169 and the shared gravestone photo (Sacred Heart Cemetery, Florissant, MO). Birth/death dates PROVEN by the headstone ('DEAR FATHER CHARLES BENNETT FEB. 20, 1917 – NOV. 7, 1996'). Buried Sacred Heart Cemetery, Florissant, St. Louis County, MO, in a shared plot with wife Lillian. Death place recorded as burial locale (St. Louis County); exact death place not independently documented. b.20 Feb 1917 St. Louis; parents Oscar Clark + Ida Bennett PROVEN via his SSA application. Full brother: Paul Hall Clark (b.26 Jul 1919).",
       "birth": {
         "date": "1917-02-20",
         "place": "St. Louis, Missouri, USA"
@@ -788,7 +804,8 @@
       ],
       "sourceRefs": [
         "SRC-sacred-heart-cem",
-        "SRC-fg-charles-clark"
+        "SRC-fg-charles-clark",
+        "SRC-ssaci-clark"
       ]
     },
     {
@@ -1305,7 +1322,11 @@
       "living": false,
       "birth": {},
       "death": {},
-      "notes": "Father of Charles Bennett Clark; of St. Louis, MO (Charles b. there 1917). Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark ('son of OSCAR CLARK (father) and IDA BENNETT'). No vital-record dates located."
+      "notes": "Father of Charles Bennett Clark; of St. Louis, MO (Charles b. there 1917). Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark ('son of OSCAR CLARK (father) and IDA BENNETT'). No vital-record dates located.",
+      "sourceRefs": [
+        "SRC-ssaci-clark",
+        "SRC-oscar-clark-dc-1965-ruleout"
+      ]
     },
     {
       "id": "ida-bennett-clark",
@@ -1314,7 +1335,10 @@
       "living": false,
       "birth": {},
       "death": {},
-      "notes": "Mother of Charles Bennett Clark (hence his middle name 'Bennett'); of St. Louis, MO. Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark. No vital-record dates located."
+      "notes": "Mother of Charles Bennett Clark (hence his middle name 'Bennett'); of St. Louis, MO. Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark. No vital-record dates located.",
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ]
     },
     {
       "id": "patrick-guinnane",
@@ -1821,6 +1845,19 @@
         "SRC-fs-cookco-death-nick-stanfa"
       ],
       "notes": "Mother of Nick Stanfa (b.1906 PA), per Nick's Cook Co. death record. A BOVA — Nick's wife Jennie Pagoria's mother is also a Bova (Margaret Bova). Likely connects to the Caccamo Bova family (Ignazio Bova / filippa-stanfa-bova) — unproven; a documented Bova endogamy lead."
+    },
+    {
+      "id": "paul-hall-clark",
+      "name": "Paul Hall Clark",
+      "sex": "M",
+      "birth": {
+        "date": "1919-07-26",
+        "place": "St. Louis, Missouri, USA"
+      },
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ],
+      "notes": "Son of Oscar Clark + Ida Bennett; full brother of Charles Bennett Clark. Per the SSA Applications & Claims Index."
     }
   ],
   "relationships": [
@@ -2531,13 +2568,19 @@
       "type": "parent-child",
       "parent": "oscar-clark",
       "child": "charles-clark",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ]
     },
     {
       "type": "parent-child",
       "parent": "ida-bennett-clark",
       "child": "charles-clark",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ]
     },
     {
       "type": "spouse",
@@ -2932,6 +2975,24 @@
       "type": "spouse",
       "a": "joseph-stanfa-sr",
       "b": "gloria-bova-stanfa"
+    },
+    {
+      "type": "parent-child",
+      "parent": "oscar-clark",
+      "child": "paul-hall-clark",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "ida-bennett-clark",
+      "child": "paul-hall-clark",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-ssaci-clark"
+      ]
     }
   ]
 }

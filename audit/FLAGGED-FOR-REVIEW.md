@@ -10,7 +10,7 @@
 - **JS-rendered obituary pages** (e.g. friedrichjones.com) — fetch returns only the title; full text needs a rendered browser.
 
 ## Conflicts to resolve with a primary
-- **Orwin Elias Kuhns birth year**: Montgomery 1909 says **1865**; FindAGrave says **1868**. (Also appears as 1868 in board.) Resolve with baptism/census.
+- ~~**Orwin Elias Kuhns birth year**~~ **RESOLVED** → **28 Nov 1868, Siesholtzville, Berks Co.** (1891 marriage record + 1930 census + FindAGrave/NUMIDENT all agree on 1868; Montgomery 1909's '1865' is the minority/erroneous reading). Married Anna Wisser 5 Dec 1891, Fogelsville.
 - ~~**Margaret "Margherita" (Bova) Pagoria birth**: 1888-08-30 vs 1888-09-01~~ **RESOLVED** → 30 Aug 1888 (headstone, FG #263486350).
 - **David Adolph Rohn** — two FindAGrave memorials (224674289, 277136664) for the same name; risk of Sr/Jr conflation. Confirm which is which.
 - **John C. Clark burial**: data/notes implied Sacred Heart (Florissant); his 2015 Friedrich-Jones obituary says **Assumption Cemetery, Winfield IL**, St. Thomas the Apostle Parish, Naperville. → corrected.
@@ -20,7 +20,10 @@
 - ~~Jacob A. Mobley birth year~~ **RESOLVED** → 1865 (grave FG #8208569).
 - **Sgt Milton Smyser Bottorff**: the **"Sgt" / Civil War** attribution is an **unverified assumption**, not sourced. Confirm (NARA pension / SUVCW Indiana / 1926 obituary) or drop the rank.
 
-## Open disambiguation — Oscar Clark (Charles B. Clark's father)
+## ~~Open disambiguation — Oscar Clark~~ PARENTAGE RESOLVED (death cert still open)
+**RESOLVED (2026-12-24):** Charles Bennett Clark (b.20 Feb 1917 St. Louis) → father **Oscar Clark** + mother **Ida Bennett**, proven by his own SSA Applications & Claims Index entry ('Bennett' = mother's maiden name). Full sibling **Paul Hall Clark** (b.26 Jul 1919) added. Candidate **#30099 (d.1965) RULED OUT** (that Oscar's wife = Alena, parents William Clark + Fannie Wylie, b.1891 Arkansas). STILL OPEN: the correct Oscar's own death cert (#8176 d.1943 or #37510 d.1935) — retrieve via the live MO death-cert search (Cloudflare/JS-gated; needs the browser), or pull Ida (Bennett) Clark's death cert, to get Oscar's + Ida's own dates.
+
+### (original note) Oscar Clark (Charles B. Clark's father)
 MO death-cert portal returns **many** "Oscar Clark" matches. St. Louis-area candidates: d.1943 St. Louis City #8176; d.1935 St. Louis City (Oscar E.) #37510; d.1965 St. Louis #30099 (father William Clark, mother Fannie Wylie, spouse Alena — probably NOT ours). Cannot pick without Charles Bennett Clark's (b.1917 St. Louis) birth or marriage record naming his parents, or confirmation Oscar's wife = Ida (Bennett). **Do not wire until disambiguated.** Ida (Bennett) Clark search needs a rerun (the paired query returned the cached Oscar set).
 
 ## Integrity corrections made this audit (Kuhns)
