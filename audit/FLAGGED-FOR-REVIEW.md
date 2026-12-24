@@ -19,6 +19,9 @@
 - **Jacob A. Mobley**: birth year 1865 (data) vs 1862 (conflicting user trees). Needs a primary.
 - **Sgt Milton Smyser Bottorff**: the **"Sgt" / Civil War** attribution is an **unverified assumption**, not sourced. Confirm (NARA pension / SUVCW Indiana / 1926 obituary) or drop the rank.
 
+## Open disambiguation — Oscar Clark (Charles B. Clark's father)
+MO death-cert portal returns **many** "Oscar Clark" matches. St. Louis-area candidates: d.1943 St. Louis City #8176; d.1935 St. Louis City (Oscar E.) #37510; d.1965 St. Louis #30099 (father William Clark, mother Fannie Wylie, spouse Alena — probably NOT ours). Cannot pick without Charles Bennett Clark's (b.1917 St. Louis) birth or marriage record naming his parents, or confirmation Oscar's wife = Ida (Bennett). **Do not wire until disambiguated.** Ida (Bennett) Clark search needs a rerun (the paired query returned the cached Oscar set).
+
 ## Integrity corrections made this audit (Kuhns)
 - **Shaub "Kuhns Genealogy" (1910) was a MISATTRIBUTION** — it documents an unrelated family (Bernard Kuntz, Cherryville/Northampton → Black line), no Jonathan/Elias/Upper Macungie. It was cited by no person (so no claim fell), but its catalog entry is now annotated "do not cite for this spine." The PDF stays on disk for reference.
 - **John Phillip Kuntz → Jonathan Kuhns link downgraded `likely` → `weak`.** No source documents it; only circumstantial (same Jordan Lutheran cemetery; stones spell KUNTZ vs KUHNS). The claimed immigrant "John Jacob Kuntz (1692)" is unsupported and is not a node in the tree.
