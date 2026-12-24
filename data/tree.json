@@ -360,7 +360,8 @@
         "SRC-fag-kuhns",
         "SRC-fg-jonathan-kuhns",
         "SRC-humphrey-lehigh-births",
-        "SRC-roberts-fetterman"
+        "SRC-roberts-fetterman",
+        "SRC-northampton-revtax"
       ],
       "media": [
         {
@@ -390,7 +391,9 @@
       "sourceRefs": [
         "SRC-montgomery",
         "SRC-jordanluth",
-        "SRC-fg-judith-lichtenwalner"
+        "SRC-fg-judith-lichtenwalner",
+        "SRC-hopkinthomas-lichtenwalner",
+        "SRC-forgottenbooks-lichtenwalner"
       ],
       "media": [
         {
@@ -423,7 +426,12 @@
         "SRC-1820-lehigh-kuntz",
         "SRC-1810-northampton-kuntz",
         "SRC-humphrey-lehigh-births",
-        "SRC-roberts-kuntz-family"
+        "SRC-roberts-kuntz-family",
+        "SRC-charming-nancy-1738-kuntz",
+        "SRC-samuel-1737-kuntz",
+        "SRC-kuntz-jacob-sar",
+        "SRC-kuntz-george-sar",
+        "SRC-northampton-revtax"
       ]
     },
     {
@@ -588,7 +596,8 @@
       "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569. BIRTH-YEAR CONFLICT: 1865 vs 1862 (conflicting user trees) — needs a primary record. RESOLVED: grave (FG #8208569) gives b.1865 (not 1862).",
       "sourceRefs": [
         "SRC-fg-mobley",
-        "SRC-fg-jacob-mobley"
+        "SRC-fg-jacob-mobley",
+        "SRC-mobley-elijah-84ind"
       ],
       "media": [
         {
@@ -3827,6 +3836,33 @@
         "SRC-fairfield-mobley"
       ],
       "notes": "Wife of John Mobley (d.1795); daughter of James Crouch of Linganore (gift of 122 acres, 20 Oct 1752). Per Fairfield OGS 'Mobley Family Line'."
+    },
+    {
+      "id": "anna-debertheiser-wisser",
+      "name": "Anna (Debertheiser) Wisser",
+      "sex": "F",
+      "sourceRefs": [
+        "SRC-tree"
+      ],
+      "notes": "Mother of Jesse Wisser, per the family Ancestry tree. Family-tree claim."
+    },
+    {
+      "id": "abraham-muthart",
+      "name": "Abraham Muthart",
+      "sex": "M",
+      "sourceRefs": [
+        "SRC-tree"
+      ],
+      "notes": "Father of Malinda (Muthard) Wisser (1833-1904), per the family Ancestry tree. Muthart/Muthard, Lehigh Co. line. Family-tree claim."
+    },
+    {
+      "id": "leah-long-muthart",
+      "name": "Leah (Long) Muthart",
+      "sex": "F",
+      "sourceRefs": [
+        "SRC-tree"
+      ],
+      "notes": "Mother of Malinda (Muthard) Wisser, per the family Ancestry tree. Family-tree claim."
     }
   ],
   "relationships": [
@@ -7398,6 +7434,43 @@
       "type": "spouse",
       "a": "jesse-mobley",
       "b": "elnora-mcfall"
+    },
+    {
+      "type": "parent-child",
+      "parent": "anna-debertheiser-wisser",
+      "child": "jesse-wisser",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "jacob-wisser",
+      "b": "anna-debertheiser-wisser"
+    },
+    {
+      "type": "parent-child",
+      "parent": "abraham-muthart",
+      "child": "malinda-muthhard",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "leah-long-muthart",
+      "child": "malinda-muthhard",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-tree"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "abraham-muthart",
+      "b": "leah-long-muthart"
     }
   ],
   "sources": [
@@ -7444,10 +7517,12 @@
     {
       "id": "SRC-tree",
       "type": "user family tree",
-      "title": "Ancestry.com tree screenshot (Sam's)",
+      "title": "Kuhns Family Tree (Ancestry.com, family-maintained by Sam's father)",
       "localFile": "sources/kuhns-paternal/ancestry-tree-screenshot.jpg",
       "rights": "private",
-      "notes": "CLAIMS not proof; several errors found (Fagert→Tagert; immigrant bridge; Maria Steininger)."
+      "notes": "Family-maintained Ancestry tree (owner account SK), rooted on Robert Frank Kuhns (b.1935). Treated as a FAMILY-CONFIRMED secondary source: better than an anonymous tree, but tree claims are rated 'likely' not 'proven' unless an attached record is seen. Login-walled (not fetchable by web agents); read via the owner's browser. Screenshot saved: sources/kuhns-paternal/ancestry-tree-screenshot.jpg. Records attached to its nodes (census, headstones) are the priority to harvest next.",
+      "url": "https://www.ancestry.com/family-tree/tree/214054659/family",
+      "class": "derivative"
     },
     {
       "id": "SRC-montgomery",
@@ -7799,6 +7874,86 @@
       "url": "https://archive.org/details/historyoflehighc02robe",
       "rights": "public (archive.org)",
       "notes": "Independently confirms 'Jonathan and Judith (Lichtenwalner) Kuhns' with daughter Julia Ann Kuhns b.28 Jun 1823, d.25 Feb 1908 (m. Levi Fetterman 1845). Gives Jonathan no parents."
+    },
+    {
+      "id": "SRC-charming-nancy-1738-kuntz",
+      "class": "published",
+      "type": "ship arrival list",
+      "title": "Passenger list, ship Charming Nancy, Philadelphia, 9 Nov 1738 (Strassburger-Hinke List 65A)",
+      "url": "https://olivetreegenealogy.com/ships/pal_chnanc1738.shtml",
+      "notes": "Carried 'Hans Jacob Kuntz' (ages 42 and 21), from Rotterdam, Charles Stedman master. DISAMBIGUATION ONLY: this Kuntz settled Berks Co. (Bernhard/Cherryville line) and is almost certainly NOT Jonathan Kuhns's ancestor."
+    },
+    {
+      "id": "SRC-samuel-1737-kuntz",
+      "class": "published",
+      "type": "ship arrival list",
+      "title": "Passenger list, ship Samuel (Hugh Percy), Philadelphia, qualified 30 Aug 1737",
+      "url": "https://www.olivetreegenealogy.com/ships/palship_sam1737.shtml",
+      "notes": "A 'Jacob Kuntz' qualified at Philadelphia 30 Aug 1737 (Strassburger-Hinke Vol.1 pp.168-173). Surname/era only; no proven tie to John Philip Kuntz."
+    },
+    {
+      "id": "SRC-samuel-1733-fegely",
+      "class": "published",
+      "type": "ship arrival list",
+      "title": "Passenger list, ship Samuel (Hugh Percy), Philadelphia, 17 Aug 1733",
+      "url": "https://www.olivetreegenealogy.com/ships/pal_sam1733.shtml",
+      "notes": "'Jacob Fegely 32' with wife Eve Maria 27 and children Christina 4 and Jacob 1 — candidate FEGELY immigrant family. Surname-level."
+    },
+    {
+      "id": "SRC-kuntz-jacob-sar",
+      "class": "derivative",
+      "type": "militia roll (SAR patriot index, cites PA Archives 5th Ser.)",
+      "title": "SAR Patriot P-262389 — Jacob Kuntz, Lehigh Twp, Northampton Co.",
+      "url": "https://sarpatriots.sar.org/patriot/display/262389",
+      "notes": "Jacob Kuntz b.28 Feb 1759 Lehigh Twp; Private under Capt. Frederick Coons / Capt. John Trexler, 6th Co, 4th Bn militia (PA Archives 5th Ser. Vol.8 pp.519,616). Same township as John Philip Kuntz; lineage not proven."
+    },
+    {
+      "id": "SRC-kuntz-george-sar",
+      "class": "derivative",
+      "type": "militia roll (SAR patriot index)",
+      "title": "SAR Patriot P-262386 — George Kuntz, 1st Lt., 4th Bn Northampton Co. militia",
+      "url": "https://sarpatriots.sar.org/patriot/display/262386",
+      "notes": "George Kuntz b.1 Apr 1751 d.2 Oct 1817 Lehigh Twp; 1st Lieutenant, 5th Co, 4th Bn Northampton Co. militia (PA Archives 5th Ser. Vol.8 pp.304,311). Also: Capt. Frederick Kuntz commanded the 8th Co, 4th Bn, Lehigh Twp, 1783 (PHMC). Kuntz men as militia officers in the family township; direct lineage unproven."
+    },
+    {
+      "id": "SRC-northampton-revtax",
+      "class": "derivative",
+      "type": "tax-list finding aid",
+      "title": "Revolutionary Tax Lists in the Northampton County Archives, PA (SAR, 2020)",
+      "url": "https://www.sar.org/wp-content/uploads/2022/09/Northampton-County-PA-Revolutionary-Tax-Report.pdf",
+      "notes": "Confirms 1782 & 1783 'effective supplies' tax lists for Lehigh Township survive in the Northampton Co. Archives (Dewalt Shaffer, collector) — the rolls where Kuhns/Kuntz taxpayers would appear. Lists the rolls, not individual names; not digitized."
+    },
+    {
+      "id": "SRC-hopkinthomas-lichtenwalner",
+      "class": "derivative",
+      "type": "online family history",
+      "title": "The Hopkin Thomas Project — Johannes Lichtenwalner (immigrant tradition)",
+      "url": "https://thehopkinthomasproject.com/TheHopkinThomasProject/FamilyTies/BiographicalData/ps47/ps47_039.htm",
+      "notes": "Family tradition: Johannes Lichtenwalner, blacksmith, emigrated on ship 'Samuel of London' with wife Barbara + infant son, settling North Whitehall/Fogelsville. Claimed origin 'Kreuth, Brandenburg' is implausible (likely a mis-transcription). Unverified; conflicts with the Kolmberg claim."
+    },
+    {
+      "id": "SRC-forgottenbooks-lichtenwalner",
+      "class": "published",
+      "type": "published family history",
+      "title": "Lichtenwalner family history (Forgotten Books OCR scan)",
+      "url": "https://forgottenbooks.com/es/books/FamilyHistory_10270064",
+      "notes": "Second, CONFLICTING origin claim: immigrant b. 'at or near Kolmberg, Germany, ~1708', settled PA 1733. OCR-error-prone; names no German state. Neither Lichtenwalner origin verified against a church register."
+    },
+    {
+      "id": "SRC-geneanet-fegely",
+      "class": "derivative",
+      "type": "surname-origin index",
+      "title": "Geneanet — surname Fegely/Fegley (origin note)",
+      "url": "https://en.geneanet.org/surnames/Fegely",
+      "notes": "Fegely = Americanized German/Swiss-German 'Vögele' (bird-catcher), related to Vögler. Points to a Swiss/SW-German, not Bavarian, origin. No village documented."
+    },
+    {
+      "id": "SRC-mobley-elijah-84ind",
+      "class": "derivative",
+      "type": "soldiers' register",
+      "title": "Directory and Soldiers' Register of Wayne County, Indiana, 1865 — Elijah Mobley",
+      "url": "https://ldsgenealogy.com/IN/books/Directory-and-soldiers-register-of-Wayne-County-Indiana-1865-part-54.htm",
+      "notes": "'Mobley, Elijah enlisted in Co I, 84th Reg[iment] physical disability' — an Elijah Mobley in the 84th Indiana Infantry. Relation to the Bartholomew Co. Mobleys (Jacob/Jesse) not established."
     }
   ]
 }
