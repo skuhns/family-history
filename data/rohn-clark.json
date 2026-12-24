@@ -326,6 +326,15 @@
       "url": "https://www.findagrave.com/memorial/233474246",
       "rights": "public web",
       "notes": "Verified via logged-in browser from the Bova/Pagoria family cluster (Margaret #263486350)."
+    },
+    {
+      "id": "SRC-fg-nick-stanfa",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Nicholas 'Nick' Stanfa — Find A Grave #199207704 (Assumption Catholic Cemetery, Cook Co., IL)",
+      "url": "https://www.findagrave.com/memorial/199207704",
+      "rights": "public web",
+      "notes": "b.1907, d.1969 (no day/month on FG; family tree gives 1906-08-19 — minor conflict). Buried with the Caccamo immigrant community at Assumption. NO relatives family-linked -> parents still unknown; endogamy with Filippa (Stanfa) Bova's line stays open (chase Nicasio Stanfa b.1870 in the Caccamo registers)."
     }
   ],
   "persons": [
@@ -494,7 +503,8 @@
       "sourceRefs": [
         "SRC-fs-caccamo-civil",
         "SRC-assumption-cem",
-        "SRC-stanfa-joseph-obit"
+        "SRC-stanfa-joseph-obit",
+        "SRC-fg-nick-stanfa"
       ]
     },
     {
