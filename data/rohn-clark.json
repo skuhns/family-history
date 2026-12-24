@@ -335,6 +335,60 @@
       "url": "https://www.findagrave.com/memorial/199207704",
       "rights": "public web",
       "notes": "b.1907, d.1969 (no day/month on FG; family tree gives 1906-08-19 — minor conflict). Buried with the Caccamo immigrant community at Assumption. NO relatives family-linked -> parents still unknown; endogamy with Filippa (Stanfa) Bova's line stays open (chase Nicasio Stanfa b.1870 in the Caccamo registers)."
+    },
+    {
+      "id": "SRC-caccamo-nati-1873",
+      "type": "civil registration (Antenati scan)",
+      "class": "primary",
+      "title": "Caccamo Nati 1873, Registro 55 — Pietro Pagoria's birth act (Antenati, free scans)",
+      "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076152",
+      "rights": "public record (free)",
+      "notes": "Archivio di Stato di Palermo / Comune di Caccamo. Contains Pietro (Peter) Pagoria's atto di nascita (b.2 Jul 1873). Antenati has NO name index for Palermo — read the volume's in-register alphabetical index for the atto number. Italian handwriting."
+    },
+    {
+      "id": "SRC-caccamo-nati-1888",
+      "type": "civil registration (Antenati scan)",
+      "class": "primary",
+      "title": "Caccamo Nati 1888, Registro 70 — Margherita Bova's birth act (Antenati, free scans)",
+      "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081120",
+      "rights": "public record (free)",
+      "notes": "Contains Margherita (Margaret) Bova's atto di nascita (b.~1 Sep 1888); the act names her parents Ignazio Bova & Filippa Stanfa and often the maternal grandparents — the first step of the endogamy test. Handwritten."
+    },
+    {
+      "id": "SRC-caccamo-matr-1909",
+      "type": "civil registration (Antenati scan)",
+      "class": "primary",
+      "title": "Caccamo Matrimoni 1909, Registro 91 — Pagoria–Bova marriage act (Antenati, free scans)",
+      "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081219",
+      "rights": "public record (free)",
+      "notes": "Pietro Pagoria × Margherita Bova marriage (29 Apr 1909). The act + its 'Nati-Matrimoni allegati' (processetti) for 1909 give birth-extract copies naming ALL FOUR parents, incl. Filippa Stanfa's father — the key to the Stanfa-Stanfa endogamy question. Handwritten."
+    },
+    {
+      "id": "SRC-caccamo-indici",
+      "type": "civil registration (Antenati, decennial name indexes)",
+      "class": "primary",
+      "title": "Caccamo decennial indexes (indici decennali) — Nati Reg 1–4, Matrimoni Reg 1–2 (Antenati)",
+      "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081314",
+      "rights": "public record (free)",
+      "notes": "Alphabetical decennial birth/marriage indexes for Caccamo — use to recover atto numbers for Pietro (1873) & Margherita (1888) and to locate Stanfa births (incl. Filippa ~1855–1868 and Nick Stanfa's father). Decade labels not shown online; open each to confirm coverage."
+    },
+    {
+      "id": "SRC-caccamo-series",
+      "type": "civil registration (Antenati catalog)",
+      "class": "primary",
+      "title": "Caccamo stato civile series on Antenati — Archivio di Stato di Palermo (713 registers, free)",
+      "url": "https://antenati.cultura.gov.it/search-registry/?archivio=227&s_facet_query=localita_fondo_s%3ACaccamo",
+      "rights": "public record (free)",
+      "notes": "Full Caccamo civil registration: Nati (149), Matrimoni (179), Morti (179) + decennial indexes, 1820s–1910, free digitized scans. The master finding aid for the whole Pagoria/Bova/Stanfa Sicilian branch."
+    },
+    {
+      "id": "SRC-stanfa-forum-caccamo",
+      "type": "forum transcription (unverified)",
+      "class": "derivative",
+      "title": "italiangenealogy.com — Caccamo Stanfa family thread (forum transcription of FamilySearch images)",
+      "url": "https://www.italiangenealogy.com/forum/topic?p=183209",
+      "rights": "forum",
+      "notes": "UNVERIFIED forum transcription: a Caccamo Stanfa line Giuseppe Stanfa → Ciro Stanfa (d.1887) → Maria Teresa Stanfa (d.1881, m. Filippo Saso), with Francesca Nuzzo. Candidate common ancestors to TEST Filippa (Stanfa) Bova and Nick Stanfa against. Reader flagged uncertain readings; confirm from the actual Caccamo Morti scans."
     }
   ],
   "persons": [
@@ -504,7 +558,10 @@
         "SRC-fs-caccamo-civil",
         "SRC-assumption-cem",
         "SRC-stanfa-joseph-obit",
-        "SRC-fg-nick-stanfa"
+        "SRC-fg-nick-stanfa",
+        "SRC-caccamo-series",
+        "SRC-caccamo-indici",
+        "SRC-stanfa-forum-caccamo"
       ]
     },
     {
@@ -1019,7 +1076,11 @@
         "SRC-pagorias-oldtimers",
         "SRC-pagorias-home",
         "SRC-fs-caccamo-civil",
-        "SRC-fg-peter-pagoria"
+        "SRC-fg-peter-pagoria",
+        "SRC-caccamo-nati-1873",
+        "SRC-caccamo-matr-1909",
+        "SRC-caccamo-indici",
+        "SRC-caccamo-series"
       ]
     },
     {
@@ -1040,7 +1101,10 @@
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
         "SRC-assumption-cem",
-        "SRC-fg-margaret-bova-pagoria"
+        "SRC-fg-margaret-bova-pagoria",
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-matr-1909",
+        "SRC-caccamo-indici"
       ]
     },
     {
@@ -1060,7 +1124,9 @@
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
-        "SRC-fg-ignazio-bova"
+        "SRC-fg-ignazio-bova",
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-series"
       ]
     },
     {
@@ -1080,7 +1146,11 @@
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
-        "SRC-fg-filippa-stanfa-bova"
+        "SRC-fg-filippa-stanfa-bova",
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-matr-1909",
+        "SRC-caccamo-indici",
+        "SRC-stanfa-forum-caccamo"
       ]
     },
     {
@@ -1342,12 +1412,13 @@
       "name": "Giovanni Pagoria",
       "sex": "M",
       "birth": {
-        "date": "1824",
+        "date": "1824-03-28",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
-        "SRC-fs-caccamo-civil"
+        "SRC-fs-caccamo-civil",
+        "SRC-caccamo-series"
       ],
       "notes": "Father of Pietro Pagoria, per the-pagorias.com (compiled from Caccamo civil/LDS records). Birth-year approximate; confirm via Caccamo stato civile."
     },
@@ -1510,6 +1581,32 @@
         "SRC-fg-george-kloppenburg"
       ],
       "notes": "Find A Grave #47786071, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster."
+    },
+    {
+      "id": "filippo-pagoria",
+      "name": "Filippo Pagoria",
+      "sex": "M",
+      "birth": {
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-caccamo-series"
+      ],
+      "notes": "Father of Giovanni Pagoria (b.1824), per the-pagorias.com. Confirm in the Caccamo registers."
+    },
+    {
+      "id": "giuseppa-sireci",
+      "name": "Giuseppa (Sireci) Pagoria",
+      "sex": "F",
+      "birth": {
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers",
+        "SRC-caccamo-series"
+      ],
+      "notes": "Mother of Giovanni Pagoria (b.1824), per the-pagorias.com. Maiden name Sireci."
     }
   ],
   "relationships": [
@@ -2546,6 +2643,29 @@
       "sourceRefs": [
         "SRC-fg-george-kloppenburg"
       ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "filippo-pagoria",
+      "child": "giovanni-pagoria",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "giuseppa-sireci",
+      "child": "giovanni-pagoria",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-pagorias-oldtimers"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "filippo-pagoria",
+      "b": "giuseppa-sireci"
     }
   ]
 }

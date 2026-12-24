@@ -7,13 +7,13 @@ Read alongside: **[CHANGELOG.md](CHANGELOG.md)** (every change), **[DISCOVERY-BA
 ## What a human can now do
 Open the board, click any person → the panel lists each source with a **class badge** (PRIMARY / published / derivative / oral·secondary) and a **view source ↗** link (the actual page, opens even where bots are blocked) plus a **saved copy ↟** when a local file exists. Word-of-mouth is labelled *secondary*.
 
-## Coverage
-| | persons sourced | parent-child links sourced | catalog (primary / published / derivative / oral) |
+## Coverage (after the deep discovery round)
+| | persons | persons sourced | catalog sources (primary) |
 |---|---|---|---|
-| Kuhns/Mobley (`tree.json`) | 232/232 | 351/351 | 2 / 4 / 13 / 1 |
-| Rohn/Clark (`rohn-clark.json`) | 22/92 | 5/114 | 5 / 2 / 9 / 0 |
+| Kuhns/Mobley (`tree.json`) | 234 | 234/234 | 45 (incl. census + church-record primaries) |
+| Rohn/Clark (`rohn-clark.json`) | 102 | 35/102 | 43 (11 primary: MO death certs + Antenati Caccamo scans) |
 
-Rohn-side is spine-complete; the remaining ~70 unsourced are living (skipped for privacy) or collateral needing the browser pass. Kuhns/Mobley is fully referenced; the work there is *upgrading* derivative→primary.
+**336 people total.** Kuhns/Mobley fully referenced and now carrying real primaries (census, death certs); Rohn-side spine + the Kloppenburg/Roettger/Pagoria generations grave-sourced, the rest living (privacy) or collateral.
 
 ## Headline findings
 - **Integrity fix (Kuhns):** Shaub's *Kuhns Genealogy* (1910), on disk, documents a **different family** (Bernard Kuntz → Black) — annotated do-not-cite. The **John Phillip Kuntz → Jonathan Kuhns** parentage is **undocumented** (downgraded to `weak`); the "immigrant John Jacob Kuntz 1692" is unsupported. The spine **Jonathan → Elias → Orwin → Peter F.** is solidly published and now cited to Montgomery (1909) + Jordan Lutheran cemetery index. A duplicate "Milton Orwin Kuhns" node was merged.

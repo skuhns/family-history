@@ -36,5 +36,30 @@ Drove the Missouri State Archives death-certificate portal (free government imag
 
 **New ancestors added from these primaries** (evidence: likely): William Korting; Herman Derhake; Elizabeth (Hollander) Derhake. Death dates for Henry, Helen & John Sr. set from the certificates. (Direct PDF download is bot-blocked, so the citation is the stable image URL — clickable in a human browser.)
 
+## 2026-12-23 — Deep discovery round (5 agents + browser harvest)
+
+### Church & published records (Kuhns/Kuntz) — read in full
+- **John T. Humphrey, *PA Births, Lehigh County 1734–1800*** (transcribed baptisms, Jordan Lutheran incl.): records **NO Jonathan Kuhns** — documentary evidence *against* the Kuntz parentage. Shows a Philip Kuhns m. Cath. (Steininger) with son Daniel 1791, and a Johann Philip Kunz & Catharina (children 1789, 1800).
+- **Roberts, *History of Lehigh County* (1914) vol II "Kuntz Family" pp.759–761**: the immigrant "John Jacob Kuntz b.1692 Niederbronn, *Charming Nancy* 1738" is the **Bernhard/Cherryville line — a different family** (the source of the old misattributed claim). "Fetterman Family" sketch independently confirms Jonathan + Judith Kuhns & daughter Julia Ann (1823). Shaull genealogy = same Cherryville line, ruled out.
+- Next primary: original Jordan Lutheran register 1776–1814 (FS cat. 293199) / Jordan Reformed baptisms (GenPA item 8308).
+
+### Census (free USGenWeb transcriptions)
+John Lewis Mobley, 1840 Clifty Twp, Bartholomew Co.; Milton Bottorff household, 1850 Charlestown Twp, Clark Co. (age 23, cooper); Kuntz households 1820 Macungie + 1810 Lehigh Twp, Northampton (→ township correction).
+
+### Graves harvested via logged-in browser (Find A Grave)
+- **Roettger/Kloppenburg cluster**: Helen Korting married twice (Gerhard Roettger d.1911, then Henry Kloppenburg) — added Loretta's 3 Roettger half-siblings + 4 Kloppenburg full siblings (+8 people).
+- **Kuhns**: Jonathan's grave (dates sourced) + all 10 children + Kuntz + Judith, each with memorial + dates.
+- **Mobley**: Jesse Ralph Mobley cluster → resolved county (Bartholomew) & Jacob's year (1865); added graves for John Lewis, Ruth, Elnora, Jacob; Jesse×Elnora marriage.
+- **Sicilian**: Pagoria/Bova/Stanfa graves (Assumption Cem.) — Margaret's birth date resolved (30 Aug 1888); Filippa Stanfa Bova's stone names 8 siblings incl. **Nicasio Stanfa (b.1870)** — endogamy lead. Nick Stanfa #199207704 (1907–1969).
+- **Clark**: Charles (#35632169) & Lillian Guinnane (#35632124) graves confirmed.
+
+### Original-country archives (free scans/registers, cited for a human to read)
+- **Antenati (Portale Antenati, free)**: exact Caccamo civil-register galleries — Nati 1873 Reg 55 (Pietro Pagoria), Nati 1888 Reg 70 (Margherita Bova), Matrimoni 1909 Reg 91 (Pagoria–Bova) + decennial indexes. New ancestors Filippo Pagoria + Giuseppa Sireci (Giovanni's parents). A candidate Caccamo Stanfa line (Giuseppe→Ciro→Maria Teresa) recorded as an unverified endogamy lead.
+- **Ireland**: Guinnane surname → Rahona East, Carrigaholt parish, Co. Clare; free NLI Catholic parish registers (microfilm 02485).
+- **Bohemia**: Gustav Rohn's Reichenberg registers at SOA Litoměřice (FS Liberec-Ruprechtice cat. 1989014).
+- **Maryland**: John Mobley will (d.1795, Frederick Co. Will Book GM-3, m. Chloe Crouch, son of Thomas Mobberley Sr.) — added above Mordecai.
+
+Tree now **336 people**. Resolved flags: Jonathan dates, Jesse county, Jacob year, Margaret birth date. Bottorff "Sgt" stays unverified (no service record found anywhere reachable).
+
 ### Method note / limitation found
 Web-research agents **cannot** open FindAGrave, legacy.com, or paywalled Ancestry (HTTP 403 to bots; not in search index). They succeed on compiled-genealogy sites (the-pagorias.com), archive.org books, FamilySearch catalogs, and free government portals. **Primary-record capture (census images, Missouri/Caccamo civil records, wills, deeds) and FindAGrave verification require the serial logged-in Chrome pass** — queued as Phase 3.
