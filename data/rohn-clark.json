@@ -163,7 +163,7 @@
       "title": "Henry Kloppenburg — Find A Grave memorial #47786074 (Sacred Heart Cemetery, Florissant, MO)",
       "url": "https://www.findagrave.com/memorial/47786074",
       "rights": "public web",
-      "notes": "Verified via logged-in browser from the Korting/Roettger/Kloppenburg family cluster (hub memorials #47786073 & #47786101). Family-linked with dates."
+      "notes": "Verified via logged-in browser from the Korting/Roettger/Kloppenburg family cluster (hub memorials #47786073 & #47786101). Family-linked with dates. Bio: b.7 May 1865 Germany; father Henry Kloppenburg (b. Germany), mother Catherine Timme (b. Germany)."
     },
     {
       "id": "SRC-fg-loretta-derhake",
@@ -1354,10 +1354,12 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1865"
+        "date": "1865-05-07",
+        "place": "Germany"
       },
       "death": {
-        "date": "1934"
+        "date": "1934-10-01",
+        "place": "Missouri, USA"
       },
       "notes": "Kathleen (Derhake) Clark's maternal grandfather (father of Loretta). Husband of Helen 'Lena' Korting. Source: Find A Grave memorial 47786074 (parent link on Loretta's memorial 176937012); confirmed deceased by Loretta's 2017 obituary ('late Henry and Helen Kloppenburg'). Grave photo: graves/henry-kloppenburg-1.jpg.",
       "media": [
@@ -1607,6 +1609,30 @@
         "SRC-caccamo-series"
       ],
       "notes": "Mother of Giovanni Pagoria (b.1824), per the-pagorias.com. Maiden name Sireci."
+    },
+    {
+      "id": "henry-kloppenburg-sr",
+      "name": "Henry Kloppenburg Sr.",
+      "sex": "M",
+      "birth": {
+        "place": "Germany"
+      },
+      "sourceRefs": [
+        "SRC-fg-henry-kloppenburg"
+      ],
+      "notes": "Father of Henry Kloppenburg (b.1865), born in Germany, per his son's Find A Grave memorial (#47786074). German village not yet identified — Matricula-Online lead (Kloppenburg/Cloppenburg, Oldenburg region)."
+    },
+    {
+      "id": "catherine-timme-kloppenburg",
+      "name": "Catherine (Timme) Kloppenburg",
+      "sex": "F",
+      "birth": {
+        "place": "Germany"
+      },
+      "sourceRefs": [
+        "SRC-fg-henry-kloppenburg"
+      ],
+      "notes": "Mother of Henry Kloppenburg (b.1865), born in Germany, per his Find A Grave memorial. Maiden name Timme (an Oldenburg/Münsterland name)."
     }
   ],
   "relationships": [
@@ -2666,6 +2692,29 @@
       "type": "spouse",
       "a": "filippo-pagoria",
       "b": "giuseppa-sireci"
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-kloppenburg-sr",
+      "child": "henry-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-henry-kloppenburg"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catherine-timme-kloppenburg",
+      "child": "henry-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fg-henry-kloppenburg"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "henry-kloppenburg-sr",
+      "b": "catherine-timme-kloppenburg"
     }
   ]
 }
