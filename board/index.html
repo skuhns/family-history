@@ -100,8 +100,8 @@
 <body>
 <div id="hud">
   <h1>Kuhns &amp; Rohn — family tree</h1>
-  <p>Sam (Kuhns/Mobley) is upper-left; Madeline (Rohn/Clark) lower-left, tied by the dashed engagement line. Each column is a generation further back. Drag to pan, scroll to zoom. Framed records are the actual sources — zoom in to read them.</p>
-  <input id="search" placeholder="Search a name…"><button id="relbtn">+ show relatives</button><button id="rohnbtn">– hide Madeline's side</button>
+  <p>Every relative is a node, placed by generation — your generation at the centre, ancestors to the right, descendants to the left. Sam (Kuhns/Mobley) and Madeline (Rohn/Clark) are tied by the dashed engagement line. Opens centred on Sam; drag to pan, scroll or − to zoom out to the whole tree. Framed records are the actual sources — zoom in to read them.</p>
+  <input id="search" placeholder="Search a name…"><button id="rohnbtn">– hide Madeline's side</button>
 </div>
 <div id="zoom"><button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button></div>
 <div id="legend">
@@ -137,7 +137,7 @@ const P={
   "judith-lichtenwalner":{name:"Judith Lichtenwalner",sex:"F",birth:"1801-04-02",death:"1876-01-25",place:"Fogelsville, Lehigh County, Pennsylvania, USA \u2192 Orefield, Lehigh County, Pennsylvania, USA",media:[{"type": "grave", "file": "../sources/kuhns-paternal/graves/judith-lichtenwalner-1.jpg"}, {"type": "grave", "file": "../sources/kuhns-paternal/graves/judith-lichtenwalner-2.jpg"}],notes:"Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card)."},
   "john-phillip-kuntz":{name:"John Phillip Kuntz",sex:"M",birth:"1762",death:"1832",notes:"Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran \u2014 so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA)."},
   "maria-steininger":{name:"Maria C. Steininger",sex:"F",birth:"1765?",death:"1836?",notes:"Claimed wife of Philip Kuntz \u2014 UNSUPPORTED and contradicted: the cemetery names Philip's wife as 'Eva' (1788\u20131854). Retained only as an unverified tree claim."},
-  "ramona-mobley":{name:"Ramona (Mobley) Kuhns",sex:"F",living:"y",notes:"Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley."},
+  "ramona-mobley":{name:"Ramona (Mobley) Kuhns",sex:"F",living:"y",media:[{"type": "photo", "file": "../sources/kuhns-paternal/facebook/ramona-mobley-1.jpg"}],notes:"Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley. Face confirmed by Sam (2026-12-23) in the 2019 Purdue graduation photo and 2015 family-group photo (sources/kuhns-paternal/facebook/)."},
   "ramon-mobley":{name:"Ramon L. \"Ray\" Mobley",sex:"M",birth:"1928-12-15",death:"2005-09-02",place:"Southport (Indianapolis), Indiana \u2192 Indianapolis, Indiana",media:[{"type": "grave", "file": "../sources/mobley-maternal/graves/ramon-mobley-1.jpg"}, {"type": "grave", "file": "../sources/mobley-maternal/graves/ramon-mobley-2.jpg"}, {"type": "grave", "file": "../sources/mobley-maternal/graves/ramon-mobley-3.jpg"}],notes:"Sam's maternal grandfather. Army veteran; Southport HS 1946; Ball State; real-estate appraiser (Mobley Appraisals). Southport Presbyterian. Entombed Crown Hill Cemetery."},
   "martha-osborn":{name:"Martha (Osborn) Mobley",sex:"F",birth:"1932",death:"2011",place:"Indianapolis, Marion Co., IN",media:[{"type": "grave", "file": "../sources/mobley-maternal/graves/martha-osborn-1.jpg"}, {"type": "census", "file": "../sources/mobley-maternal/census/martha-osborn-2.png"}],notes:"Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified. Known as \"Omi.\" Master's in community mental health (~age 40); 20+ yrs at Midtown Mental Health; lifelong member Southport Presbyterian Church. Lost her mother young. (Indianapolis Star obituary, 26 Jun 2011.)"},
   "irvin-mobley":{name:"Irvin Eugene Mobley",sex:"M",birth:"1898",death:"1976",place:"Indiana \u2192 Indianapolis, Marion County, Indiana, USA",media:[{"type": "grave", "file": "../sources/mobley-maternal/graves/irvin-mobley-1.jpg"}],notes:"Ramon's father. Southport/Indianapolis. Find A Grave #140747201."},
@@ -930,32 +930,41 @@ const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 const ALLSRC=Object.assign({},SRC,DSRC);
 
-/* ---------- left-to-right pedigree layout (tidy tree) ---------- */
+/* ---------- full family-tree layout: EVERY person is a first-class node ---------- */
 const parents={}, childEv={}, childrenOf={};
 LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);(childrenOf[p]=childrenOf[p]||[]).push(c);childEv[p]=e;});
+const spouseOf={};
+SPOUSES.forEach(([a,b])=>{(spouseOf[a]=spouseOf[a]||[]).push(b);(spouseOf[b]=spouseOf[b]||[]).push(a);});
+const adj=id=>[...(parents[id]||[]),...(childrenOf[id]||[]),...(spouseOf[id]||[])];
 const ROOTS=["sam-kuhns"].concat(P["madeline-rohn"]?["madeline-rohn"]:[]);
-const gen={}; const genwalk=(id,d)=>{gen[id]=d;(parents[id]||[]).forEach(p=>genwalk(p,d+1));};
-ROOTS.forEach(r=>genwalk(r,0));
-const isAnc=id=>id in gen;
-const COLW=300, ROWH=90, NODEW=168;
-const X={}, Y={}; let yc=0;
-function layout(id){ X[id]=gen[id]*COLW;
-  const kids=(parents[id]||[]).slice().sort((A,B)=>(P[A].sex==="M"?0:1)-(P[B].sex==="M"?0:1)); // father on top
-  if(!kids.length){ Y[id]=yc*ROWH; yc++; return; }
-  kids.forEach(layout);
-  Y[id]=(Y[kids[0]]+Y[kids[kids.length-1]])/2;
-}
-layout("sam-kuhns");
-if(P["madeline-rohn"]){ yc+=3; layout("madeline-rohn"); } // Madeline's pedigree stacks below Sam's
+const COLW=300, ROWH=66, NODEW=168;
 
-/* collateral relatives (siblings, cousins) stack just below their ancestor sibling, same column */
-const coll={}, collOf={};
-Object.keys(P).forEach(id=>{ if(isAnc(id)) return;
-  const par=(parents[id]||[]).find(isAnc); if(par===undefined) return;
-  const sib=(childrenOf[par]||[]).find(isAnc);
-  const anchor=(sib!==undefined)?sib:par;
-  (collOf[anchor]=collOf[anchor]||[]).push(id); coll[id]=true; });
-Object.keys(collOf).forEach(a=>collOf[a].forEach((id,i)=>{X[id]=X[a];Y[id]=Y[a]+(i+1)*ROWH*0.6;}));
+/* column = generation from the root: parent +1 (ancestors → right), child −1 (descendants → left),
+   spouse same. BFS from each root fills the whole connected family. */
+const gen={};
+ROOTS.forEach(root=>{ if(gen[root]!==undefined) return; gen[root]=0; const q=[root];
+  while(q.length){ const id=q.shift();
+    (parents[id]||[]).forEach(p=>{if(gen[p]===undefined){gen[p]=gen[id]+1;q.push(p);}});
+    (childrenOf[id]||[]).forEach(c=>{if(gen[c]===undefined){gen[c]=gen[id]-1;q.push(c);}});
+    (spouseOf[id]||[]).forEach(s=>{if(gen[s]===undefined){gen[s]=gen[id];q.push(s);}});
+  }});
+const isAnc=id=>id in gen, coll={}; // coll kept empty: no hidden sub-items any more
+
+/* tidy layout: spanning tree (BFS) over the whole family graph, then Reingold–Tilford rows */
+const X={}, Y={}; let row=0;
+function buildAndPlace(root, seen){
+  const kidsOf={}; const q=[root]; seen.add(root);
+  while(q.length){ const id=q.shift();
+    adj(id).forEach(n=>{ if(!seen.has(n)){ seen.add(n); (kidsOf[id]=kidsOf[id]||[]).push(n); q.push(n); } }); }
+  Object.values(kidsOf).forEach(a=>a.sort((A,B)=>(gen[B]-gen[A])||(P[A].sex==="M"?-1:1))); // ancestors above, fathers first
+  (function place(id){ X[id]=gen[id]*COLW; Y[id]=row*ROWH; row++; // compact pre-order: every node its own row, families contiguous
+    (kidsOf[id]||[]).forEach(place);
+  })(root);
+}
+const _seen=new Set();
+buildAndPlace("sam-kuhns", _seen);
+if(P["madeline-rohn"] && !_seen.has("madeline-rohn")){ row+=3; buildAndPlace("madeline-rohn", _seen); }
+row+=3; Object.keys(P).forEach(id=>{ if(Y[id]===undefined){ if(gen[id]===undefined)gen[id]=0; X[id]=gen[id]*COLW; Y[id]=row*ROWH; row++; }}); // safety: never drop a person
 const xy=id=>[X[id],Y[id]];
 
 /* source tiles nest in the "bracket" gap to the right of their anchor */
@@ -968,7 +977,7 @@ Object.keys(gen).forEach(id=>{acc(X[id],Y[id],NODEW/2+20,55);aMinY=Math.min(aMin
   if(!ROHN.has(id)){saMinY=Math.min(saMinY,Y[id]);saMaxY=Math.max(saMaxY,Y[id]);}});
 Object.keys(coll).forEach(id=>acc(X[id],Y[id],NODEW/2+20,55));
 Object.keys(tiles).forEach(k=>acc(tiles[k][0],tiles[k][1],100,110));
-const maxGen=Math.max(...Object.values(gen));
+const maxGen=Math.max(...Object.values(gen)), minGen=Math.min(...Object.values(gen));
 const OX=-minX+40, OY=-minY+70, W=maxX-minX+80, H=maxY-minY+110;
 const AITOP=(aMinY+OY)-70, AIH=(aMaxY-aMinY)+150; // full ancestor band (both sides)
 const SAITOP=(saMinY+OY)-70, SAIH=(saMaxY-saMinY)+150; // Sam-only band, when Madeline's side is hidden
@@ -976,7 +985,9 @@ const SAITOP=(saMinY+OY)-70, SAIH=(saMaxY-saMinY)+150; // Sam-only band, when Ma
 /* ---------- render ---------- */
 const world=document.getElementById("world"), svg=document.getElementById("links");
 svg.setAttribute("width",W);svg.setAttribute("height",H);
-const GENLAB=["You","Parents","Grandparents","Great-grandparents","2× great","3× great","4× great","5× great"];
+const GENUP=["Parents","Grandparents","Great-grandparents","2× great-grandp.","3× great-grandp.","4× great-grandp.","5× great-grandp.","6× great-grandp."];
+const GENDN=["Children","Grandchildren","Great-grandchildren"];
+const genLabel=g=>g===0?"Your generation":(g>0?(GENUP[g-1]||(g-1)+"× great-grandp."):(GENDN[-g-1]||(-g)+" down"));
 let s="";
 // orthogonal elbow connectors from each child out to each parent
 LINKS.forEach(([p,c,e])=>{if(X[c]===undefined||X[p]===undefined)return;const cx=X[c]+NODEW/2+OX, cy=Y[c]+OY, px=X[p]-NODEW/2+OX, py=Y[p]+OY; const mx=(cx+px)/2;
@@ -991,13 +1002,13 @@ Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor;const ax=X[a]+NODEW/2+OX, ay=
 svg.innerHTML=s;
 // column headers, just above the people
 const pminY=Math.min(...Object.keys(P).map(id=>Y[id]));
-for(let g=0;g<=maxGen;g++){const l=document.createElement("div");l.className="colhead";
-  l.style.left=(g*COLW+OX)+"px";l.style.top=(pminY+OY-40)+"px";l.textContent=GENLAB[g]||(g+"× great");world.appendChild(l);}
+for(let g=minGen;g<=maxGen;g++){const l=document.createElement("div");l.className="colhead";
+  l.style.left=(g*COLW+OX)+"px";l.style.top=(pminY+OY-40)+"px";l.textContent=genLabel(g);world.appendChild(l);}
 
 const nodeEls={};
 Object.keys(P).forEach(id=>{if(X[id]===undefined)return;const p=P[id],[x,y]=xy(id);const ev=childEv[id]||"stated";
   const d=document.createElement("div");
-  d.className="node ev-"+ev+(gen[id]===0?" center":"")+(coll[id]?" coll":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"")+(ROHN.has(id)?" rohn":"");
+  d.className="node ev-"+ev+((id==="sam-kuhns"||id==="madeline-rohn")?" center":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"")+(ROHN.has(id)?" rohn":"");
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
   d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dates?`<div class="dt">${dates}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
   d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)"+(coll[id]?" scale(.82)":"");
@@ -1015,10 +1026,11 @@ Object.keys(SRC).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];
 /* ---------- pan & zoom ---------- */
 let tx=0,ty=0,scale=1;const stage=document.getElementById("stage");
 const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
-function fit(){const hid=document.body.classList.contains("hide-rohn");
-  const top=hid?SAITOP:AITOP, h=hid?SAIH:AIH;
-  const sw=innerWidth-380,sh=innerHeight-60;scale=Math.min(sw/W,sh/h,1)*0.95;
-  tx=(innerWidth-380-W*scale)/2+10;ty=(innerHeight-60)/2-(top+h/2)*scale;apply();}
+function fit(){const sc=0.62; scale=sc;    // open at a readable zoom centred on the anchor; zoom out (−) for the whole tree
+  const sx=(X["sam-kuhns"]||0)+OX, sy=(Y["sam-kuhns"]||0)+OY;
+  tx=(innerWidth-380)/2+200-sx*sc;          // anchor a little left of centre, parents to the right
+  ty=innerHeight*0.42-sy*sc;
+  apply();}
 let drag=false,sx,sy;
 stage.addEventListener("mousedown",e=>{drag=true;stage.classList.add("drag");sx=e.clientX-tx;sy=e.clientY-ty;});
 addEventListener("mousemove",e=>{if(drag){tx=e.clientX-sx;ty=e.clientY-sy;apply();}});
@@ -1056,7 +1068,7 @@ function closePanel(){panel.classList.remove("open");Object.values(nodeEls).forE
 
 /* ---------- show-relatives toggle ---------- */
 let relOn=false;const relbtn=document.getElementById("relbtn");
-relbtn.onclick=()=>{relOn=!relOn;relbtn.classList.toggle("on",relOn);
+if(relbtn) relbtn.onclick=()=>{relOn=!relOn;relbtn.classList.toggle("on",relOn);
   relbtn.textContent=relOn?"– hide relatives":"+ show relatives";document.body.classList.toggle("show-coll",relOn);};
 
 /* ---------- hide/show Madeline's (Rohn/Clark) side ---------- */

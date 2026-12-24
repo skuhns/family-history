@@ -436,10 +436,16 @@
       "name": "Ramona (Mobley) Kuhns",
       "sex": "F",
       "living": "likely",
-      "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley.",
+      "notes": "Sam's mother. Named in her father's 2005 obituary as 'Ramona Kuhns of West Lafayette'. Maiden name Mobley. Face confirmed by Sam (2026-12-23) in the 2019 Purdue graduation photo and 2015 family-group photo (sources/kuhns-paternal/facebook/).",
       "sourceRefs": [
         "oral-2026-12-23",
         "SRC-ramon-obit"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "file": "sources/kuhns-paternal/facebook/ramona-mobley-1.jpg"
+        }
       ]
     },
     {
