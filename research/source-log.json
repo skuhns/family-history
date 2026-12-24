@@ -1,0 +1,4858 @@
+{
+ "pages": [
+  {
+   "area": "pa",
+   "site": "USGenWeb Archives",
+   "url": "http://files.usgwarchives.net/pa/lehigh/",
+   "checked_for": "Lehigh church, will, cemetery files",
+   "result": "blocked",
+   "notes": "Connection failed on two tries, as did www.usgwarchives.net Lehigh and Berks pages. Site unreachable, not a refusal."
+  },
+  {
+   "area": "pa",
+   "site": "Genealogy Trails",
+   "url": "https://genealogytrails.com/penn/lehigh/",
+   "checked_for": "Lehigh families",
+   "result": "blocked",
+   "notes": "406"
+  },
+  {
+   "area": "pa",
+   "site": "FamilySearch Wiki",
+   "url": "https://www.familysearch.org/en/wiki/Lehigh_County,_Pennsylvania_Genealogy",
+   "checked_for": "Church register holdings",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "LDS Genealogy",
+   "url": "https://www.ldsgenealogy.com/PA/Lehigh-County.htm",
+   "checked_for": "Lehigh record links",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "LDS Genealogy",
+   "url": "https://ldsgenealogy.com/dir/",
+   "checked_for": "Directory entry point",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "Linkpendium",
+   "url": "https://www.linkpendium.com/lehigh-pa-genealogy/",
+   "checked_for": "Lehigh links",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "pa",
+   "site": "Linkpendium",
+   "url": "https://linkpendium.com/m",
+   "checked_for": "Directory entry point",
+   "result": "nothing",
+   "notes": "404; home page and Pennsylvania page also 404"
+  },
+  {
+   "area": "pa",
+   "site": "German Roots",
+   "url": "https://www.germanroots.com/",
+   "checked_for": "Pennsylvania German sources",
+   "result": "blocked",
+   "notes": "406"
+  },
+  {
+   "area": "pa",
+   "site": "German Roots",
+   "url": "https://www.germanroots.com/naturalization.html",
+   "checked_for": "Naturalization indexes",
+   "result": "blocked",
+   "notes": "406"
+  },
+  {
+   "area": "pa",
+   "site": "AccessGenealogy",
+   "url": "https://accessgenealogy.com/pennsylvania",
+   "checked_for": "Pennsylvania records",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "Online Death Indexes",
+   "url": "https://www.deathindexes.com/pennsylvania/index.html",
+   "checked_for": "Pennsylvania death indexes",
+   "result": "blocked",
+   "notes": "403; home page also 403"
+  },
+  {
+   "area": "pa",
+   "site": "RootsWeb Freepages",
+   "url": "https://freepages.rootsweb.com/~carbdat/genealogy/m&h/25_lwhll.htm",
+   "checked_for": "Lowhill Twp. history (Muthard)",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "RootsWeb",
+   "url": "https://sites.rootsweb.com/~palehigh/",
+   "checked_for": "Lehigh county site",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "pa",
+   "site": "AHGP",
+   "url": "https://ahgp.org/pa/pennsylvania-history-genealogy.html",
+   "checked_for": "Lehigh, Berks, Northampton, Montgomery, Potter pages",
+   "result": "nothing",
+   "notes": "Only Armstrong County matched in the county filter; no page for our counties seen"
+  },
+  {
+   "area": "pa",
+   "site": "Cyndi's List",
+   "url": "https://www.cyndislist.com/us/pa/",
+   "checked_for": "Pennsylvania links",
+   "result": "nothing",
+   "notes": "Top page loaded; links not followed further"
+  },
+  {
+   "area": "pa",
+   "site": "Olive Tree Genealogy",
+   "url": "https://www.olivetreegenealogy.com/usa/Pennsylvania.shtml",
+   "checked_for": "Pennsylvania databases",
+   "result": "nothing",
+   "notes": "Links to Moravian Emmaus marriages 1758-1800 on the old RootsWeb archive; not opened"
+  },
+  {
+   "area": "pa",
+   "site": "Online Military Indexes",
+   "url": "https://www.militaryindexes.com/",
+   "checked_for": "Pennsylvania rolls",
+   "result": "nothing",
+   "notes": "Home page only; no Pennsylvania entry matched"
+  },
+  {
+   "area": "pa",
+   "site": "The Ancestor Hunt",
+   "url": "https://theancestorhunt.com/",
+   "checked_for": "Pennsylvania newspapers",
+   "result": "nothing",
+   "notes": "Home page only"
+  },
+  {
+   "area": "pa",
+   "site": "Wikipedia newspaper archives",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives",
+   "checked_for": "Allentown papers",
+   "result": "hit",
+   "notes": "Lists The Morning Call (1883-, pay) and Lehigh Valley Argus (1900-1922); neither searched"
+  },
+  {
+   "area": "pa",
+   "site": "New Horizons",
+   "url": "https://www.newhorizonsgenealogicalservices.com/",
+   "checked_for": "Pennsylvania links",
+   "result": "nothing",
+   "notes": "Home page only; no match for our counties or the state"
+  },
+  {
+   "area": "pa",
+   "site": "Genealogy Branches",
+   "url": "https://www.genealogybranches.com/",
+   "checked_for": "Pennsylvania links",
+   "result": "nothing",
+   "notes": "Home page only; no match for our counties or the state"
+  },
+  {
+   "area": "pa",
+   "site": "Coogan Research Group",
+   "url": "https://cooganresearchgroup.com/crg/index.htm",
+   "checked_for": "Pennsylvania links",
+   "result": "nothing",
+   "notes": "Home page only; no match for our counties or the state"
+  },
+  {
+   "area": "pa",
+   "site": "OnGenealogy",
+   "url": "https://www.ongenealogy.com/",
+   "checked_for": "Pennsylvania links",
+   "result": "nothing",
+   "notes": "Home page only; no match for our counties or the state"
+  },
+  {
+   "area": "pa",
+   "site": "USGenWeb",
+   "url": "https://usgenweb.org/",
+   "checked_for": "Entry point",
+   "result": "not relevant",
+   "notes": "Loaded; county pages used directly instead"
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/churches.htm",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/names.html",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/resources.htm",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/bios.html",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/historyoflehigh.html",
+   "checked_for": "Our surnames, church registers",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/Churches/SCHLOSSER%27S%20OR%20UNION%20REFORMED%20CHURCH.pdf",
+   "checked_for": "Jonathan Kuhns baptism",
+   "result": "nothing",
+   "notes": "Kuhns and Kuntz present, no Jonathan"
+  },
+  {
+   "area": "pa",
+   "site": "Lehigh PAGenWeb",
+   "url": "https://lehigh.pagenweb.org/Military/CivilWarDraft.pdf",
+   "checked_for": "Wisser, Kuhns, Muthard",
+   "result": "hit",
+   "notes": "Also lists a Simon Kuhns and Muthards"
+  },
+  {
+   "area": "pa",
+   "site": "interment.net",
+   "url": "https://www.interment.net/data/us/pa/lehigh/jordanluth/luth_k.htm",
+   "checked_for": "Kuhns/Kuntz burials",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "GSP Digital Library",
+   "url": "https://diglib.genpa.org/s/library/item/8350",
+   "checked_for": "Jordan Lutheran register",
+   "result": "nothing",
+   "notes": "Catalogue entry only (GSP-000608)"
+  },
+  {
+   "area": "pa",
+   "site": "GSP Digital Library",
+   "url": "https://diglib.genpa.org/s/library/item/8308",
+   "checked_for": "Jordan Reformed register",
+   "result": "nothing",
+   "notes": "Catalogue entry only"
+  },
+  {
+   "area": "pa",
+   "site": "GSP",
+   "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LehighCountyBirths_Jacobi-Meyer_126-185.pdf",
+   "checked_for": "Jonathan's baptism; Kuntz families",
+   "result": "hit",
+   "notes": "GSP describes this set as a member benefit though the file opens publicly; other parts were not fetched. No Jonathan."
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc01robe",
+   "checked_for": "Militia and Civil War rolls, Jordan church",
+   "result": "hit",
+   "notes": "Rolls include '1st, Theobald Kuntz' and 'Dewald Kuntz': name only"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc02robe/page/765",
+   "checked_for": "Kuntz family",
+   "result": "hit",
+   "notes": "pp. 765-768; page 765 checked on image"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc03robe",
+   "checked_for": "Lichtenwalner, Wisser, Wieder, Muthard",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyofluthera00klin",
+   "checked_for": "New Hanover Lutheran: Davidheiser",
+   "result": "hit",
+   "notes": "A second edition, lutheranchurchin20inklin, was also checked"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyofgoshenh00hink/page/352",
+   "checked_for": "Tagert, Mohr",
+   "result": "hit",
+   "notes": "Whole volume searched; no Lydia Tagert, no relevant Mohr"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/perkiomenregionp01dott",
+   "checked_for": "Perkiomen Region vol. 1: Tagert, Mohr, Davidheiser, Muthard",
+   "result": "nothing",
+   "notes": "OCR word search only"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/perkiomenregionp02dott",
+   "checked_for": "Perkiomen Region vol. 2: Tagert, Mohr, Davidheiser, Muthard",
+   "result": "nothing",
+   "notes": "OCR word search only"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/perkiomenregionp03dott",
+   "checked_for": "Perkiomen Region vol. 3: Tagert, Mohr, Davidheiser, Muthard",
+   "result": "nothing",
+   "notes": "OCR word search only"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/biographicalanna01robe",
+   "checked_for": "Montgomery Co. annals: Tagert, Davidheiser",
+   "result": "nothing",
+   "notes": "Davidheiser sketches present; hits not all read, none names Anna or Wisser in the lines seen"
+  },
+  {
+   "area": "pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/cu31924097286300",
+   "checked_for": "Berks annals (Montgomery 1909): Wisser, Davidheiser, Muthart",
+   "result": "nothing",
+   "notes": "OCR word search; Stephen S. Wisser of Kutztown sketch, p. 1458, indexed but not read"
+  },
+  {
+   "area": "pa",
+   "site": "My Genealogy Hound",
+   "url": "https://mygenealogyhound.com/pennsylvania-biographies/pennsylvania-montgomery-county-biographies/ephraim-r-davidheiser-genealogy-montgomery-county-pennsylvania-upper-pottsgrove-township.html",
+   "checked_for": "Henry Davidheiser",
+   "result": "not relevant",
+   "notes": "Different Henrys; none names Anna or Wisser"
+  },
+  {
+   "area": "pa",
+   "site": "My Genealogy Hound",
+   "url": "https://mygenealogyhound.com/pennsylvania-biographies/pennsylvania-montgomery-county-biographies/reuben-r-davidheiser-genealogy-montgomery-county-pennsylvania-pottstown-pa.html",
+   "checked_for": "Henry Davidheiser",
+   "result": "not relevant",
+   "notes": "Different Henrys; none names Anna or Wisser"
+  },
+  {
+   "area": "pa",
+   "site": "My Genealogy Hound",
+   "url": "https://mygenealogyhound.com/pennsylvania-biographies/pennsylvania-montgomery-county-biographies/franklin-b-davidheiser-genealogy-montgomery-county-pennsylvania-pottstown-pa.html",
+   "checked_for": "Henry Davidheiser",
+   "result": "not relevant",
+   "notes": "Different Henrys; none names Anna or Wisser"
+  },
+  {
+   "area": "pa",
+   "site": "My Genealogy Hound",
+   "url": "https://mygenealogyhound.com/pennsylvania-biographies/pennsylvania-montgomery-county-biographies/milton-r-davidheiser-genealogy-montgomery-county-pennsylvania-pottstown-pa.html",
+   "checked_for": "Henry Davidheiser",
+   "result": "not relevant",
+   "notes": "Different Henrys; none names Anna or Wisser"
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/Churches/jordan_church.htm",
+   "checked_for": "1790s baptisms",
+   "result": "nothing",
+   "notes": "1734-44 baptisms and officers only"
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/Churches/lowhill_church.htm",
+   "checked_for": "Muthard",
+   "result": "nothing",
+   "notes": "Church history, no register"
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/Wills/wills.htm",
+   "checked_for": "Index pages for our families",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/Churches/churchesnorthampton.htm",
+   "checked_for": "Index pages for our families",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/cemetery/cemetery.html",
+   "checked_for": "Index pages for our families",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Northampton PAGenWeb",
+   "url": "https://www.northampton.pagenweb.org/Birth%20Records/birth_records.htm",
+   "checked_for": "Index pages for our families",
+   "result": "nothing",
+   "notes": "Index only; lists a Rev.'s baptisms page not opened"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/",
+   "checked_for": "Entry point",
+   "result": "hit",
+   "notes": "Led to the will abstracts"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/",
+   "checked_for": "Will abstract index",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1781-1785.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1786-1790.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1791-1795.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1796-1800.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1801-1805.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1806-1810.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "hit",
+   "notes": "John Weiser, Greenwich"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1811-1815.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "hit",
+   "notes": "Joseph Mudhard and Adam Muthard, Colebrookdale"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1816-1820.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1821-1825.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1781-1785.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1786-1790.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1791-1795.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1796-1800.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1801-1805.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1806-1810.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1811-1815.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1816-1820.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1821-1825.html",
+   "checked_for": "Wisser, Wieser, Davidheiser, Muthard, Esterly",
+   "result": "nothing",
+   "notes": "Surname search only; no Daniel Wisser and nothing tied to our people"
+  },
+  {
+   "area": "pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Wills-EstatesIndex.htm",
+   "checked_for": "Combined index",
+   "result": "nothing",
+   "notes": "Not opened: I requested a .html address by mistake and got a 404; the page links it as .htm"
+  },
+  {
+   "area": "pa",
+   "site": "US-Census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-147-to-183.txt",
+   "checked_for": "Kuntz households 1820",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "US-Census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-112-to-146.txt",
+   "checked_for": "Wisser, Tagert, Mohr, Muthard, Walter, Wagner",
+   "result": "nothing",
+   "notes": "No Wisser or Tagert found"
+  },
+  {
+   "area": "pa",
+   "site": "US-Census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-184-to-221.txt",
+   "checked_for": "Wisser, Tagert, Mohr, Muthard, Walter, Wagner",
+   "result": "nothing",
+   "notes": "No Wisser or Tagert found"
+  },
+  {
+   "area": "pa",
+   "site": "US-Census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/indx-i-q.txt",
+   "checked_for": "Wisser, Tagert, Mohr, Muthard, Walter, Wagner",
+   "result": "nothing",
+   "notes": "No Wisser or Tagert. Muthards in Lowhill, Heidelberg and Weisenburg, no Abraham"
+  },
+  {
+   "area": "pa",
+   "site": "US-Census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/indx-r-z.txt",
+   "checked_for": "Wisser, Tagert, Mohr, Muthard, Walter, Wagner",
+   "result": "nothing",
+   "notes": "No Wisser or Tagert found"
+  },
+  {
+   "area": "pa",
+   "site": "Marvel family site",
+   "url": "https://alan.marvelfamily.net/wp-content/uploads/2024/07/Hannas-Steininger-10-Generations.pdf",
+   "checked_for": "Steininger-Kuntz",
+   "result": "hit",
+   "notes": "Uncited compilation"
+  },
+  {
+   "area": "pa",
+   "site": "PA-Roots",
+   "url": "https://www.pa-roots.com/?p=25612",
+   "checked_for": "George Mohr descendants",
+   "result": "not relevant",
+   "notes": "Berks family, no Lydia or Tagert"
+  },
+  {
+   "area": "pa",
+   "site": "PA-Roots",
+   "url": "https://www.pa-roots.com/?p=25104",
+   "checked_for": "Orwin Kuhns in Montgomery (1909)",
+   "result": "hit",
+   "notes": "Prints 'Orwin E., born Nov. 28, 1865'; already known to the project"
+  },
+  {
+   "area": "pa",
+   "site": "PA-Roots",
+   "url": "https://www.pa-roots.com/westmoreland/ffolder/kuhns.html",
+   "checked_for": "Kuhns",
+   "result": "not relevant",
+   "notes": "Downloaded, not read (Westmoreland Co.)"
+  },
+  {
+   "area": "pa",
+   "site": "Lynn-Heidelberg Historical Society",
+   "url": "https://www.lynnheidelberg.org/_files/ugd/2fdf51_e5ebdd9d2ff04f07be69c164f003ed2b.pdf",
+   "checked_for": "Local families",
+   "result": "not relevant",
+   "notes": ""
+  },
+  {
+   "area": "pa",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Jordan baptisms, Theobald Kuntz, Wisser of Greenwich, Davidheiser, Muthard, Tagert/Mohr",
+   "result": "nothing",
+   "notes": "Search snippets were not used as sources"
+  },
+  {
+   "area": "pa",
+   "site": "Find A Grave photos",
+   "url": "https://www.findagrave.com/memorial/79529399",
+   "checked_for": "Stones, certificates, obituaries",
+   "result": "hit",
+   "notes": "Read from image copies in the repo's sources/kuhns-paternal/graves folder; live pages not reopened. thomas-walter-1.jpg shows Helen May Walter's stone."
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/",
+   "checked_for": "county index",
+   "result": "hit",
+   "notes": "opens via fetch tool; plain curl returned 406 and was not retried with altered headers"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/military.html",
+   "checked_for": "military subpages",
+   "result": "hit",
+   "notes": "links only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/1886-veterans.html",
+   "checked_for": "Mobley, Bottorff, Galbraith, McFall",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/1883-pensioners.htm",
+   "checked_for": "same; Hartsville pensioners",
+   "result": "nothing",
+   "notes": "14 Hartsville pensioners, none ours: Milton was not on the 1883 roll there"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/obits.html",
+   "checked_for": "subpages",
+   "result": "nothing",
+   "notes": "index only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/obituaries.html",
+   "checked_for": "Mobley, Bottorff, Galbraith, McFall, Pumphrey",
+   "result": "nothing",
+   "notes": "104 obituaries"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/marriageindex.html",
+   "checked_for": "subpages",
+   "result": "nothing",
+   "notes": "index only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/marriages2.html",
+   "checked_for": "Bottorff marriages",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/marr_license.html",
+   "checked_for": "all surnames",
+   "result": "not relevant",
+   "notes": "only Evertt Mobley and Lillian F Beyl, Columbus Republican 2 Sept 1909"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/county_records.html",
+   "checked_for": "land, probate",
+   "result": "nothing",
+   "notes": "index only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/county_land_patents.html",
+   "checked_for": "Mobley, McFall, Galbraith patents",
+   "result": "nothing",
+   "notes": "one patent only (Tuttle)"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/willindex.html",
+   "checked_for": "wills",
+   "result": "nothing",
+   "notes": "only 1823-1829 probate online"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/cemeteries.html",
+   "checked_for": "Hartsville",
+   "result": "hit",
+   "notes": "links to Hartsville College Cemetery page"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/bartholomew/cem_hartsville.html",
+   "checked_for": "Mobley, Bottorff graves",
+   "result": "nothing",
+   "notes": "one entry only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/decatur/",
+   "checked_for": "county index",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/decatur/marriages.html",
+   "checked_for": "Galbraith, Osborn, Pumphrey",
+   "result": "not relevant",
+   "notes": "only Lena Galbraith and Herrod Carr, 25 Dec 1914"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/decatur/obits.html",
+   "checked_for": "Galbraith, Mobley, Ricker, Pumphrey",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/",
+   "checked_for": "county index",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/MilitaryIndexClarkCo.IN.html",
+   "checked_for": "military subpages",
+   "result": "hit",
+   "notes": "links only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/ClarkCounty1886VeteransEnumeration.html",
+   "checked_for": "Bottorff",
+   "result": "not relevant",
+   "notes": "only a 'James R. Bottorff' with Jan 15 1881 / Oregon; possible Co. F man"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/marriages-index.htm",
+   "checked_for": "subpages",
+   "result": "hit",
+   "notes": "links only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/marriages1807-1815.html",
+   "checked_for": "John Mobley and Ruth",
+   "result": "nothing",
+   "notes": "some torn entries"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/marriages1815-1820.html",
+   "checked_for": "Mobley, Elder",
+   "result": "hit",
+   "notes": "Stutsman-Mobley 1819"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/marriages1800-1941.html",
+   "checked_for": "Mobley, Elder",
+   "result": "nothing",
+   "notes": "page label says 1800-1841"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/ClarkCoINObituaryIndex.htm",
+   "checked_for": "subpages",
+   "result": "nothing",
+   "notes": "index only"
+  },
+  {
+   "area": "in",
+   "site": "Genealogy Trails",
+   "url": "http://genealogytrails.com/ind/clark/obits_ab.html",
+   "checked_for": "Bottorff",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportindiana04dougrich",
+   "checked_for": "Mobley, Bottorff rosters",
+   "result": "hit",
+   "notes": "pp. 479, 487; other Mobleys (Amos W., Hezekiah, George W., Elias S., Henry P.) not tied to our family"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportindiana05dougrich",
+   "checked_for": "38th Co. F; Mobley",
+   "result": "hit",
+   "notes": "pp. 103, 104, 209 images read"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportindiana06dougrich",
+   "checked_for": "84th Co. I",
+   "result": "hit",
+   "notes": "p. 368 image read"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportindiana07dougrich",
+   "checked_for": "Mobley, Bottorff",
+   "result": "not relevant",
+   "notes": "OCR search; no Jesse or John L."
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportindiana08dougrich",
+   "checked_for": "corrections",
+   "result": "hit",
+   "notes": "p. 70, John L. Mobley; also Elijah of New Garden"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportofadjutant02indi",
+   "checked_for": "officers",
+   "result": "nothing",
+   "notes": "OCR search"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/reportofadjutant03indi",
+   "checked_for": "officers",
+   "result": "nothing",
+   "notes": "a George Bottorff only"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofthirtye00perr",
+   "checked_for": "38th Indiana roster",
+   "result": "hit",
+   "notes": "p. 336"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofthirtyt00mcbr",
+   "checked_for": "33rd Indiana roster",
+   "result": "hit",
+   "notes": "p. 268"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofbarthol01chic",
+   "checked_for": "Mobley, Bottorff, Galbraith, McFall",
+   "result": "hit",
+   "notes": "1888 history"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/im-isl-histories-038",
+   "checked_for": "same",
+   "result": "hit",
+   "notes": "1904 biographical record"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/bartholomewcount00arbu",
+   "checked_for": "Hartsville graves",
+   "result": "nothing",
+   "notes": "Arbuckle cemetery records; no Mobley or Bottorff in OCR"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/bartholomewcount00unse",
+   "checked_for": "1843 tax list, Mobley",
+   "result": "nothing",
+   "notes": "OCR quality uncertain"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/obituariesabstra00jane",
+   "checked_for": "1872-1884 obituary abstracts",
+   "result": "not relevant",
+   "notes": "Mobley marriages of Prof. Mobley's and J. H. Mobley's daughters; poor OCR"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/genealogicalbiog00lewi_0",
+   "checked_for": "Galbraith, Pumphrey, Osborn",
+   "result": "nothing",
+   "notes": "Decatur Co."
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofdecatur00hard",
+   "checked_for": "Galbraith, Mobley, Ada, Osborn",
+   "result": "hit",
+   "notes": "1915 history; no James T. and Ada marriage"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/completedirector00bart",
+   "checked_for": "Hartsville residents",
+   "result": "hit",
+   "notes": "1903-04 directory; also 'Galbraith, Thomas; Deca, Rugby 26'"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/bairdshistoryofc00bair",
+   "checked_for": "Milton Bottorff",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/pioneerfamilieso00mcco",
+   "checked_for": "Bottorff",
+   "result": "not relevant",
+   "notes": "general Bottorff origins, no Milton"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/marriagerecordao00burt",
+   "checked_for": "Mobley, Elder, Bottorff",
+   "result": "nothing",
+   "notes": "Clark Co. Record A/B; bad OCR, page-by-page reading needed"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofjudgejo00penc",
+   "checked_for": "Bottorff",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/marriagelicenses0000myer",
+   "checked_for": "Mobley marriages Frederick Co. 1778-1810",
+   "result": "blocked",
+   "notes": "lending copy; only 5 KB of text public"
+  },
+  {
+   "area": "in",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/galbraithfamily00mora",
+   "checked_for": "James T. Galbraith",
+   "result": "nothing",
+   "notes": "no Mobley in text; not read closely"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/bartholomew/1850/",
+   "checked_for": "1850 Mobley household",
+   "result": "nothing",
+   "notes": "only mortality schedule files online"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/bartholomew/1850/mortality.txt",
+   "checked_for": "Mobley, McFall, Galbraith",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/bartholomew/1840/pg0099.txt",
+   "checked_for": "John Mobley household",
+   "result": "hit",
+   "notes": "household of 12, 3 in agriculture; already in project"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/clark/1850/indx-b.txt",
+   "checked_for": "Milton Bottorff",
+   "result": "hit",
+   "notes": "only one Milton"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/clark/1850/pg0127a.txt",
+   "checked_for": "Milton, Jacob, James Bottorff",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb census",
+   "url": "https://www.us-census.org/pub/usgenweb/census/md/1810/index-m4.txt",
+   "checked_for": "Mordecai Mobley 1810",
+   "result": "not relevant",
+   "notes": "'Mobierley, M' and 'Mobley, R' in Frederick Co. are untested leads"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb Archives",
+   "url": "http://files.usgwarchives.net/in/bartholomew/",
+   "checked_for": "county files",
+   "result": "blocked",
+   "notes": "no response, both tools; same for Decatur, Clark, Marion and Frederick MD directories"
+  },
+  {
+   "area": "in",
+   "site": "USGenWeb",
+   "url": "https://usgenweb.org/",
+   "checked_for": "state sites",
+   "result": "not relevant",
+   "notes": "state menu only"
+  },
+  {
+   "area": "in",
+   "site": "Frederick MDGenWeb",
+   "url": "https://usgenwebsites.org/MDFrederick/county/vitals.html",
+   "checked_for": "marriage indexes",
+   "result": "hit",
+   "notes": "points to MSA CM493/CM492 licence indexes 1778-1851"
+  },
+  {
+   "area": "in",
+   "site": "Frederick MDGenWeb",
+   "url": "https://usgenwebsites.org/MDFrederick/county/frederick/churchrecords/all_saints_marriages_1741-1832.pdf",
+   "checked_for": "Mobley, Elder, Davage marriages",
+   "result": "nothing",
+   "notes": "list pages 3-6 (typescript pp. 48-51) read as images"
+  },
+  {
+   "area": "in",
+   "site": "Fairfield Co. Chapter OGS",
+   "url": "https://fairfieldgenealogysociety.org/Members_Only/Families/Mobley/Documents/Mobley%20Family%20Line.pdf",
+   "checked_for": "Mordecai, John Lewis, Ruth",
+   "result": "hit",
+   "notes": "no John Lewis, Ruth Elder or Davage in it"
+  },
+  {
+   "area": "in",
+   "site": "Duffy Papers",
+   "url": "https://sites.rootsweb.com/~theduffypapers/mobley/index.htm",
+   "checked_for": "Mobley",
+   "result": "nothing",
+   "notes": "returned an empty page"
+  },
+  {
+   "area": "in",
+   "site": "WikiTree",
+   "url": "https://www.wikitree.com/wiki/Mobley-1085",
+   "checked_for": "John H. Mobley parents",
+   "result": "blocked",
+   "notes": "empty response"
+  },
+  {
+   "area": "in",
+   "site": "WikiTree",
+   "url": "https://www.wikitree.com/wiki/Osborn-2882",
+   "checked_for": "Osborn link",
+   "result": "blocked",
+   "notes": "empty; search preview shows Merl Lindley Osborn, unrelated"
+  },
+  {
+   "area": "in",
+   "site": "YourRoots",
+   "url": "https://yourroots.com/tree/person/ruth-elder-1796-1883--ydnwgutmllqbn",
+   "checked_for": "Ruth's parents",
+   "result": "blocked",
+   "notes": "403; search preview only"
+  },
+  {
+   "area": "in",
+   "site": "Find A Grave",
+   "url": "https://www.findagrave.com/memorial/8208654/lewis_mobley",
+   "checked_for": "full obituary",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "in",
+   "site": "Indiana Historical Bureau",
+   "url": "https://www.in.gov/history/files/03.1995.1_review_Hartsville_Final.pdf",
+   "checked_for": "college founders",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Hartsville Journal",
+   "url": "https://hsjonline.org/news/2022/jul/26/hartsville-college-a-historical-perspective-part-i",
+   "checked_for": "college founders, Mobley",
+   "result": "hit",
+   "notes": "also says township vote 3 April 1847; no Mobley"
+  },
+  {
+   "area": "in",
+   "site": "MilitaryHistoryOnline",
+   "url": "https://militaryhistoryonline.com/Genealogy/Regiment/Indiana/4/326",
+   "checked_for": "38th Indiana Bottorff",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "MilitaryHistoryOnline",
+   "url": "https://militaryhistoryonline.com/Genealogy/Regiment/Indiana/4/321",
+   "checked_for": "33rd Indiana Mobley",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "ResearchOnline",
+   "url": "https://researchonline.net/incw/unit80.htm",
+   "checked_for": "38th Indiana companies",
+   "result": "blocked",
+   "notes": "no page delivered"
+  },
+  {
+   "area": "in",
+   "site": "Online Military Indexes",
+   "url": "https://www.militaryindexes.com/civilwar/",
+   "checked_for": "Indiana rosters, pensions",
+   "result": "hit",
+   "notes": "points to Indiana Digital Archives muster roll index and paid pension index; not searched"
+  },
+  {
+   "area": "in",
+   "site": "Online Searchable Death Indexes",
+   "url": "https://www.deathindexes.com/indiana/index.html",
+   "checked_for": "county death indexes",
+   "result": "blocked",
+   "notes": "verification screen"
+  },
+  {
+   "area": "in",
+   "site": "LDS Genealogy",
+   "url": "https://ldsgenealogy.com/IN/Bartholomew-County.htm",
+   "checked_for": "county links",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "in",
+   "site": "Linkpendium",
+   "url": "https://linkpendium.com/bartholomew-in-genealogy/",
+   "checked_for": "county links",
+   "result": "nothing",
+   "notes": "404; this URL was my guess, not a listed link"
+  },
+  {
+   "area": "in",
+   "site": "FamilySearch Research Wiki",
+   "url": "https://www.familysearch.org/en/wiki/Bartholomew_County,_Indiana_Genealogy",
+   "checked_for": "county links",
+   "result": "blocked",
+   "notes": "bot check"
+  },
+  {
+   "area": "in",
+   "site": "The Ancestor Hunt",
+   "url": "https://theancestorhunt.com/blog/indiana-online-historical-newspapers-summary/",
+   "checked_for": "newspapers 1895-1926",
+   "result": "hit",
+   "notes": "Columbus Herald 1896-1910 and Hope Republican 1892-1894 on Hoosier State Chronicles; nothing listed for 1926. First 100,000 characters read"
+  },
+  {
+   "area": "in",
+   "site": "Hoosier State Chronicles",
+   "url": "https://newspapers.library.in.gov/?a=q&txq=%22Milton+Bottorff%22",
+   "checked_for": "1926 notice; Lewis Mobley",
+   "result": "blocked",
+   "notes": "403 browser check on two searches"
+  },
+  {
+   "area": "in",
+   "site": "AccessGenealogy",
+   "url": "https://accessgenealogy.com/indiana/bartholomew-county-indiana-cemetery-records.htm",
+   "checked_for": "Hartsville cemetery",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "in",
+   "site": "American History & Genealogy Project",
+   "url": "https://ahgp.org/",
+   "checked_for": "state pages",
+   "result": "not relevant",
+   "notes": "state links only, not followed"
+  },
+  {
+   "area": "in",
+   "site": "Indiana State Library",
+   "url": "https://digital.library.in.gov/Search/Results?lookfor=Mobley+will&type=AllFields",
+   "checked_for": "Mordecai's will",
+   "result": "blocked",
+   "notes": "178-byte response"
+  },
+  {
+   "area": "in",
+   "site": "Filson Historical Society",
+   "url": "https://filsonhistorical.org/wp-content/uploads/researchdocs/pdf/clarkcountyindiana.pdf",
+   "checked_for": "Mobley estate",
+   "result": "nothing",
+   "notes": "no Mobley, Elder or Bottorff in text extracted"
+  },
+  {
+   "area": "in",
+   "site": "BLM GLO Records",
+   "url": "https://glorecords.blm.gov/results/default.aspx?searchCriteria=type=patent|st=IN|cty=005|ln=Mobley|sp=true|sw=true|sadv=false",
+   "checked_for": "Mobley patents, Bartholomew Co.",
+   "result": "nothing",
+   "notes": "page loaded without results in it; not a reliable negative"
+  },
+  {
+   "area": "in",
+   "site": "FromThePage / Indiana Archives",
+   "url": "https://fromthepage.com/indianaarchives/jeffersonville-land-office-receipts",
+   "checked_for": "Mobley land receipts",
+   "result": "nothing",
+   "notes": "searchable by hand; not searched"
+  },
+  {
+   "area": "in",
+   "site": "Clan Galbraith",
+   "url": "https://clangalbraith.org/Genealogy/html/d0000/g0000098.html",
+   "checked_for": "James T. Galbraith",
+   "result": "blocked",
+   "notes": "406/404"
+  },
+  {
+   "area": "in",
+   "site": "Kay's Ancestry",
+   "url": "https://sites.rootsmagic.com/KaysAncestry/individual.php?p=39026",
+   "checked_for": "Elnora McFall",
+   "result": "not relevant",
+   "notes": ""
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Milton Bottorff centenarian 1926",
+   "result": "nothing",
+   "notes": "no notice found"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "James T. Galbraith and Ada; Kemp Galbraith (3 searches)",
+   "result": "nothing",
+   "notes": "maiden name not found"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Merritt S. / Hazel / Stephen B. Osborn (5 searches)",
+   "result": "nothing",
+   "notes": "nothing on this family; no page worth opening"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Mobley-Elder/Davage marriage (3 searches)",
+   "result": "nothing",
+   "notes": "only user trees"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Mordecai Mobley land and will",
+   "result": "nothing",
+   "notes": "caution: a different Mordecai Mobley lived in Springfield IL and Dubuque IA"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Elnora McFall marriage",
+   "result": "nothing",
+   "notes": "user trees only; one spells it McFale"
+  },
+  {
+   "area": "in",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Armstead M. Pumphrey and Thirza Alley",
+   "result": "nothing",
+   "notes": "nothing"
+  },
+  {
+   "area": "rc",
+   "site": "accessgenealogy.com",
+   "url": "https://accessgenealogy.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Home page opens but the Kansas, Pennsylvania and Missouri pages returned 403."
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Links to Marshall Co. KS pages. No county-level links seen for our PA or IL lines."
+  },
+  {
+   "area": "rc",
+   "site": "familyhistoryconnections.org.au",
+   "url": "https://www.familyhistoryconnections.org.au/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Australian society; none of our places."
+  },
+  {
+   "area": "rc",
+   "site": "coraweb.com.au",
+   "url": "https://coraweb.com.au/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Australian link list. Its Clare page only points to other sites."
+  },
+  {
+   "area": "rc",
+   "site": "blacksheepancestors.com",
+   "url": "https://blacksheepancestors.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Prison and asylum indexes; no Farmington State Hospital index for Henry Kloppenburg, who died in St. Francois Co."
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Good link lists for Cook IL and St. Louis MO (/us/mo/counties/st-louis/), and Czech (/czech/)."
+  },
+  {
+   "area": "rc",
+   "site": "familysearch.org",
+   "url": "https://www.familysearch.org/en/wiki/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "Refused automated access. Worth opening in a normal browser for Cook, St. Louis, Marshall KS and Clare."
+  },
+  {
+   "area": "rc",
+   "site": "genealogybranches.com",
+   "url": "https://www.genealogybranches.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Best Cook Co. page: death and marriage indexes, Catholic registers, and Chicago voter registers 1888-1892, which can show naturalization for the Rohns."
+  },
+  {
+   "area": "rc",
+   "site": "genealogytrails.com",
+   "url": "https://genealogytrails.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "HTTP 406 on the home page and on the Marshall KS and Cook IL pages."
+  },
+  {
+   "area": "rc",
+   "site": "genuki.org.uk",
+   "url": "https://www.genuki.org.uk/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "County Clare parish and source guide."
+  },
+  {
+   "area": "rc",
+   "site": "germanroots.com",
+   "url": "https://www.germanroots.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "HTTP 406."
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Free Clare transcriptions; checked for Guinnane and Dwyer without a match."
+  },
+  {
+   "area": "rc",
+   "site": "irish-genealogy-toolkit.com",
+   "url": "https://www.irish-genealogy-toolkit.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "General how-to; no Clare page found."
+  },
+  {
+   "area": "rc",
+   "site": "jewishgen.org",
+   "url": "https://www.jewishgen.org/InfoFiles/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Jewish research guides; our lines are Catholic and Lutheran."
+  },
+  {
+   "area": "rc",
+   "site": "ldsgenealogy.com",
+   "url": "https://ldsgenealogy.com/dir/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "403. Search results show it has pages for Blue Rapids KS, Florissant MO and Flint Hill MO; try in a browser."
+  },
+  {
+   "area": "rc",
+   "site": "linkpendium.com",
+   "url": "https://linkpendium.com/m",
+   "checked_for": "Directory triage for all lines",
+   "result": "nothing",
+   "notes": "404 for this address, the site root and the county pages tried."
+  },
+  {
+   "area": "rc",
+   "site": "newhorizonsgenealogicalservices.com",
+   "url": "https://www.newhorizonsgenealogicalservices.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "New England and New York colonial material."
+  },
+  {
+   "area": "rc",
+   "site": "newspaperfinder.com",
+   "url": "https://newspaperfinder.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Catalogue of newspaper sites; nothing specific to our lines."
+  },
+  {
+   "area": "rc",
+   "site": "ongenealogy.com",
+   "url": "https://www.ongenealogy.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "General link directory; weaker than Cyndi's List."
+  },
+  {
+   "area": "rc",
+   "site": "militaryindexes.com",
+   "url": "https://www.militaryindexes.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Links to WWI draft databases, mostly on login sites."
+  },
+  {
+   "area": "rc",
+   "site": "deathindexes.com",
+   "url": "https://www.deathindexes.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "403 on the home, Missouri and Cook pages. Would serve both; try in a browser."
+  },
+  {
+   "area": "rc",
+   "site": "germanroots.com",
+   "url": "https://www.germanroots.com/naturalization.html",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "HTTP 406."
+  },
+  {
+   "area": "rc",
+   "site": "theancestorhunt.com",
+   "url": "https://theancestorhunt.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Free newspaper links by state; also /naturalization-records.html."
+  },
+  {
+   "area": "rc",
+   "site": "olivetreegenealogy.com",
+   "url": "https://www.olivetreegenealogy.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Pennsylvania links, plus Palatine pages (/pal/index.shtml) for the Lehigh and Berks lines."
+  },
+  {
+   "area": "rc",
+   "site": "theoriginalrecord.com",
+   "url": "https://www.theoriginalrecord.com/",
+   "checked_for": "Directory triage for all lines",
+   "result": "blocked",
+   "notes": "403."
+  },
+  {
+   "area": "rc",
+   "site": "ukbmd.org.uk",
+   "url": "https://www.ukbmd.org.uk/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "UK civil registration; none of our lines."
+  },
+  {
+   "area": "rc",
+   "site": "usgenweb.org",
+   "url": "https://usgenweb.org/",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Most productive directory: its Missouri county sites supplied the Flint Hill church indexes and the Social Security list. Also https://www.ksgenweb.org/KSMarshall/ and https://cook.illinoisgenweb.org/."
+  },
+  {
+   "area": "rc",
+   "site": "cooganresearchgroup.com",
+   "url": "https://cooganresearchgroup.com/crg/index.htm",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Coogan surname only."
+  },
+  {
+   "area": "rc",
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives",
+   "checked_for": "Directory triage for all lines",
+   "result": "hit",
+   "notes": "Finding aid by state; Kansas, Missouri and Pennsylvania sections too."
+  },
+  {
+   "area": "rc",
+   "site": "worldgenweb.org",
+   "url": "https://www.worldgenweb.org/",
+   "checked_for": "Directory triage for all lines",
+   "result": "not relevant",
+   "notes": "Thin country pages; Czech, German and Italian pages are also only links."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52567&tree=Auswanderer",
+   "checked_for": "Evidence for henry-kloppenburg",
+   "result": "hit",
+   "notes": "Born 25 Jun 1865 at Heetberg, parish Markhausen, near Friesoythe (Landkreis Cloppenburg, Oldenburg)."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52565&tree=Auswanderer",
+   "checked_for": "Evidence for henry-kloppenburg-sr",
+   "result": "hit",
+   "notes": "Johann Lucas Heinrich Cloppenburg, born 19 Dec 1824 at Hohefeld, baptised 20 Dec 1824 at Altenoythe."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52566&tree=Auswanderer",
+   "checked_for": "Evidence for catherine-timme-kloppenburg",
+   "result": "hit",
+   "notes": "Married Johann Lucas Heinrich Cloppenburg 14 Feb 1863 at Friesoythe."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93239&tree=Auswanderer",
+   "checked_for": "Evidence for new or collateral person",
+   "result": "hit",
+   "notes": "NEW PERSON, paternal grandfather of Henry (b. 1865): Johann Lucas Cloppenburg, baptised 13 Aug 1790 Altenoythe, died 27 Feb 1837; married Gesina Maria Margaretha Bauken (bap. 27 Feb 1797) on 13 Apr 1820."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I33162&tree=Auswanderer",
+   "checked_for": "Evidence for new or collateral person",
+   "result": "hit",
+   "notes": "NEW PERSON, brother of Henry (b. 1865): Johann Gerhard \"George\" Kloppenburg, born 2 Jun 1863 Heetberg, died 24 Jun 1941 Florissant."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I33171&tree=Auswanderer",
+   "checked_for": "Evidence for new or collateral person",
+   "result": "hit",
+   "notes": "NEW PERSON, brother of Henry (b. 1865): Johann Wilhelm Kloppenburg, born 30 Jul 1875 Heetberg, arrived 1877. OGF also lists Gerard Wilhelm (1867-1873), Margaretha Catharina (1869-1873) and a stillborn son (13 Mar 1873)."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93431&tree=Auswanderer",
+   "checked_for": "Evidence for helen-korting-kloppenburg",
+   "result": "hit",
+   "notes": "Born 24 Jun 1881 at Moscow Mills, Lincoln Co., Missouri, so she was not an immigrant."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/marriages_1896-1982_st_theodore_catholic_church.pdf",
+   "checked_for": "Evidence for helen-korting-kloppenburg",
+   "result": "hit",
+   "notes": "Married Joseph Gerard Roettger 28 Nov 1900 at St. Theodore, Flint Hill, St. Charles Co., Missouri."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/baptims_1895-1970_st_theodore_catholic_church.pdf",
+   "checked_for": "Evidence for henry-a-roettger",
+   "result": "hit",
+   "notes": "Alexander Henry Roettger, born 22 Jul 1902, baptised 25 Jul 1902 at St. Theodore, Flint Hill."
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I29591&lang=en",
+   "checked_for": "Evidence for new or collateral person",
+   "result": "hit",
+   "notes": "LEAD on the maiden name Wermes: a cluster in the Haren (Ems) parishes of Emsland, Hanover. A Maria Theodora Wilhelmina Wermes was born 10 Dec 1848 at Wieresch, daughter of Christian Wermes and Anna Maria Helena Terborg."
+  },
+  {
+   "area": "rc",
+   "site": "vereine.genealogy.net",
+   "url": "https://vereine.genealogy.net/wggf/downloads/BZWF22_24_Auswanderer_RBZ_Muenster.pdf",
+   "checked_for": "Evidence for herman-derhake",
+   "result": "hit",
+   "notes": "LEAD: the surname Derhake concentrates in Ostbevern, Kreis Warendorf, Westphalia, which was Prussian. No Derhake appears in the Oldenburg emigrant database."
+  },
+  {
+   "area": "rc",
+   "site": "heimatvereinostbevern.de",
+   "url": "https://heimatvereinostbevern.de/pdf/ostbevern-auswanderer-liste.pdf",
+   "checked_for": "Evidence for herman-derhake",
+   "result": "hit",
+   "notes": "RULE-OUT: the Derhakes on the Ostbevern emigrant list went to Minster, Ohio, in 1849, and no Hermann is listed."
+  },
+  {
+   "area": "rc",
+   "site": "slcl.org",
+   "url": "https://www.slcl.org/sites/default/files/2024-07/hg-Watchman-Advocate-complete-1881-1883.pdf",
+   "checked_for": "Evidence for herman-derhake",
+   "result": "hit",
+   "notes": "LEAD: a Herman Dierkhake was named in the St. Louis County newspaper on 2 Mar 1882, seven weeks before John Henry Derhake was born."
+  },
+  {
+   "area": "rc",
+   "site": "stlouis.mogenweb.org",
+   "url": "https://stlouis.mogenweb.org/pdf-files/SSA-Apps-StLMO.pdf",
+   "checked_for": "Evidence for new or collateral person",
+   "result": "hit",
+   "notes": "LEAD: George Herman Derhake, born 5 Jun 1915, Florissant, died 15 Dec 1990; probably a son of John Henry Derhake Sr. and named for grandfather Herman."
+  },
+  {
+   "area": "rc",
+   "site": "the-pagorias.com",
+   "url": "https://the-pagorias.com/pagoria.html",
+   "checked_for": "Evidence for peter-pagoria",
+   "result": "hit",
+   "notes": "Peter and Margherita left Caccamo for Chicago Heights in June 1909, two months after marrying."
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/vitals/deaths/kilrush-deaths.html",
+   "checked_for": "Evidence for patrick-guinnane",
+   "result": "nothing",
+   "notes": "CAUTION: Rahona East is not confirmed as the home of this family. The Clare transcriptions opened gave only the surname, in Kilrush workhouse deaths of 1850."
+  },
+  {
+   "area": "rc",
+   "site": "genealogy.mohistory.org",
+   "url": "https://genealogy.mohistory.org/genealogy",
+   "checked_for": "Derhake, Clark in St. Louis",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "cook.illinoisgenweb.org",
+   "url": "https://cook.illinoisgenweb.org/record/immigration-naturalization.html",
+   "checked_for": "Rohn, Guinnane, Stanfa in Cook Co. IL",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "wwjohnston.net",
+   "url": "https://www.wwjohnston.net/famhist/kreis-anklam-images/Rohns%20in%20Chicago-Kurt%20Hitzeman.doc",
+   "checked_for": "Ferdinand and Gustav Rohn",
+   "result": "nothing",
+   "notes": "Pomeranian Lutheran Rohns in Chicago: a different family."
+  },
+  {
+   "area": "rc",
+   "site": "nationalarchives.ie",
+   "url": "https://nationalarchives.ie/collections/search-the-census/census-search-results/?census_year=1901&surname__icontains=Guinnane&firstname__icontains=Patrick&county__eq=Clare",
+   "checked_for": "Guinnane in the 1901 census",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "sortedbyname.com",
+   "url": "https://sortedbyname.com/letter_c/clark/oscar_clark_1.html",
+   "checked_for": "Oscar Clark",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "sortedbyname.com",
+   "url": "https://sortedbyname.com/letter_d/derhake.html",
+   "checked_for": "Derhake",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "sortedbyname.com",
+   "url": "https://sortedbyname.com/letter_s/stanfa.html",
+   "checked_for": "Stanfa parents and Pennsylvania place",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "the-pagorias.com",
+   "url": "https://the-pagorias.com/pagoriaoldtimers.html",
+   "checked_for": "Pagoria and Stanfa",
+   "result": "hit",
+   "notes": "Gives 1 Sep 1888 for Margherita Bova, against 30 Aug on the main page; brothers Filippo and Domenico came by Louisiana, Dominick reaching New Orleans 22 Sep 1892."
+  },
+  {
+   "area": "rc",
+   "site": "s1.sos.mo.gov",
+   "url": "https://s1.sos.mo.gov/records/archives/archivesmvc/naturalization/Detail?id=117703",
+   "checked_for": "Derhake naturalization",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://ksgenweb.org/marshall/",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "glorecords.blm.gov",
+   "url": "https://glorecords.blm.gov/s/",
+   "checked_for": "Rohn land patent in Kansas",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Derhake",
+   "checked_for": "Derhake",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://www.online-ofb.de/namelist.php?nachname=DERHAKE",
+   "checked_for": "Derhake",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "loc.gov",
+   "url": "https://www.loc.gov/collections/chronicling-america/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/clare/",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "clarelibraries.ie",
+   "url": "https://clarelibraries.ie/localstudies/?redirect=https://clarelibrary.ie/eolas/coclare/genealogy/genealog.htm",
+   "checked_for": "Guinnane in Co. Clare",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "genealogytrails.com",
+   "url": "https://genealogytrails.com/kan/marshall/",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "blocked",
+   "notes": "406 refused"
+  },
+  {
+   "area": "rc",
+   "site": "genealogytrails.com",
+   "url": "https://genealogytrails.com/ill/cook/",
+   "checked_for": "Rohn, Guinnane, Stanfa in Cook Co. IL",
+   "result": "blocked",
+   "notes": "406 refused"
+  },
+  {
+   "area": "rc",
+   "site": "deathindexes.com",
+   "url": "https://www.deathindexes.com/missouri/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "deathindexes.com",
+   "url": "https://www.deathindexes.com/illinois/cook.html",
+   "checked_for": "Rohn, Guinnane, Stanfa in Cook Co. IL",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Derhake&firstname=&placename=",
+   "checked_for": "Derhake",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Derhake&firstname=Herm&placename=",
+   "checked_for": "Derhake",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Kloppenburg&firstname=&placename=",
+   "checked_for": "Kloppenburg",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Kloppenburg&firstname=Heinrich&placename=",
+   "checked_for": "Kloppenburg",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Timme&firstname=Cat&placename=",
+   "checked_for": "Timme",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Rohn&firstname=Ferdinand&placename=",
+   "checked_for": "Ferdinand and Gustav Rohn",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Rohn&firstname=&placename=Reichenberg",
+   "checked_for": "Ferdinand and Gustav Rohn",
+   "result": "nothing",
+   "notes": "Many Rohns at Reichenberg (Liberec) 1581-1858, so the surname fits; no Ferdinand b. 1828 or Gustav b. 1853. Gustav b. 1858 d. Gablonz and Karl b. 1828 are other people."
+  },
+  {
+   "area": "rc",
+   "site": "clarelibraries.ie",
+   "url": "https://clarelibraries.ie/localstudies/?redirect=https://clarelibrary.ie/eolas/coclare/genealogy/1901census/name_index/census1901index072_GrahamToGriffen.htm",
+   "checked_for": "Guinnane in Co. Clare",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/index.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "sites.rootsweb.com",
+   "url": "https://sites.rootsweb.com/~ksmarhhp/",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "idnc.library.illinois.edu",
+   "url": "https://idnc.library.illinois.edu/?a=q&txq=Rohn+Gustav&r=1&results=1",
+   "checked_for": "Ferdinand and Gustav Rohn",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "meta.genealogy.net",
+   "url": "https://meta.genealogy.net/search/index?lastname=Derhake",
+   "checked_for": "Derhake",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "des.genealogy.net",
+   "url": "https://des.genealogy.net/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "des.genealogy.net",
+   "url": "https://des.genealogy.net/eingabe-verlustlisten/search/index?lastname=Derhake",
+   "checked_for": "Derhake",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/muenster/ostbevern-st-ambrosius/",
+   "checked_for": "Derhake at Ostbevern",
+   "result": "hit",
+   "notes": "Baptisms 1834-1867 (KB011) with a name index (KB011_RT): the place to look for a Hermann Derhake."
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/person/show/1100643634",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/person/show/1275091001",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "kansashistory.gov",
+   "url": "https://www.kansashistory.gov:443/p/marshall-county-census/15888",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "heimatvereinostbevern.de",
+   "url": "https://heimatvereinostbevern.de/museum-auswanderer-liste.html",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "slcl.org",
+   "url": "https://www.slcl.org/research-learn/genealogy/newspapers/index-st-louis-county-watchman-advocate/1881-1886-1888/densinger-dobson",
+   "checked_for": "Derhake in St. Louis County newspapers",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "slcl.org",
+   "url": "https://www.slcl.org/research-learn/genealogy/st-louis-genealogy/st-louis-newspapers/st-louis-county-watchman-advocate",
+   "checked_for": "Derhake in St. Louis County newspapers",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I94203&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Kloppenburg&myfirstname=&mybool=AND",
+   "checked_for": "Kloppenburg",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Roettger&myfirstname=&mybool=AND",
+   "checked_for": "Roettger origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=R%C3%B6ttger&myfirstname=&mybool=AND",
+   "checked_for": "Roettger origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Hollander&myfirstname=&mybool=AND",
+   "checked_for": "Hollander origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Kloppenburg&myfirstname=&mybool=AND&offset=50&page=2",
+   "checked_for": "Kloppenburg",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Timme&myfirstname=&mybool=AND",
+   "checked_for": "Timme",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/familygroup.php?familyID=F10571&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I33169&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52568&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52569&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93427&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93428&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93429&tree=Auswanderer",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/pedigree.php?personID=I52567&tree=Auswanderer&generations=5",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/markhausen-st-johannes-baptist/",
+   "checked_for": "Location of the original church registers",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/",
+   "checked_for": "Location of the original church registers",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/markhausen-st-johannes-der-taufer/",
+   "checked_for": "Location of the original church registers",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/searchform.php?msg=Keine+Suchergebnisse+f%C3%BCr+Nachname+enth%C3%A4lt+Kruessel.+Bitte+erneut+versuchen.",
+   "checked_for": "Kruessel origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/searchform.php?msg=Keine+Suchergebnisse+f%C3%BCr+Nachname+enth%C3%A4lt+Kr%C3%BCssel.+Bitte+erneut+versuchen.",
+   "checked_for": "Kruessel origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/searchform.php?msg=Keine+Suchergebnisse+f%C3%BCr+Nachname+enth%C3%A4lt+Krusel.+Bitte+erneut+versuchen.",
+   "checked_for": "Kruessel origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=&mybool=AND&mydeathplace=Florissant&dpqualify=contains",
+   "checked_for": "Kloppenburg family and other Florissant emigrants",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "blacksheepancestors.com",
+   "url": "https://blacksheepancestors.com/united-states/missouri/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/marshall/families.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/families.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/marshall/marry.htm",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/marry.htm",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/marshall/obitindx.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/obitindx.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/marshall/wills.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/wills.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/marshall/queries.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://www.ksgenweb.org/KSMarshall/queries.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ilsos.gov",
+   "url": "https://ilsos.gov/departments/archives/databases/marriage.html",
+   "checked_for": "Guinnane-Dwyer marriage and Illinois deaths",
+   "result": "nothing",
+   "notes": "No connection"
+  },
+  {
+   "area": "rc",
+   "site": "apps.ilsos.gov",
+   "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp",
+   "checked_for": "Guinnane-Dwyer marriage and Illinois deaths",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "apps.ilsos.gov",
+   "url": "https://apps.ilsos.gov/isavital/idphdeathsrch.jsp",
+   "checked_for": "Guinnane-Dwyer marriage and Illinois deaths",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "apps.ilsos.gov",
+   "url": "https://apps.ilsos.gov/isavital/deathsrch.jsp",
+   "checked_for": "Guinnane-Dwyer marriage and Illinois deaths",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/churches/feakle-tulla-bap.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/churches/ocallaghans-mill.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/churches/ocallaghans-mill02.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/churches/kilmaley-bap.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/churches/broadford.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/census/1839-miltown-malbay.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/censubs/clare-landowners-g-k.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/vitals/deaths/kilrush-deaths2.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/newspapers/claretoil.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/photos/tombstones/markers.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "mogenweb.org",
+   "url": "https://mogenweb.org/stlouis/",
+   "checked_for": "Derhake, Kloppenburg, Clark in St. Louis Co.",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ancestry.com",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=nick&lastName=stanfa",
+   "checked_for": "Stanfa parents and Pennsylvania place",
+   "result": "blocked",
+   "notes": "Blocked. Search snippet only: Nick Stanfa, father Giuseppe Stanfa, mother Calogera Bova; suggests \"Gloria\" is an anglicised Calogera. Lead, unverified."
+  },
+  {
+   "area": "rc",
+   "site": "ancestry.com",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=joseph&lastName=stanfa",
+   "checked_for": "Stanfa parents and Pennsylvania place",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "legacy.com",
+   "url": "https://www.legacy.com/us/obituaries/daily-southtown/name/jennie-stanfa-obituary?id=30156238",
+   "checked_for": "Stanfa parents and Pennsylvania place",
+   "result": "blocked",
+   "notes": "Blocked. Search snippet only: names husband Nick and parents Peter and Margaret (Bova) Pagoria."
+  },
+  {
+   "area": "rc",
+   "site": "ancestry.com",
+   "url": "https://www.ancestry.com/genealogy/records/herman-john-kruessel-24-15q2njk",
+   "checked_for": "Herman Kruessel, father of Helen Derhake",
+   "result": "blocked",
+   "notes": "Blocked. Search snippet only: Herman John Kruessel 1848-1919, b. Wesuwe, d. Florissant, daughter Helen Elizabeth Mary 1895-1982. Lead for the father of helen-kruessel-derhake."
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Kr%C3%BCssel&placename=Wesuwe",
+   "checked_for": "Kruessel origin",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Korting",
+   "checked_for": "Korting",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/",
+   "checked_for": "Roettger / Korting in St. Charles Co. MO",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "colliersfuneralhome.com",
+   "url": "https://www.colliersfuneralhome.com/obituaries/robert-derhake",
+   "checked_for": "Derhake",
+   "result": "hit",
+   "notes": "Robert Derhake obituary (1931-2021): one of 13 children, born Florissant; no parents named."
+  },
+  {
+   "area": "rc",
+   "site": "stlouis.genealogyvillage.com",
+   "url": "https://stlouis.genealogyvillage.com/stlouisbirth08052018.htm",
+   "checked_for": "Derhake, Kloppenburg, Clark in St. Louis Co.",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "wikitree.com",
+   "url": "https://www.wikitree.com/genealogy/GUINNANE",
+   "checked_for": "Guinnane trees",
+   "result": "blocked",
+   "notes": "Empty challenge page"
+  },
+  {
+   "area": "rc",
+   "site": "wikitree.com",
+   "url": "https://www.wikitree.com/genealogy/ROHN",
+   "checked_for": "Rohn trees",
+   "result": "blocked",
+   "notes": "Empty challenge page"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I46146&lang=en",
+   "checked_for": "Kruessel, Korting, Wermes at Wesuwe",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=KR%C3%9CSSEL&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Herman Kruessel b. about 1848",
+   "result": "hit",
+   "notes": "Surname list; no Hermann born 1848, so the Ancestry birthplace is not confirmed here."
+  },
+  {
+   "area": "rc",
+   "site": "scchs.pastperfectonline.com",
+   "url": "https://scchs.pastperfectonline.com/archive/3023E076-F738-4EB7-8E42-384195103405",
+   "checked_for": "St. Theodore cemetery list, Flint Hill",
+   "result": "blocked",
+   "notes": "Blocked. St. Theodore cemetery list; search snippet mentions Roettgers and a Herman Korteng."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/births.html",
+   "checked_for": "Roettger / Korting in St. Charles Co. MO",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/cemeteries.html",
+   "checked_for": "Roettger / Korting in St. Charles Co. MO",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/marriages.html",
+   "checked_for": "Roettger / Korting in St. Charles Co. MO",
+   "result": "hit",
+   "notes": "Opened; useful, see findings"
+  },
+  {
+   "area": "rc",
+   "site": "genealogieonline.nl",
+   "url": "https://www.genealogieonline.nl/en/ofb-wesuwe/",
+   "checked_for": "Kruessel, Korting, Wermes at Wesuwe",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "stlouis.mogenweb.org",
+   "url": "https://stlouis.mogenweb.org/pdf-files/St,Lou,MO,Vits,Pg2,Dec25.pdf",
+   "checked_for": "Derhake, Kloppenburg, Clark in St. Louis Co.",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/lc-marriages-book1-kr.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/lc-marriages-book1-sz.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/marriages1884.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/marriages1887.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/marriages1897.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/marriages1900.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/lc-marriages-book1-ej.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/searchform.php?msg=Keine+Suchergebnisse+f%C3%BCr+Nachname+enth%C3%A4lt+Wermes.+Bitte+erneut+versuchen.",
+   "checked_for": "Mary Wermes origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=hlenkamp&myfirstname=&mybool=AND",
+   "checked_for": "Moehlenkamp origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/searchform.php?msg=Keine+Suchergebnisse+f%C3%BCr+Nachname+enth%C3%A4lt+oehlenkamp.+Bitte+erneut+versuchen.",
+   "checked_for": "Moehlenkamp origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "gedbas.genealogy.net",
+   "url": "https://gedbas.genealogy.net/search/simple?lastname=Wermes",
+   "checked_for": "Mary Wermes origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/mocems.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "findagrave.com",
+   "url": "https://www.findagrave.com/memorial/194649958/maria-korting-kreienbaum",
+   "checked_for": "Korting",
+   "result": "blocked",
+   "notes": "Blocked. Search summary only: Maria \"Mary\" Vermus Korting-Kreienbaum, 8 Dec 1848 Germany - 29 Apr 1892, buried Immaculate Conception, Old Monroe. Probable mother of Helen Korting; open in a browser."
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=WERMES&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Mary Wermes origin",
+   "result": "hit",
+   "notes": "121 Wermes entries; one Maria born Dec 1848."
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=K%C3%96RTING&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Korting origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "lincoln.mogenweb.org",
+   "url": "https://lincoln.mogenweb.org/marriage/marriages1898.htm",
+   "checked_for": "Korting / Wermes in Lincoln Co. MO",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "en.geneanet.org",
+   "url": "https://en.geneanet.org/fonds/individus/?go=1&nom=KORTING&place__0__=Missouri",
+   "checked_for": "Korting",
+   "result": "blocked",
+   "notes": "403 refused; not worked around"
+  },
+  {
+   "area": "rc",
+   "site": "libblogs.luc.edu",
+   "url": "https://libblogs.luc.edu/ccic/?p=282",
+   "checked_for": "Caccamo settlers in Chicago Heights",
+   "result": "nothing",
+   "notes": "410 page removed"
+  },
+  {
+   "area": "rc",
+   "site": "the-pagorias.com",
+   "url": "https://the-pagorias.com/heights.html",
+   "checked_for": "Pagoria and Stanfa",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I51637&lang=en",
+   "checked_for": "Kruessel, Korting, Wermes at Wesuwe",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=KORTING&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Korting",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=ROETTGER&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Roettger origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=R%C3%96TTGER&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Roettger origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=R%C3%96TTGERS&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Roettger origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/namelist.php?nachname=M%C3%96HLENKAMP&ofb=wesuwe&modus=&lang=en",
+   "checked_for": "Moehlenkamp origin",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I28031&lang=en",
+   "checked_for": "Kruessel, Korting, Wermes at Wesuwe",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "online-ofb.de",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I31064&lang=en",
+   "checked_for": "Kruessel, Korting, Wermes at Wesuwe",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/us/mo/counties/st-louis/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "coraweb.com.au",
+   "url": "https://coraweb.com.au/websites/clare/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "newspaperfinder.com",
+   "url": "https://newspaperfinder.com/catalog/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "genealogybranches.com",
+   "url": "https://www.genealogybranches.com/irishresearch.html",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "theancestorhunt.com",
+   "url": "https://theancestorhunt.com/newspapers.html",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "militaryindexes.com",
+   "url": "https://www.militaryindexes.com/worldwarone/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/il/cook-county-illinois-genealogy.html",
+   "checked_for": "Rohn, Guinnane, Stanfa in Cook Co. IL",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/mo/missouri-history-genealogy.html",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "Opened; no match for our people"
+  },
+  {
+   "area": "rc",
+   "site": "linkpendium.com",
+   "url": "https://linkpendium.com/genealogy/USA/KS/Marshall/",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "usgenweb.org",
+   "url": "https://usgenweb.org/research/states.html",
+   "checked_for": "General lookup for the assigned lines",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "pacifier.com",
+   "url": "https://www.pacifier.com/~dcaallen/marshall.htm",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "No connection"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/kilmaley.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/kilmaley2.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/kilmaley3.html",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/Obituaries_from_Kilmaley_Parish.htm",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "No Guinnane."
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/Clare/Kilmihil_to_US.htm",
+   "checked_for": "Guinnane / Dwyer in Co. Clare",
+   "result": "nothing",
+   "notes": "No Guinnane."
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/markhausen-st-johannes-der-taufer/KB03/",
+   "checked_for": "Location of the original church registers",
+   "result": "hit",
+   "notes": "Baptisms 1810-1921: open here for 26 Jun 1865. Images need a browser."
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/altenoythe-st-vitus/",
+   "checked_for": "Location of the original church registers",
+   "result": "hit",
+   "notes": "KB02_01 baptisms 1795-1833 should hold the 1824 baptism; KB01_01 1669-1794 the 1790 one."
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/ks/marshall-county-kansas-genealogy.html",
+   "checked_for": "Rohn at Blue Rapids, Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404 not found"
+  },
+  {
+   "area": "rc",
+   "site": "sortedbyname.com",
+   "url": "https://sortedbyname.com/letter_g/guinnane.html",
+   "checked_for": "Guinnane deaths",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "census.nationalarchives.ie",
+   "url": "https://www.census.nationalarchives.ie/pages/1901/Clare/",
+   "checked_for": "Guinnane in the 1901 census",
+   "result": "nothing",
+   "notes": "No connection to the old census site."
+  },
+  {
+   "area": "rc",
+   "site": "chroniclingamerica.loc.gov",
+   "url": "https://chroniclingamerica.loc.gov/",
+   "checked_for": "Rohn, Guinnane in newspapers",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/ire/clare/index.htm",
+   "checked_for": "Guinnane",
+   "result": "nothing",
+   "notes": "404; the working address is /IGPArchives/ire/clare/"
+  },
+  {
+   "area": "rc",
+   "site": "ilgenweb.org",
+   "url": "https://www.ilgenweb.org/",
+   "checked_for": "Cook Co. IL",
+   "result": "nothing",
+   "notes": "No connection"
+  },
+  {
+   "area": "rc",
+   "site": "ilgenweb.net",
+   "url": "https://ilgenweb.net/",
+   "checked_for": "Cook Co. IL",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "stlcogenweb.org",
+   "url": "https://stlcogenweb.org/",
+   "checked_for": "St. Louis Co.",
+   "result": "nothing",
+   "notes": "No connection"
+  },
+  {
+   "area": "rc",
+   "site": "ldsgenealogy.com",
+   "url": "https://ldsgenealogy.com/KS/Blue-Rapids.htm",
+   "checked_for": "Rohn at Blue Rapids",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "ldsgenealogy.com",
+   "url": "https://ldsgenealogy.com/MO/Florissant.htm",
+   "checked_for": "Florissant families",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "genuki.org.uk",
+   "url": "https://www.genuki.org.uk/big/irl/CLA",
+   "checked_for": "Clare sources",
+   "result": "hit",
+   "notes": "Finding aid only; no named record."
+  },
+  {
+   "area": "rc",
+   "site": "irish-genealogy-toolkit.com",
+   "url": "https://www.irish-genealogy-toolkit.com/County-Clare-genealogy.html",
+   "checked_for": "Clare",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "irish-genealogy-toolkit.com",
+   "url": "https://www.irish-genealogy-toolkit.com/County-map-of-Ireland.html",
+   "checked_for": "Clare",
+   "result": "not relevant",
+   "notes": "General map page."
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/us/il/counties/cook/",
+   "checked_for": "Cook Co. IL links",
+   "result": "hit",
+   "notes": "Finding aid only."
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/czech/",
+   "checked_for": "Bohemia links",
+   "result": "hit",
+   "notes": "Finding aid only."
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/us/mo/counties/saint-louis/",
+   "checked_for": "St. Louis links",
+   "result": "nothing",
+   "notes": "404; the working address is /us/mo/counties/st-louis/"
+  },
+  {
+   "area": "rc",
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/ireland/counties/clare/",
+   "checked_for": "Clare links",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "familysearch.org",
+   "url": "https://www.familysearch.org/en/wiki/Chicago,_Illinois_Genealogy",
+   "checked_for": "Cook Co. IL",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "familysearch.org",
+   "url": "https://www.familysearch.org/en/wiki/Marshall_County,_Kansas_Genealogy",
+   "checked_for": "Marshall Co. KS",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "genealogybranches.com",
+   "url": "https://www.genealogybranches.com/chicago-genealogy.html",
+   "checked_for": "Cook Co. record sets",
+   "result": "hit",
+   "notes": "Points to Chicago voter registers 1888-1892 (FamilySearch collection 4116436), the Sam Fink index and Catholic registers (1452409)."
+  },
+  {
+   "area": "rc",
+   "site": "genealogybranches.com",
+   "url": "https://www.genealogybranches.com/chicago-naturalization.html",
+   "checked_for": "Rohn naturalization",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "stlgs.org",
+   "url": "https://stlgs.org/research-2/churches-religious-institutions/catholic",
+   "checked_for": "St. Louis Catholic registers",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "kshs.org",
+   "url": "https://www.kshs.org/p/marshall-county-census/15888",
+   "checked_for": "1885 Kansas census, Rohn",
+   "result": "nothing",
+   "notes": "Redirected to a 404 page."
+  },
+  {
+   "area": "rc",
+   "site": "linkpendium.com",
+   "url": "https://www.linkpendium.com/marshall-ks/",
+   "checked_for": "Marshall Co. KS",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "linkpendium.com",
+   "url": "https://www.linkpendium.com/cook-il/",
+   "checked_for": "Cook Co. IL",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/ks/kansas-history-genealogy.html",
+   "checked_for": "Marshall Co. KS",
+   "result": "hit",
+   "notes": "Finding aid only."
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/il/illinois-history-genealogy.html",
+   "checked_for": "Cook Co. IL",
+   "result": "nothing",
+   "notes": "No county links seen."
+  },
+  {
+   "area": "rc",
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/pa/pennsylvania-history-genealogy.html",
+   "checked_for": "Stanfa; Pennsylvania lines",
+   "result": "nothing",
+   "notes": "No county links seen."
+  },
+  {
+   "area": "rc",
+   "site": "accessgenealogy.com",
+   "url": "https://accessgenealogy.com/kansas-genealogy",
+   "checked_for": "Marshall Co. KS",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "accessgenealogy.com",
+   "url": "https://accessgenealogy.com/pennsylvania-genealogy",
+   "checked_for": "Pennsylvania",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "accessgenealogy.com",
+   "url": "https://accessgenealogy.com/missouri-genealogy",
+   "checked_for": "St. Louis Co.",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "rc",
+   "site": "ongenealogy.com",
+   "url": "https://www.ongenealogy.com/states/illinois/",
+   "checked_for": "Cook Co. IL",
+   "result": "not relevant",
+   "notes": "General links."
+  },
+  {
+   "area": "rc",
+   "site": "olivetreegenealogy.com",
+   "url": "https://www.olivetreegenealogy.com/usa/Pennsylvania.shtml",
+   "checked_for": "Pennsylvania",
+   "result": "hit",
+   "notes": "Finding aid only."
+  },
+  {
+   "area": "rc",
+   "site": "worldgenweb.net",
+   "url": "https://www.worldgenweb.net/ireland",
+   "checked_for": "Clare",
+   "result": "not relevant",
+   "notes": "Links only."
+  },
+  {
+   "area": "rc",
+   "site": "worldgenweb.net",
+   "url": "https://www.worldgenweb.net/czech-republic/",
+   "checked_for": "Bohemia",
+   "result": "not relevant",
+   "notes": "Links only."
+  },
+  {
+   "area": "rc",
+   "site": "coraweb.com.au",
+   "url": "https://coraweb.com.au/websites/ireland/",
+   "checked_for": "Clare",
+   "result": "not relevant",
+   "notes": "Links only."
+  },
+  {
+   "area": "rc",
+   "site": "newhorizonsgenealogicalservices.com",
+   "url": "https://www.newhorizonsgenealogicalservices.com/genealogy-records-by-location.htm",
+   "checked_for": "Our states",
+   "result": "nothing",
+   "notes": "404"
+  },
+  {
+   "area": "rc",
+   "site": "newspaperfinder.com",
+   "url": "https://newspaperfinder.com/search/",
+   "checked_for": "Our states",
+   "result": "not relevant",
+   "notes": "General search page."
+  },
+  {
+   "area": "rc",
+   "site": "googleapis.com",
+   "url": "https://www.googleapis.com/books/v1/volumes",
+   "checked_for": "Book search: Derhake, Rohn",
+   "result": "nothing",
+   "notes": "Quota exceeded; no results."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=&mybool=AND&mybirthplace=Flint+Hill&bpqualify=contains",
+   "checked_for": "Emigrant families at Flint Hill",
+   "result": "nothing",
+   "notes": "Eight Mette/Mattie entries; none ours."
+  },
+  {
+   "area": "rc",
+   "site": "auswanderer-oldenburg.de",
+   "url": "https://auswanderer-oldenburg.de/search.php?mylastname=Derhake&myfirstname=&mybool=AND",
+   "checked_for": "Derhake",
+   "result": "nothing",
+   "notes": "No Derhake; only Beiderhake."
+  },
+  {
+   "area": "rc",
+   "site": "ancestry.com",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=henry&lastName=roettger",
+   "checked_for": "Roettger",
+   "result": "blocked",
+   "notes": "Search snippet only: Henry A. Roettger b. 22 Jul 1902 Flint Hill, father Joseph Gerhard \"George\" Roettger. Since confirmed from the parish index."
+  },
+  {
+   "area": "rc",
+   "site": "kancoll.org",
+   "url": "https://kancoll.org/books/cutler/marshall/marshall-co-p8.html",
+   "checked_for": "Rohn at Blue Rapids, Kansas",
+   "result": "nothing",
+   "notes": "Cutler 1883 county history; no Rohn."
+  },
+  {
+   "area": "rc",
+   "site": "ksgenweb.org",
+   "url": "https://ksgenweb.org/archives/1878/marshall.html",
+   "checked_for": "Rohn at Blue Rapids, Kansas",
+   "result": "nothing",
+   "notes": "1878 Marshall Co. page; no Rohn."
+  },
+  {
+   "area": "rc",
+   "site": "nationalarchives.ie",
+   "url": "https://nationalarchives.ie/collections/search-the-census/",
+   "checked_for": "Guinnane in 1901 and 1911",
+   "result": "nothing",
+   "notes": "Landing page opens; the search needs JavaScript and was not run."
+  },
+  {
+   "area": "rc",
+   "site": "archive.org",
+   "url": "https://archive.org/services/search/beta/page_production/",
+   "checked_for": "Full-text: Derhake, Rohn, Guinnane, Stanfa",
+   "result": "nothing",
+   "notes": "Several searches timed out. Those that ran (Patrick Guinnane Chicago; Guinnane Chicago Clare; Stanfa Pennsylvania Caccamo) gave no relevant hit."
+  },
+  {
+   "area": "rc",
+   "site": "data.matricula-online.eu",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/friesoythe-st-marien/",
+   "checked_for": "1863 Kloppenburg-Timme marriage",
+   "result": "nothing",
+   "notes": "Located as the parish holding the marriage; images not viewed."
+  },
+  {
+   "area": "rc",
+   "site": "slcl.org",
+   "url": "https://www.slcl.org/sites/default/files/2024-07/hg-Watchman-Advocate-complete-1884-1885.pdf",
+   "checked_for": "Derhake",
+   "result": "hit",
+   "notes": "Derhake Maria, 7 Feb 1884, p4 b. Article not seen."
+  },
+  {
+   "area": "rc",
+   "site": "slcl.org",
+   "url": "https://www.slcl.org/sites/default/files/2024-07/hg-Watchman-Advocate-complete-1890.pdf",
+   "checked_for": "Derhake",
+   "result": "hit",
+   "notes": "Derhaker H and Dierhake Frederick and family, 1 Aug 1890, p1 d. Article not seen. The 1886-89, 1891 and 1893 index files were also checked: nothing relevant."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/baptims_1857_1973_st_joseph_catholic_church.pdf",
+   "checked_for": "Korting, Roettger, Wermes, Derhake, Hollander",
+   "result": "nothing",
+   "notes": "OCR text searched; many Roettgers at Josephville, none shown to be ours. OCR is poor, so a miss is not conclusive."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/baptims_1877-1987_immaculate_conception_church.pdf",
+   "checked_for": "Korting, Roettger, Wermes, Derhake, Hollander",
+   "result": "nothing",
+   "notes": "OCR text searched; no match for our people. OCR is poor, so a miss is not conclusive."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/marriages_1805-1900.pdf",
+   "checked_for": "Korting, Roettger, Wermes, Derhake, Hollander",
+   "result": "nothing",
+   "notes": "OCR text searched; no match for our people. OCR is poor, so a miss is not conclusive."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/marriages_1857_1973_st_joseph_catholic_church.pdf",
+   "checked_for": "Korting, Roettger, Wermes, Derhake, Hollander",
+   "result": "nothing",
+   "notes": "OCR text searched; many Roettgers at Josephville, none shown to be ours. OCR is poor, so a miss is not conclusive."
+  },
+  {
+   "area": "rc",
+   "site": "stcharles.mogenweb.org",
+   "url": "https://stcharles.mogenweb.org/marriages_1877-1987_immaculate_conception_church.pdf",
+   "checked_for": "Korting, Roettger, Wermes, Derhake, Hollander",
+   "result": "nothing",
+   "notes": "OCR text searched; no match for our people. OCR is poor, so a miss is not conclusive."
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc01robe",
+   "checked_for": "all lines",
+   "result": "hit",
+   "notes": "full text searched"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc02robe",
+   "checked_for": "all lines",
+   "result": "hit",
+   "notes": "full text searched"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyoflehighc03robe",
+   "checked_for": "all lines",
+   "result": "hit",
+   "notes": "full text searched"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/lichtenwalnerfam00alle",
+   "checked_for": "Lichtenwalner",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/pennsylvaniagerm42stra",
+   "checked_for": "arrivals",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/recordsofrevjohn00stoe",
+   "checked_for": "Lichtenwallner baptisms",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historygenealogy00knau",
+   "checked_for": "Knauss",
+   "result": "hit",
+   "notes": "does not place Daniel of Weisenberg"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/cu31924028863490",
+   "checked_for": "Siegfried",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historicalbiogra00mont",
+   "checked_for": "Wisser, Davidheiser, Muthart",
+   "result": "nothing",
+   "notes": "Montgomery, Annals of Berks"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyofluthera00klin",
+   "checked_for": "Davidheiser, Muthard",
+   "result": "hit",
+   "notes": "same-name marriages only"
+  },
+  {
+   "area": "older-pa",
+   "site": "archive.org",
+   "url": "https://archive.org/details/historyofnortham03hell",
+   "checked_for": "Siegfried of Bath",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1816-1820.html",
+   "checked_for": "will abstracts 1766-1825",
+   "result": "nothing",
+   "notes": "no Wisser/Wieser will; Anna Maria Kohler of Greenwich had a daughter Elizabeth, husband not named"
+  },
+  {
+   "area": "older-pa",
+   "site": "Berks PAGenWeb",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/JosephSiegfried.html",
+   "checked_for": "Siegfried estate",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "SAR",
+   "url": "https://sarpatriots.sar.org/patriot/display/261525",
+   "checked_for": "Knauss",
+   "result": "hit",
+   "notes": "Daniel Jr's page not opened"
+  },
+  {
+   "area": "older-pa",
+   "site": "us-census.org",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/indx-a-h.txt",
+   "checked_for": "1820 Lehigh census index",
+   "result": "hit",
+   "notes": "leads only"
+  },
+  {
+   "area": "older-pa",
+   "site": "knappenberger.net",
+   "url": "https://knappenberger.net/?p=26",
+   "checked_for": "Knauss",
+   "result": "hit",
+   "notes": "unsourced: Jonathan \"son of Daniel Knauss and Salome Miller\""
+  },
+  {
+   "area": "older-pa",
+   "site": "findagrave.com",
+   "url": "https://www.findagrave.com",
+   "checked_for": "all lines",
+   "result": "blocked",
+   "notes": "used saved copy"
+  },
+  {
+   "area": "older-pa",
+   "site": "ldsgenealogy.com",
+   "url": "https://ldsgenealogy.com",
+   "checked_for": "Kutztown history",
+   "result": "blocked",
+   "notes": "403; read at archive.org"
+  },
+  {
+   "area": "older-pa",
+   "site": "gedbas",
+   "url": "https://gedbas.genealogy.net",
+   "checked_for": "Dany, Siegfried",
+   "result": "blocked",
+   "notes": "bot check"
+  },
+  {
+   "area": "older-pa",
+   "site": "genealogieonline.nl",
+   "url": "https://www.genealogieonline.nl",
+   "checked_for": "Knauss",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "older-pa",
+   "site": "west-penn-families.com",
+   "url": "https://west-penn-families.com",
+   "checked_for": "Mohr, Schantz",
+   "result": "blocked",
+   "notes": ""
+  },
+  {
+   "area": "older-pa",
+   "site": "rootsweb freepages",
+   "url": "https://freepages.rootsweb.com",
+   "checked_for": "Lowhill cemetery",
+   "result": "blocked",
+   "notes": "empty response"
+  },
+  {
+   "area": "older-pa",
+   "site": "WikiTree",
+   "url": "https://www.wikitree.com/wiki/Behrendt-235",
+   "checked_for": "Herman Mohr",
+   "result": "blocked",
+   "notes": "empty response"
+  },
+  {
+   "area": "older-md",
+   "site": "Fairfield OGS PDF",
+   "url": "https://fairfieldgenealogysociety.org/Members_Only/Families/Mobley/Documents/Mobley%20Family%20Line.pdf",
+   "checked_for": "Mobley, Crouch, Brown",
+   "result": "hit",
+   "notes": "Read pp. 1-10, 13-15 and extracts of the rest"
+  },
+  {
+   "area": "older-md",
+   "site": "MSA Abstracts of Wills S538",
+   "url": "https://msa.maryland.gov/msa/stagser/s500/s538/html/s538-31.html",
+   "checked_for": "Mobberly, Crouch, Elder, Davidge, Pumphrey (libers 23-31)",
+   "result": "hit",
+   "notes": "Libers 32-41 returned 404, so the 1769 will is not covered"
+  },
+  {
+   "area": "older-md",
+   "site": "MSA probate index M",
+   "url": "https://msa.maryland.gov/megafile/msa/stagsere/se1/se4/000000/000013/html/00004.html",
+   "checked_for": "Thomas Mobberly 1769",
+   "result": "nothing",
+   "notes": "Sampled images only"
+  },
+  {
+   "area": "older-md",
+   "site": "MSA marriage references S1527",
+   "url": "https://msa.maryland.gov/msa/stagser/s1500/s1527/html/ssi1527m.html",
+   "checked_for": "Mobberly, Elder, Crouch, Davidge",
+   "result": "hit",
+   "notes": "Conflicts with the PDF on John Jr.'s second marriage date (by 25 Jan 1720, widow Elizabeth Robson)"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/dorseyfamilydesc00dors",
+   "checked_for": "Dorsey, Elder, Davidge, Mobley",
+   "result": "hit",
+   "notes": "Full-text search of OCR, relevant pages read"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/annearundelgentr00newm_0",
+   "checked_for": "Elder, Davidge, Mobley",
+   "result": "hit",
+   "notes": "Only Edward Mobley m. Rachel Griffith 27 Mar 1788; the PDF says 20 Nov 1788"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/foundersofannear00warf",
+   "checked_for": "Mobberly, Pumphrey, Davidge",
+   "result": "not relevant",
+   "notes": ""
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/marylandcalendar01cott",
+   "checked_for": "Mobberly",
+   "result": "hit",
+   "notes": "Vols. 5 and 6 also searched: no Mobberly found"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/bairdshistoryofc00bair",
+   "checked_for": "Bottorff, Smyser, Milton",
+   "result": "hit",
+   "notes": "Milton not named; another sketch says founder Henry was b. Germany 1780, contradicting the 1882 history"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofohiofal02will",
+   "checked_for": "Bottorff",
+   "result": "hit",
+   "notes": "At least two Jacobs; Milton not named"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofdecatur02hard",
+   "checked_for": "Pumphrey, Alley, Galbraith",
+   "result": "hit",
+   "notes": "Vol. 1 also searched"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/chadwickshistory02chad",
+   "checked_for": "Alley",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/historyofbarthol01chic",
+   "checked_for": "McFall, Galbraith, Mobley",
+   "result": "hit",
+   "notes": "William McFall only; no Nellie"
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/galbraithfamily00mora",
+   "checked_for": "Andrew and Arthur Galbraith",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-md",
+   "site": "Internet Archive",
+   "url": "https://archive.org/details/cu31924028862278",
+   "checked_for": "Andrew Galbraith",
+   "result": "hit",
+   "notes": "Doubts the link to James"
+  },
+  {
+   "area": "older-md",
+   "site": "TNGenWeb Hawkins",
+   "url": "https://tngenweb.org/hawkins/the-galbraith-family/",
+   "checked_for": "Aeneas, Arthur, Andrew Galbraith",
+   "result": "hit",
+   "notes": "Three pages"
+  },
+  {
+   "area": "older-md",
+   "site": "SAR Patriot Research",
+   "url": "https://sarpatriots.sar.org/patriot/display/118143",
+   "checked_for": "Bottorff",
+   "result": "hit",
+   "notes": ""
+  },
+  {
+   "area": "older-md",
+   "site": "USGenNet Clark Co.",
+   "url": "https://usgennet.org/usa/in/county/clark/cemeteries/bottorffcem.html",
+   "checked_for": "Bottorff cemetery",
+   "result": "hit",
+   "notes": "No Milton or Jacob Joseph"
+  },
+  {
+   "area": "older-md",
+   "site": "Watkins blog",
+   "url": "https://watkinsfootsteps.blogspot.com/2017/10/jacob-hamilton-bottorf.html",
+   "checked_for": "Jacob Bottorff",
+   "result": "hit",
+   "notes": "A different Jacob: wife Rhoda Allen, son b. 1822"
+  },
+  {
+   "area": "older-md",
+   "site": "pbalkcom.com",
+   "url": "https://pbalkcom.com/Franks/Franks-o/p61.htm",
+   "checked_for": "Aeneas Galbraith",
+   "result": "hit",
+   "notes": "Cites an Ancestry tree; lead only"
+  },
+  {
+   "area": "older-md",
+   "site": "Kay's Ancestry",
+   "url": "https://sites.rootsmagic.com/KaysAncestry/individual.php?p=38487",
+   "checked_for": "McFall",
+   "result": "hit",
+   "notes": "No Nellie"
+  },
+  {
+   "area": "older-md",
+   "site": "WeRelate",
+   "url": "https://www.werelate.org/wiki/Person:John_Mobberly_(2)",
+   "checked_for": "Mobberly",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "older-md",
+   "site": "RootsWeb freepages",
+   "url": "https://freepages.rootsweb.com/~deadrelatives/genealogy/pyag1289.htm",
+   "checked_for": "Bottorff, Osborn, Mobley pages",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "older-md",
+   "site": "LDSGenealogy",
+   "url": "https://ldsgenealogy.com/IN/books/Bairds-history-of-Clark-County-Indiana-part-28.htm",
+   "checked_for": "Baird text",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "older-md",
+   "site": "Find a Grave",
+   "url": "https://www.findagrave.com/memorial/67990944",
+   "checked_for": "Johann Adam Batdorf",
+   "result": "blocked",
+   "notes": "403"
+  },
+  {
+   "area": "older-md",
+   "site": "WikiTree",
+   "url": "https://www.wikitree.com/wiki/Zeller-155",
+   "checked_for": "Batdorf-Zeller",
+   "result": "blocked",
+   "notes": "Empty response"
+  },
+  {
+   "area": "older-md",
+   "site": "Indiana State Library digital",
+   "url": "https://digital.library.in.gov",
+   "checked_for": "Mobley and Bottorff wills",
+   "result": "blocked",
+   "notes": "429 rate limit; Clark Co. wills are here, worth a manual search"
+  },
+  {
+   "area": "older-md",
+   "site": "shelbycountyindiana.org",
+   "url": "https://www.shelbycountyindiana.org/biographies/bio_joshua_alley.htm",
+   "checked_for": "Alley",
+   "result": "blocked",
+   "notes": "Offline; same text read in Chadwick"
+  },
+  {
+   "area": "older-md",
+   "site": "Web search",
+   "url": "",
+   "checked_for": "Stephen B. Osborn; Sarah Ann Wilson only indirectly via Bottorff; Nellie McFall parents; Mobley-Elder marriage; Crouch",
+   "result": "nothing",
+   "notes": ""
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/marylandrecordsc02brum/page/433",
+   "title": "Brumbaugh, Maryland Records, vol. 2, Anne Arundel County Marriage Licenses",
+   "checked_for": "p. 433",
+   "result": "hit: Elijah Elder m. Mary Davidge, July 23, 1778."
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/headsoffamiliesa17902unit/page/13",
+   "title": "Heads of Families at the First Census, 1790: Maryland, Ann-Arundel County",
+   "checked_for": "p. 13",
+   "result": "hit: Elder, Elija: 1 white male 16 and up, 3 white males under 16, 3 white females, 1 slave"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/generalindexofwi00marg",
+   "title": "General Index of Wills of Anne Arundel County, Maryland",
+   "checked_for": "Elder and Davidge entries (OCR search)",
+   "result": "hit: Elder entries read: James, Elizabeth, Oens. No Elijah or Elisha."
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/megafile/msa/stagsere/se1/se4/000000/000013/html/07951.html",
+   "title": "Maryland Indexes (Probate Records, Colonial), M, SE4-13, image 7951",
+   "checked_for": "image 7951",
+   "result": "hit: WILLS. Mobberly, Thomas Sr. 1769 Anne Arundel Liber 37, folio 332"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/megafile/msa/stagsere/se1/se4/000000/000013/html/07956.html",
+   "title": "Maryland Indexes (Probate Records, Colonial), M, SE4-13, image 7956",
+   "checked_for": "image 7956",
+   "result": "hit: ORIGINAL WILLS. Mobberly, Thomas, Sr. 1769 Anne Arundel Box M, Folder 63"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/megafile/msa/stagsere/se1/se4/000000/000013/html/07952.html",
+   "title": "Maryland Indexes (Probate Records, Colonial), M, SE4-13, image 7952",
+   "checked_for": "image 7952",
+   "result": "hit: BALANCES OF FINAL DISTRIBUTION BOOKS Mobberly, Thomas 1771 Anne Arundel Liber 6, folio 17"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://fairfieldgenealogysociety.org/Members_Only/Families/Mobley/Documents/Mobley%20Family%20Line.pdf",
+   "title": "Mobley Family Line (Fairfield Co. Chapter OGS), p. 5",
+   "checked_for": "p. 5",
+   "result": "hit: Another tract (50 acres from Isaac Plummer) and 82 acres from Richard Snowden was to be inherited by son, John. This tract of land was apparently the home place"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://fairfieldgenealogysociety.org/Members_Only/Families/Mobley/Documents/Mobley%20Family%20Line.pdf",
+   "title": "Mobley Family Line (Fairfield Co. Chapter OGS), p. 6",
+   "checked_for": "p. 6",
+   "result": "hit: On 20 Oct 1752, James Crouch gave a gift to daughter, Chloe, of 122 acres. John and Chloe had at least 6 children including: Lewis, James, Edward, Mordecai, Ann"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/clark/1850/pg0127a.txt",
+   "title": "1850 U.S. census, Charlestown Twp., Clark Co. IN, p. 130B, family 559 (USGenWeb transcription)",
+   "checked_for": "p. 130B, lines 1-8",
+   "result": "hit: Bottorff: Jacob 66 Farmer Penn; Sarah 53 Ind; James 21; Rebecca 19; Isaac 17; David 15; Madison 13; Louisa 7"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/clark/1850/indx-b.txt",
+   "title": "1850 U.S. census index, Clark Co. IN, surnames B (USGenWeb)",
+   "checked_for": "p. 52B and 130B entries",
+   "result": "hit: 52B 10 Bottorff Jacob 64 Md; 52B 11 Bottorff Rhoda 68 Virg; 130B 1 Bottorff Jacob 66 Penn"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/pioneerfamilieso00mcco",
+   "title": "Pioneer Families of Clark County, Indiana (W. H. McCoy, 1886; copied by Elizabeth Hayward, 1947)",
+   "checked_for": "typescript p. 8 (PDF page 20)",
+   "result": "hit: Simon Bottorff, Sr., was the father of this the most numerous family in Clark county. He had eight sons, viz.: Henry, John, Peter, Jacob, Samuel, Lewis, William"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://tngenweb.org/hawkins/galbraith-arthur-will/",
+   "title": "Will of Arthur Galbraith, 23 Feb 1818, Hawkins Co. TN, p. 210 (TNGenWeb transcription)",
+   "checked_for": "Will Book, p. 210",
+   "result": "hit: I constitute and appoint my two sons John Galbraith and Aeneas S. Galbraith Executors of this my last will and Testament."
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://tngenweb.org/hawkins/galbraith-joseph-will/",
+   "title": "Will of Joseph Galbraith, 26 Sep 1811, Hawkins Co. TN, p. 207 (TNGenWeb transcription)",
+   "checked_for": "Will Book, p. 207",
+   "result": "hit: I hereby constitute and appoint my two brothers Andrew Galbraith and Aeneas S. Galbraith Executors"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://tngenweb.org/hawkins/the-galbraith-family/",
+   "title": "The Galbraith Family, Hawkins County Genealogy & History (W. W. Watkins)",
+   "checked_for": "family account",
+   "result": "hit: In all likelihood he did not accompany his son Arthur down the Shenandoah Valley to Virginia"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/decatur/1850/pg0037b.txt",
+   "title": "1850 U.S. census, Clay Twp., Decatur Co. IN, p. 43b, families 255 and 256 (USGenWeb transcription)",
+   "checked_for": "p. 43b, lines 10-25, enumerated 6 Sep 1850",
+   "result": "hit: PUMPHRY 254/255: Andrew 54 Farmer NC; Elizabeth 49 Va; John 24 Ky ... PUMPHRY 255/256: Arusteal A 27 Farmer Ky; Flossy 25 Ind; Catharine 7; Andrew J 4; Samuel 2"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/chadwickshistory02chad",
+   "title": "Chadwick's History of Shelby County, Indiana (1909), Joshua S. Alley sketch",
+   "checked_for": "pp. 668-669",
+   "result": "hit: Mr. and Mrs. Cyrus Alley, grandparents of the subject of this sketch, were the parents of the following children: Joab W., August 23, 1813; ... Doddridge, Augus"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/decatur/1850/pg0046b.txt",
+   "title": "1850 U.S. census, Clay Twp., Decatur Co. IN, p. 47b, family 318 (USGenWeb transcription)",
+   "checked_for": "p. 47b, lines 22-26",
+   "result": "hit: ALLEY: Cyrus 59 Farmer Va; Charity 57 Va; Henry S 28; Jonathan 21; Mary 16"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/stagser/s500/s538/html/s538abstracts.html",
+   "title": "Carson Gibb will abstracts, S538",
+   "checked_for": "Thomas Mobberly 1769",
+   "result": "nothing: online abstracts stop at Liber 31 (1764); Libers 36-38 return 404"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/annearundelcount01burn",
+   "title": "Anne Arundel Will Book 33 (Burns)",
+   "checked_for": "Mobberly, Elder",
+   "result": "nothing in poor OCR; dates seen are 1770s, mostly 1777-79"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://usgenwebsites.org/MDFrederick/county/frederick/wills/gm_3.htm",
+   "title": "Frederick Co. will abstracts GM-3",
+   "checked_for": "John Mobley 1795",
+   "result": "nothing: page is a partial listing. GM-2, GMBR-1, RB-1 and HS-1 abstract pages also empty for Mobley and Elder"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/speccol/sc6000/sc6016/county/frederick/distrib.htm",
+   "title": "Frederick Co. distributions 1778-1784",
+   "checked_for": "Mobley, Elder",
+   "result": "nothing"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/speccol/sc6000/sc6016/county/frederick/descents.htm",
+   "title": "Frederick Co. Book of Descents 1794-1837",
+   "checked_for": "Mobley, Elder",
+   "result": "Lewis Mobley, d. 15 Oct 1806 intestate, widow Drusilla; no parentage. Only a Charles Elder"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/speccol/sc6000/sc6016/county/frederick/chancery/index.htm",
+   "title": "Frederick Co. chancery index",
+   "checked_for": "Mobley, Elder",
+   "result": "Moberly in Dorsey vs Harrison, 1826; John Elder cases; no Elijah"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/speccol/sc6000/sc6016/county/frederick/equity/js08.htm",
+   "title": "Frederick Co. equity abstracts (JS 1, 3, 8, 11-13; HS 1-3, 9; WBT 2-3; ES 3)",
+   "checked_for": "Mobley, Elder",
+   "result": "Levi, Ely, E. W. and Louisa M. Mobberly only; no Elijah Elder"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://msa.maryland.gov/msa/stagser/s1500/s1527/html/ssi1527m.html",
+   "title": "Maryland marriage references, M",
+   "checked_for": "Mobberly",
+   "result": "early Edward, John and John Jr. only"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/annearundelgentr00newm_0",
+   "title": "Anne Arundel Gentry (Newman)",
+   "checked_for": "Elijah Elder, Davidge, Mobley",
+   "result": "no Elijah Elder; Rachel Griffith m. Edward Mobley 27 Mar 1788"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/foundersofannear00warf_0",
+   "title": "Founders of Anne Arundel and Howard Counties (Warfield)",
+   "checked_for": "Elijah Elder, Mobberly",
+   "result": "no Elijah; Rezin Mobberly only"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/historyofelderfa00elde_0",
+   "title": "History of Elder Family (W. S. Elder)",
+   "checked_for": "Elijah, Davidge",
+   "result": "nothing in OCR"
+  },
+  {
+   "area": "hinge-md",
+   "url": "http://genealogytrails.com/ind/clark/marriages1800-1941.html",
+   "title": "Clark Co. IN marriages",
+   "checked_for": "Bottorff, Smyser",
+   "result": "no Jacob Bottorff, no Smyser; 1807-15 and 1815-20 pages the same"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://usgenealogyexpress.com/~ky/jefferson/ky_jeffco_wills/ky_jeffco_wills_abc.htm",
+   "title": "Jefferson Co. KY wills A-C",
+   "checked_for": "Bottorff",
+   "result": "nothing under any spelling"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/historyofohiofal02will",
+   "title": "History of the Ohio Falls Cities, vol. 2",
+   "checked_for": "Bottorff, Milton",
+   "result": "no Milton. Silas's father Jacob, native of Pennsylvania, d. 1870 in his 87th year; Henry b. Lancaster Co. PA"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/bairdshistoryofc00bair",
+   "title": "Baird's History of Clark County",
+   "checked_for": "Jacob, Milton",
+   "result": "no parentage for either"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://digital.library.in.gov/",
+   "title": "Indiana State Library, Clark Co. wills",
+   "checked_for": "Bottorff will",
+   "result": "none surfaced in one web search; collection not searched directly"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://tngenweb.org/hawkins/?p=2424",
+   "title": "Andrew Galbraith and Mary Kyle (Watkins)",
+   "checked_for": "proof of Arthur",
+   "result": "says no record of Andrew's death; no source cited for Arthur"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.us-census.org/pub/usgenweb/census/in/decatur/1830/index.txt",
+   "title": "1830 census index, Decatur Co. IN",
+   "checked_for": "Pumphrey, Alley",
+   "result": "only Doddridge Alley"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/im-isl-histories-038",
+   "title": "Biographical Record of Bartholomew County",
+   "checked_for": "Galbraith, Pumphrey, Bottorff",
+   "result": "nothing except a Reason Mobley mention"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://archive.org/details/galbraith-family-file",
+   "title": "Galbraith family file",
+   "checked_for": "Arthur, Andrew",
+   "result": "not relevant: Canadian family"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.werelate.org/",
+   "title": "WeRelate Mobberly and Galbraith pages",
+   "checked_for": "will text",
+   "result": "blocked, 403"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://www.wikitree.com/wiki/Mobberley-62",
+   "title": "WikiTree Mobberley-62",
+   "checked_for": "will text",
+   "result": "blocked, empty page"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://freepages.rootsweb.com/~lclay/genealogy/mobley.htm",
+   "title": "The Mobley Family (RootsWeb)",
+   "checked_for": "John, Thomas",
+   "result": "blocked, 403; two Bottorff RootsWeb pages also 403"
+  },
+  {
+   "area": "hinge-md",
+   "url": "https://clangalbraith.org/Genealogy/html/d0000/g0000098.html",
+   "title": "Clan Galbraith genealogy",
+   "checked_for": "Aeneas, Arthur",
+   "result": "404"
+  },
+  {
+   "area": "older-rc",
+   "url": "https://www.findagrave.com/",
+   "title": "Find a Grave memorials, read from the saved copy climb.json",
+   "checked_for": "parents of all lines",
+   "result": "Derhake, Hollander, Kruessel, Zell, Apgar and Buck extended. Homuth, Guinnane, Clark and Rohn pages have no parents. The site refused my own fetches (403)."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://auswanderer-oldenburg.de/",
+   "title": "OGF emigrant database",
+   "checked_for": "parents of Cloppenburg, Bauken, Timme, Eulenbrink",
+   "result": "No parents given. Two lead entries opened. The site rate-limited me (429) after I sent five requests at once."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://data.matricula-online.eu/en/deutschland/vechta/altenoythe-st-vitus/KB01_01/",
+   "title": "Matricula: Altenoythe and Ostbevern",
+   "checked_for": "register images",
+   "result": "Volume lists read; images refused (403). No register image was read, so there are no crops."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://archive.org/details/earlygermansofne00cham",
+   "title": "Chambers, Early Germans of New Jersey",
+   "checked_for": "David Apgar b. 1811",
+   "result": "Apgar section text-searched for David and 1811; no match."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://clintonilgenweb.org/churches/stboniface/baptisms.php",
+   "title": "St. Boniface, Germantown, Illinois, transcribed registers",
+   "checked_for": "Derhake, Hollander",
+   "result": "Derhake families found, none shown to be ours. No Hollander."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://online-ofb.de/famreport.php?ofb=wesuwe&ID=I29591&lang=en",
+   "title": "Wesuwe local family book (saved copy)",
+   "checked_for": "Wermes, Kruessel",
+   "result": "One Wermes lead; no Hermann Kruessel b. 1848 in the saved list. Live site refused access."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://archive.org/details/ahistorystjosep00unkngoog",
+   "title": "Howard, A History of St. Joseph County, Indiana, vol. 2",
+   "checked_for": "Chamberlain, Schock, Buck",
+   "result": "Freegift Chamberlain's children listed, pp. 1056-1057."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://archive.org/details/rosterofsoldiers00unse_0",
+   "title": "DAR Indiana roster, vol. 2",
+   "checked_for": "Freegift Chamberlain",
+   "result": "Entry p. 25."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://archive.org/details/historyofstjosep00chap",
+   "title": "History of St. Joseph County, Indiana (Chapman, 1880)",
+   "checked_for": "Buck, Chamberlain",
+   "result": "Names only; no parentage for our people."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://archive.org/details/stoutfamilyofdel00stre",
+   "title": "The Stout Family of Delaware",
+   "checked_for": "Richard, David and Freegift Stout",
+   "result": "David confirmed as Richard's son; no Freegift."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://www.worldchamberlaingenealogy.org/",
+   "title": "World Chamberlain Genealogical Society",
+   "checked_for": "Freegift Chamberlain",
+   "result": "Records need a member login; not used."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://stcharles.mogenweb.org/",
+   "title": "St. Charles County MOGenWeb",
+   "checked_for": "Hollander at Cottleville",
+   "result": "Script requests refused (406); the cemetery page has only outside links."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://www.sos.mo.gov/images/archives/deathcerts/1916/1916_00032883.PDF",
+   "title": "Missouri death certificate, Catharina Kloppenburg, 1916",
+   "checked_for": "her parents",
+   "result": "Refused (403); not seen."
+  },
+  {
+   "area": "older-rc",
+   "url": "https://www.ancestry.com/",
+   "title": "Ancestry and WikiTree",
+   "checked_for": "Kruessel, Apgar, Derhake",
+   "result": "Ancestry refused; WikiTree pages came back empty. Search snippets only."
+  },
+  {
+   "area": "older-rc",
+   "url": "web search",
+   "title": "General web search",
+   "checked_for": "Guinnane, Dwyer (Co. Clare), Clark, Bennett, Korting",
+   "result": "Nothing usable found. The search allowance ran out."
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LehighCountyBirths_Jacobi-Meyer_126-185.pdf",
+   "title": "Humphrey, Lehigh Co. births, Jacobi-Meyer",
+   "checked_for": "Jonathan Kuhns 1797; Maria Knauss 1782",
+   "result": "nothing; Kuntz couples of the 1790s listed. Some columns are scrambled in the text layer"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/northampton/1800/pg0571.txt",
+   "title": "1800 census, Upper Milford and Macungie",
+   "checked_for": "Kuntz, Knauss, Mohr",
+   "result": "hit; p. 581 checked on image"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/populationsc18000037unit",
+   "title": "1800 census film, roll 37",
+   "checked_for": "Kuntz, Macungie p. 581",
+   "result": "hit"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/northampton/1810/pg0111.txt",
+   "title": "1810 census, Macungie",
+   "checked_for": "Kuntz",
+   "result": "hit as \"Kirtz\", p. 128"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/populationschedu0051unix",
+   "title": "1810 census film, roll 51",
+   "checked_for": "\"Kirtz\" p. 128",
+   "result": "hit; tallies confirmed, surname reading uncertain"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-147-to-183.txt",
+   "title": "1820 census, Macungie etc.",
+   "checked_for": "Kuntz, Jonathan Kuhns, Mohr",
+   "result": "hit for Philip and Jacob Mohr Sr.; no Jonathan as head"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/lehigh/1820/pgs-184-to-221.txt",
+   "title": "1820 census, Upper Milford etc.",
+   "checked_for": "Dani, Esterly, Wagner, Mohr",
+   "result": "hit; no parentage"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/northampton/1800/pg0519.txt",
+   "title": "1800 census, Allen Twp",
+   "checked_for": "Joseph Siegfried",
+   "result": "hit"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.us-census.org/pub/usgenweb/census/pa/northampton/1800/pgo615.txt",
+   "title": "1800 census, Weisenberg",
+   "checked_for": "Daniel Knauss",
+   "result": "hit"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/populationsc18000035unit",
+   "title": "1800 census film, roll 35, Berks",
+   "checked_for": "Daniel Wisser: Greenwich pp. 604-607, Albany pp. 547-550",
+   "result": "no Daniel; John Wisser in Greenwich p. 604. A Daniel Witner there has no children"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/populationschedu0045unix",
+   "title": "1810 census film, roll 45, Berks",
+   "checked_for": "Daniel Wisser: Greenwich pp. 574-579",
+   "result": "no Daniel; Elizabeth Wieser p. 575. Daniel Witner again, no boys"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://berks.pagenweb.org/oldberkssite/wills/",
+   "title": "Berks will abstracts 1771-1825 (saved copies)",
+   "checked_for": "Wisser/Weiser",
+   "result": "John of Greenwich 1810; Daniel of Maxatawny 1821, not ours"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://catalog.archives.gov/id/54375802",
+   "title": "Davidheiser pension file W.3391, 47 images",
+   "checked_for": "Anna; children; death dates",
+   "result": "hit; Anna not named. Volunteer transcriptions used, images 24 and 35 (counting from 0) checked by eye"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/historyoflehighc02robe/page/765",
+   "title": "Roberts vol. 2, Theobald Kuntz",
+   "checked_for": "Jonathan",
+   "result": "Jonathan not listed"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/earlygermanchurc00unse",
+   "title": "Early German church records",
+   "checked_for": "Dani, Esterly",
+   "result": "Simon Peter and Philip Dani, Johann Esterli; no tie to our people"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/historyofjerusal00sali",
+   "title": "History of Jerusalem Church, Salisbury",
+   "checked_for": "Wisser, Davidheiser",
+   "result": "marriage of Benjamin Seider and Tabora Wisser, 23 Aug 1853; no parents"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/listswissemigrant01fausrich",
+   "title": "Faust, Lists of Swiss Emigrants, vol. 1",
+   "checked_for": "Stettler, Siegfried",
+   "result": "nothing in text search"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://archive.org/details/eighteencenturye0001anne",
+   "title": "Burgert, Eighteenth Century Emigrants",
+   "checked_for": "Stettler, Siegfried, Romich",
+   "result": "not readable: lending only, search returned nothing usable"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "",
+   "title": "Web searches",
+   "checked_for": "Jordan 1797 baptism; Kuntz 1832 estate; Greenwich Wisser baptism; Siegfried will; Davidheiser baptisms",
+   "result": "nothing direct"
+  },
+  {
+   "area": "hinge-pa",
+   "url": "https://www.familysearch.org/search/catalog/832080",
+   "title": "FamilySearch, Lehigh Co. estate files and court dockets",
+   "checked_for": "Kuntz, Knauss, Davidheiser estates",
+   "result": "not viewable without login"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, estate file 1108, Philip Kuntz of Macungie: administrators’ acco",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S9-QP2L",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-philip-estate",
+   "result": "used",
+   "notes": "“Advancements to the following heirs viz Elizabeth Stetler $400.00 Henry Hoffman 1500.00 Leonard Steininger 1100.00 Henry Kuntz 1600.00 George Kuntz 1600.00 Jonathan Kuntz 1600.00.” Image read."
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, estate file 1108, Philip Kuntz: inventory, 7 Feb 1832",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89S9-Q52P",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-philip-inventory",
+   "result": "used",
+   "notes": "“Bonds, payable by Jonathan Kuntz” (three, $549.55) and “Advancements to … Henry Kuntz 1600 … George Kuntz 1600 … Jonathan Kuntz 1600.” First page (3:1:3QSQ-G9S9-Q5HQ): a sleigh, a horse, a flax brake, shoemaker’s tools,"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, estate file 1108, Philip Kuntz: widow’s renunciation, 30 Jan 183",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S9-Q58Q",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-philip-widow",
+   "result": "used",
+   "notes": "Catharina Kuntz, “Widow and Relict”, asks that administration go to “Henry & George Kuntz, the two Eldest Sons”. Signed by mark. Image read."
+  },
+  {
+   "area": "kuntz",
+   "site": "Northampton Co., Pennsylvania, Deed Book, pp. 84-86: agreement of George Steininger’s heir",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92X-13N7",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-steininger-heirs",
+   "result": "used",
+   "notes": "Names Henry, George, Leonard and Daniel Steininger, “Mary Barbary Rabenold Widow, Catharina the Wife of Philip Kuntz, Margaret the Wife of John Lichtenwalner, Elizabeth the Wife of John Seip, Anna Mary the Wife of Philip"
+  },
+  {
+   "area": "kuntz",
+   "site": "Northampton Co., Pennsylvania, Orphans’ Court, 30 Jan 1799: Daniel and Magdalena Steininge",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L991-GHJP",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-steininger-guardian",
+   "result": "used",
+   "notes": "Minor children of George Steininger, late of Macungie; Daniel chose John Philip Kuntz. Machine transcript read, image not opened."
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, estate file 200, Barbara Steininger of Macungie, widow, 1817",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89S9-B98R-N",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-barbara-steininger",
+   "result": "used",
+   "notes": "Philip Kuntz administrator, bond April 1817, inventory 8 May 1817. Debtors include Philip Kuntz Sr., George, Daniel and Leonhart Steininger, Philip Hammel and Solomon Rabenold. Image read."
+  },
+  {
+   "area": "kuntz",
+   "site": "Jordan Lutheran Church, South Whitehall, register from 1740, translated by Rev. A. S. Leib",
+   "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Jordan-Lutheran-Church-Lehigh-County-South-Whitehall-Township-Church-Records_ocr.pdf",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-jordan-register",
+   "result": "used",
+   "notes": "Dewald Cuntz and Anna Maria: five sons, all baptized 27 Mar 1766, sponsors Georg Matz and wife Dorothea (p. 15). Georg and Barbara Steininger: Maria Barbara b. 16 June 1764, sponsors “Grandparents Christoph Stettler & Ba"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, Deed Book 7 p. 240: heirs of George Frederick Kuntz to Jonathan ",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-H7DC",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-deed-1823",
+   "result": "used",
+   "notes": "87 acres 95 perches in Macungie for $1,934, land patented in 1789 to Theobald Kuntz, who conveyed it to George Frederick. Bounded by land of John P. Kuntz. Image read."
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, Orphans’ Court docket pp. 442-443, 6 Sept 1822: George Frederick",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S9-Q98Z-9",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-gf-heirs",
+   "result": "used",
+   "notes": "Died intestate about 10 Jan 1822 leaving six children: George, Henry, Solomon, Elizabeth Kuder, Catharine Keck and Maria Wieder. No Jonathan. Image read."
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Co., Pennsylvania, deed, 1 Apr 1882: executor of Jonathan Kuhns to Elias Kuhns",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSJ4-8V5Z",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-elias-1882",
+   "result": "used",
+   "notes": "Leon L. Snyder, executor of the will of Jonathan Kuhns, late of Upper Macungie, to Elias Kuhns of Hereford Township, Berks County. Machine transcript read, image not opened."
+  },
+  {
+   "area": "kuntz",
+   "site": "Northampton Co., Pennsylvania, will abstracts no. 43: Leonhart Steininger, 1753",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QHV-B35R-T64N",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-leonhart-will",
+   "result": "used",
+   "notes": "“w. Anna Barbara; s. Leonhart (first born, unmarried); s. George, unmarried, to have land adj. Balser Hamans; d. Margareta. Pro. Aug 6 1753. Wit. Andrew Heberlii, Johannes Lichtenwalters.” Administration 27 Aug 1753 to t"
+  },
+  {
+   "area": "kuntz",
+   "site": "Strassburger and Hinke, Pennsylvania German Pioneers, vol. 1, list 16: ship Britannia, 21 ",
+   "url": "https://archive.org/details/pennsylvaniagerm42stra",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-britannia-1731",
+   "result": "used",
+   "notes": "“Johan Leonard Steininger 35.” He signed the declaration and the oath as Leonhart Steininger."
+  },
+  {
+   "area": "kuntz",
+   "site": "Strassburger and Hinke, Pennsylvania German Pioneers, vol. 1, lists 133C, 148C and 154C",
+   "url": "https://archive.org/details/pennsylvaniagerm42stra",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-three-theobalds",
+   "result": "used",
+   "notes": "Theobald Kuntz, Phoenix, 15 Sept 1749. Theobalt Cuntz, Edinburgh, 13 Aug 1750. Dewald Kuntz, Phoenix, 28 Aug 1750. All three signed."
+  },
+  {
+   "area": "kuntz",
+   "site": "Descendants of Hanns Steininger (Legacy report)",
+   "url": "https://alan.marvelfamily.net/wp-content/uploads/2024/07/Hannas-Steininger-10-Generations.pdf",
+   "checked_for": "Kuntz and Steininger parentage: SRC-kz-steininger-compiled",
+   "result": "used",
+   "notes": "Gives Leonhard as baptized at Ilsfeld, Württemberg, 27 May 1696, son of Hanns Michael Steininger and Anna Maria Barbara Hauser. Cites no sources."
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh estate files, film 005549593",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9S9-QPLG",
+   "checked_for": "File 1108, Philip Kuntz",
+   "result": "found",
+   "notes": "Machine search misses it; found by paging to images 673-681"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh wills",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89S9-5979-5",
+   "checked_for": "Will of Jacob Kuntz, 7 Nov 1818, proved Jan 1832",
+   "result": "found",
+   "notes": "Machine transcript names ten children, no Jonathan"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh Orphans’ Court docket, 5 Feb 1819",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9S9-7973",
+   "checked_for": "Heirs of John Henry Kuntz",
+   "result": "found",
+   "notes": "Four children: Henry, Margaret, George, Michael; no Jonathan. Transcript only"
+  },
+  {
+   "area": "kuntz",
+   "site": "Lehigh grantor and grantee deed indexes",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3J-ZSMK",
+   "checked_for": "Deeds between Philip Kuntz and his sons",
+   "result": "found",
+   "notes": "One recorded: Philip to Henry, 7 June 1823"
+  },
+  {
+   "area": "kuntz",
+   "site": "GEDBAS",
+   "url": "https://www.gedbas.genealogy.net/person/show/1402419138",
+   "checked_for": "Johann Theobald Kuntz",
+   "result": "not read",
+   "notes": "Page blocks automated reading"
+  }
+ ],
+ "directories": [
+  {
+   "site": "accessgenealogy.com",
+   "url": "https://accessgenealogy.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "Home page opens but the Kansas, Pennsylvania and Missouri pages returned 403."
+  },
+  {
+   "site": "ahgp.org",
+   "url": "https://ahgp.org/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://ahgp.org/ks/kansas-history-genealogy.html",
+   "why": "Links to Marshall Co. KS pages. No county-level links seen for our PA or IL lines."
+  },
+  {
+   "site": "familyhistoryconnections.org.au",
+   "url": "https://www.familyhistoryconnections.org.au/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "Australian society; none of our places."
+  },
+  {
+   "site": "coraweb.com.au",
+   "url": "https://coraweb.com.au/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://coraweb.com.au/websites/clare/",
+   "why": "Australian link list. Its Clare page only points to other sites."
+  },
+  {
+   "site": "blacksheepancestors.com",
+   "url": "https://blacksheepancestors.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://blacksheepancestors.com/united-states/missouri/",
+   "why": "Prison and asylum indexes; no Farmington State Hospital index for Henry Kloppenburg, who died in St. Francois Co."
+  },
+  {
+   "site": "cyndislist.com",
+   "url": "https://www.cyndislist.com/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://www.cyndislist.com/us/il/counties/cook/",
+   "why": "Good link lists for Cook IL and St. Louis MO (/us/mo/counties/st-louis/), and Czech (/czech/)."
+  },
+  {
+   "site": "familysearch.org",
+   "url": "https://www.familysearch.org/en/wiki/",
+   "status": "blocked",
+   "useful": true,
+   "best_page": null,
+   "why": "Refused automated access. Worth opening in a normal browser for Cook, St. Louis, Marshall KS and Clare."
+  },
+  {
+   "site": "genealogybranches.com",
+   "url": "https://www.genealogybranches.com/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://www.genealogybranches.com/chicago-genealogy.html",
+   "why": "Best Cook Co. page: death and marriage indexes, Catholic registers, and Chicago voter registers 1888-1892, which can show naturalization for the Rohns."
+  },
+  {
+   "site": "genealogytrails.com",
+   "url": "https://genealogytrails.com/",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "HTTP 406 on the home page and on the Marshall KS and Cook IL pages."
+  },
+  {
+   "site": "genuki.org.uk",
+   "url": "https://www.genuki.org.uk/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://www.genuki.org.uk/big/irl/CLA",
+   "why": "County Clare parish and source guide."
+  },
+  {
+   "site": "germanroots.com",
+   "url": "https://www.germanroots.com/",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "HTTP 406."
+  },
+  {
+   "site": "igp-web.com",
+   "url": "https://www.igp-web.com/IGPArchives/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://www.igp-web.com/IGPArchives/ire/clare/",
+   "why": "Free Clare transcriptions; checked for Guinnane and Dwyer without a match."
+  },
+  {
+   "site": "irish-genealogy-toolkit.com",
+   "url": "https://www.irish-genealogy-toolkit.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "General how-to; no Clare page found."
+  },
+  {
+   "site": "jewishgen.org",
+   "url": "https://www.jewishgen.org/InfoFiles/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "Jewish research guides; our lines are Catholic and Lutheran."
+  },
+  {
+   "site": "ldsgenealogy.com",
+   "url": "https://ldsgenealogy.com/dir/",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "403. Search results show it has pages for Blue Rapids KS, Florissant MO and Flint Hill MO; try in a browser."
+  },
+  {
+   "site": "linkpendium.com",
+   "url": "https://linkpendium.com/m",
+   "status": "dead",
+   "useful": false,
+   "best_page": null,
+   "why": "404 for this address, the site root and the county pages tried."
+  },
+  {
+   "site": "newhorizonsgenealogicalservices.com",
+   "url": "https://www.newhorizonsgenealogicalservices.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "New England and New York colonial material."
+  },
+  {
+   "site": "newspaperfinder.com",
+   "url": "https://newspaperfinder.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://newspaperfinder.com/catalog/",
+   "why": "Catalogue of newspaper sites; nothing specific to our lines."
+  },
+  {
+   "site": "ongenealogy.com",
+   "url": "https://www.ongenealogy.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://www.ongenealogy.com/states/illinois/",
+   "why": "General link directory; weaker than Cyndi's List."
+  },
+  {
+   "site": "militaryindexes.com",
+   "url": "https://www.militaryindexes.com/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://www.militaryindexes.com/worldwarone/",
+   "why": "Links to WWI draft databases, mostly on login sites."
+  },
+  {
+   "site": "deathindexes.com",
+   "url": "https://www.deathindexes.com/",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "403 on the home, Missouri and Cook pages. Would serve both; try in a browser."
+  },
+  {
+   "site": "germanroots.com",
+   "url": "https://www.germanroots.com/naturalization.html",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "HTTP 406."
+  },
+  {
+   "site": "theancestorhunt.com",
+   "url": "https://theancestorhunt.com/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://theancestorhunt.com/newspapers.html",
+   "why": "Free newspaper links by state; also /naturalization-records.html."
+  },
+  {
+   "site": "olivetreegenealogy.com",
+   "url": "https://www.olivetreegenealogy.com/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://www.olivetreegenealogy.com/usa/Pennsylvania.shtml",
+   "why": "Pennsylvania links, plus Palatine pages (/pal/index.shtml) for the Lehigh and Berks lines."
+  },
+  {
+   "site": "theoriginalrecord.com",
+   "url": "https://www.theoriginalrecord.com/",
+   "status": "blocked",
+   "useful": false,
+   "best_page": null,
+   "why": "403."
+  },
+  {
+   "site": "ukbmd.org.uk",
+   "url": "https://www.ukbmd.org.uk/",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "UK civil registration; none of our lines."
+  },
+  {
+   "site": "usgenweb.org",
+   "url": "https://usgenweb.org/",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://stcharles.mogenweb.org/marriages.html",
+   "why": "Most productive directory: its Missouri county sites supplied the Flint Hill church indexes and the Social Security list. Also https://www.ksgenweb.org/KSMarshall/ and https://cook.illinoisgenweb.org/."
+  },
+  {
+   "site": "cooganresearchgroup.com",
+   "url": "https://cooganresearchgroup.com/crg/index.htm",
+   "status": "opened",
+   "useful": false,
+   "best_page": null,
+   "why": "Coogan surname only."
+  },
+  {
+   "site": "en.wikipedia.org",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives",
+   "status": "opened",
+   "useful": true,
+   "best_page": "https://en.wikipedia.org/wiki/Wikipedia:List_of_online_newspaper_archives#Illinois",
+   "why": "Finding aid by state; Kansas, Missouri and Pennsylvania sections too."
+  },
+  {
+   "site": "worldgenweb.org",
+   "url": "https://www.worldgenweb.org/",
+   "status": "opened",
+   "useful": false,
+   "best_page": "https://www.worldgenweb.net/ireland",
+   "why": "Thin country pages; Czech, German and Italian pages are also only links."
+  }
+ ]
+}

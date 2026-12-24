@@ -1,0 +1,1630 @@
+{
+ "Allentown, Lehigh Co., PA": {
+  "lat": 40.593648,
+  "lon": -75.478393,
+  "prec": "town",
+  "name": "Allentown, PA"
+ },
+ "Allentown, Lehigh County, Pennsylvania": {
+  "lat": 40.593648,
+  "lon": -75.478393,
+  "prec": "town",
+  "name": "Allentown, PA"
+ },
+ "Allentown, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.593648,
+  "lon": -75.478393,
+  "prec": "town",
+  "name": "Allentown, PA"
+ },
+ "Allentown, PA": {
+  "lat": 40.593648,
+  "lon": -75.478393,
+  "prec": "town",
+  "name": "Allentown, PA"
+ },
+ "Altenoythe, Friesoythe, Oldenburg, Germany": {
+  "lat": 53.035,
+  "lon": 7.881,
+  "prec": "town",
+  "name": "Altenoythe, Oldenburg"
+ },
+ "Anne Arundel County, Maryland": {
+  "lat": 38.991617,
+  "lon": -76.560894,
+  "prec": "county",
+  "name": "Anne Arundel Co., MD"
+ },
+ "Anne Arundel County, Maryland, USA": {
+  "lat": 38.991617,
+  "lon": -76.560894,
+  "prec": "county",
+  "name": "Anne Arundel Co., MD"
+ },
+ "Astor, Lake County, Florida, USA": {
+  "lat": 29.163834,
+  "lon": -81.534621,
+  "prec": "town",
+  "name": "Astor, FL"
+ },
+ "Aurora, IL": {
+  "lat": 41.763455,
+  "lon": -88.290099,
+  "prec": "town",
+  "name": "Aurora, IL"
+ },
+ "Austria": {
+  "lat": 47.6,
+  "lon": 14.1,
+  "prec": "country",
+  "name": "Austria"
+ },
+ "Baltimore County, Maryland": {
+  "lat": 39.300032,
+  "lon": -76.610476,
+  "prec": "county",
+  "name": "Baltimore Co., MD"
+ },
+ "Bartholomew County, Indiana, USA": {
+  "lat": 39.205843,
+  "lon": -85.897999,
+  "prec": "county",
+  "name": "Bartholomew Co., IN"
+ },
+ "Batavia, Jefferson County, Iowa": {
+  "lat": 40.994954,
+  "lon": -92.167346,
+  "prec": "town",
+  "name": "Batavia, IA"
+ },
+ "Bath, Northampton Co., PA": {
+  "lat": 40.726,
+  "lon": -75.394,
+  "prec": "town",
+  "name": "Bath, PA"
+ },
+ "Bath, Northampton County, Pennsylvania": {
+  "lat": 40.726,
+  "lon": -75.394,
+  "prec": "town",
+  "name": "Bath, PA"
+ },
+ "Bath, Northampton County, Pennsylvania, USA": {
+  "lat": 40.726,
+  "lon": -75.394,
+  "prec": "town",
+  "name": "Bath, PA"
+ },
+ "Beech Grove, Marion County, Indiana, USA": {
+  "lat": 39.715669,
+  "lon": -86.087018,
+  "prec": "town",
+  "name": "Beech Grove, IN"
+ },
+ "Bentonsport, Van Buren County, Iowa": {
+  "lat": 40.754117,
+  "lon": -91.952943,
+  "prec": "county",
+  "name": "Van Buren Co., IA",
+  "note": "'Bentonsport' not located; shown at county level"
+ },
+ "Bentonsport, Van Buren County, Iowa, USA": {
+  "lat": 40.754117,
+  "lon": -91.952943,
+  "prec": "county",
+  "name": "Van Buren Co., IA",
+  "note": "'Bentonsport' not located; shown at county level"
+ },
+ "Berks Co., PA": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA"
+ },
+ "Berks County, PA": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA"
+ },
+ "Berks County, Pennsylvania": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA"
+ },
+ "Berks County, Pennsylvania, USA": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA"
+ },
+ "Bethlehem, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.626424,
+  "lon": -75.367898,
+  "prec": "town",
+  "name": "Bethlehem, PA"
+ },
+ "Bethlehem, Northampton County, Pennsylvania": {
+  "lat": 40.626424,
+  "lon": -75.367898,
+  "prec": "town",
+  "name": "Bethlehem, PA"
+ },
+ "Bethlehem, Northampton County, Pennsylvania, USA": {
+  "lat": 40.626424,
+  "lon": -75.367898,
+  "prec": "town",
+  "name": "Bethlehem, PA"
+ },
+ "Blue Rapids, Marshall Co., KS": {
+  "lat": 39.678439,
+  "lon": -96.658901,
+  "prec": "town",
+  "name": "Blue Rapids, KS"
+ },
+ "Blue Rapids, Marshall County, Kansas, USA": {
+  "lat": 39.678439,
+  "lon": -96.658901,
+  "prec": "town",
+  "name": "Blue Rapids, KS"
+ },
+ "Bohemia (Austria-Hungary)": {
+  "lat": 49.9,
+  "lon": 14.6,
+  "prec": "region",
+  "name": "Bohemia"
+ },
+ "Boyertown, Berks County, Pennsylvania": {
+  "lat": 40.33233,
+  "lon": -75.637478,
+  "prec": "town",
+  "name": "Boyertown, PA"
+ },
+ "Boyertown, Berks County, Pennsylvania, USA": {
+  "lat": 40.33233,
+  "lon": -75.637478,
+  "prec": "town",
+  "name": "Boyertown, PA"
+ },
+ "Breinigsville, Lehigh County, Pennsylvania": {
+  "lat": 40.538903,
+  "lon": -75.634783,
+  "prec": "town",
+  "name": "Breinigsville, PA"
+ },
+ "Breinigsville, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.538903,
+  "lon": -75.634783,
+  "prec": "town",
+  "name": "Breinigsville, PA"
+ },
+ "Brookville, Montgomery County, Ohio, USA": {
+  "lat": 39.839533,
+  "lon": -84.417347,
+  "prec": "town",
+  "name": "Brookville, OH"
+ },
+ "Burney, Decatur County, Indiana": {
+  "lat": 39.318098,
+  "lon": -85.639796,
+  "prec": "town",
+  "name": "Burney, IN"
+ },
+ "Burney, Decatur County, Indiana, USA": {
+  "lat": 39.318098,
+  "lon": -85.639796,
+  "prec": "town",
+  "name": "Burney, IN"
+ },
+ "Caccamo, Città Metropolitana di Palermo, Sicilia": {
+  "lat": 37.932,
+  "lon": 13.664,
+  "prec": "town",
+  "name": "Caccamo, Sicily"
+ },
+ "Caccamo, Città Metropolitana di Palermo, Sicilia, Italy": {
+  "lat": 37.932,
+  "lon": 13.664,
+  "prec": "town",
+  "name": "Caccamo, Sicily"
+ },
+ "Caccamo, Palermo, Sicily, Italy": {
+  "lat": 37.932,
+  "lon": 13.664,
+  "prec": "town",
+  "name": "Caccamo, Sicily"
+ },
+ "Cambridge City, Wayne County, Indiana, USA": {
+  "lat": 39.812084,
+  "lon": -85.17082,
+  "prec": "town",
+  "name": "Cambridge City, IN"
+ },
+ "Cedarbrook County Home, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.609,
+  "lon": -75.56,
+  "prec": "town",
+  "name": "Cedarbrook, South Whitehall Twp., PA"
+ },
+ "Cedarbrook, South Whitehall Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.609,
+  "lon": -75.56,
+  "prec": "town",
+  "name": "Cedarbrook, South Whitehall Twp., PA"
+ },
+ "Chapman, Northampton Co., PA": {
+  "lat": 40.759951,
+  "lon": -75.400558,
+  "prec": "town",
+  "name": "Chapman, PA"
+ },
+ "Chapman, Northampton County, Pennsylvania, USA": {
+  "lat": 40.759951,
+  "lon": -75.400558,
+  "prec": "town",
+  "name": "Chapman, PA"
+ },
+ "Charlestown Township, Clark County, Indiana, USA": {
+  "lat": 38.463706,
+  "lon": -85.651947,
+  "prec": "township",
+  "name": "Charlestown Twp., IN"
+ },
+ "Charlestown, Clark County, Indiana, USA": {
+  "lat": 38.429839,
+  "lon": -85.670366,
+  "prec": "town",
+  "name": "Charlestown, IN"
+ },
+ "Chautauqua County, New York, USA": {
+  "lat": 42.304216,
+  "lon": -79.407595,
+  "prec": "county",
+  "name": "Chautauqua Co., NY"
+ },
+ "Chicago Heights area, Cook County, Illinois, USA": {
+  "lat": 41.510685,
+  "lon": -87.634672,
+  "prec": "town",
+  "name": "Chicago Heights, IL"
+ },
+ "Chicago Heights, Cook Co., IL": {
+  "lat": 41.510685,
+  "lon": -87.634672,
+  "prec": "town",
+  "name": "Chicago Heights, IL"
+ },
+ "Chicago Heights, Cook Co., Illinois, USA": {
+  "lat": 41.510685,
+  "lon": -87.634672,
+  "prec": "town",
+  "name": "Chicago Heights, IL"
+ },
+ "Chicago Heights, Cook County, Illinois, USA": {
+  "lat": 41.510685,
+  "lon": -87.634672,
+  "prec": "town",
+  "name": "Chicago Heights, IL"
+ },
+ "Chicago, Cook Co., IL": {
+  "lat": 41.837045,
+  "lon": -87.684939,
+  "prec": "town",
+  "name": "Chicago, IL"
+ },
+ "Chicago, Cook Co., Illinois, USA": {
+  "lat": 41.837045,
+  "lon": -87.684939,
+  "prec": "town",
+  "name": "Chicago, IL"
+ },
+ "Chicago, Cook County, Illinois": {
+  "lat": 41.837045,
+  "lon": -87.684939,
+  "prec": "town",
+  "name": "Chicago, IL"
+ },
+ "Chicago, Cook County, Illinois, USA": {
+  "lat": 41.837045,
+  "lon": -87.684939,
+  "prec": "town",
+  "name": "Chicago, IL"
+ },
+ "Christiansburg, Brown County, Indiana": {
+  "lat": 39.195113,
+  "lon": -86.230121,
+  "prec": "county",
+  "name": "Brown Co., IN",
+  "note": "'Christiansburg' not located; shown at county level"
+ },
+ "Clark Co., Indiana": {
+  "lat": 38.476217,
+  "lon": -85.711122,
+  "prec": "county",
+  "name": "Clark Co., IN"
+ },
+ "Clark County, Indiana, USA": {
+  "lat": 38.476217,
+  "lon": -85.711122,
+  "prec": "county",
+  "name": "Clark Co., IN"
+ },
+ "Clay Township, Decatur County, Indiana": {
+  "lat": 39.312837,
+  "lon": -85.618728,
+  "prec": "township",
+  "name": "Clay Twp., IN"
+ },
+ "Clay Township, Decatur County, Indiana, USA": {
+  "lat": 39.312837,
+  "lon": -85.618728,
+  "prec": "township",
+  "name": "Clay Twp., IN"
+ },
+ "Clermont County, Ohio, USA": {
+  "lat": 39.052054,
+  "lon": -84.149485,
+  "prec": "county",
+  "name": "Clermont Co., OH"
+ },
+ "Clifty Township, Bartholomew County, Indiana, USA": {
+  "lat": 39.22532,
+  "lon": -85.73221,
+  "prec": "township",
+  "name": "Clifty Twp., IN"
+ },
+ "Clinton County, Indiana, USA": {
+  "lat": 40.305944,
+  "lon": -86.477567,
+  "prec": "county",
+  "name": "Clinton Co., IN"
+ },
+ "Colmberg, Ansbach, Germany": {
+  "lat": 49.355,
+  "lon": 10.409,
+  "prec": "town",
+  "name": "Colmberg, near Ansbach"
+ },
+ "Columbus, Bartholomew County, Indiana, USA": {
+  "lat": 39.208684,
+  "lon": -85.919059,
+  "prec": "town",
+  "name": "Columbus, IN"
+ },
+ "Connecticut, USA": {
+  "lat": 41.65,
+  "lon": -72.73,
+  "prec": "state",
+  "name": "Connecticut"
+ },
+ "Coopersburg, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.510368,
+  "lon": -75.39192,
+  "prec": "town",
+  "name": "Coopersburg, PA"
+ },
+ "Coudersport, Potter Co., PA": {
+  "lat": 41.775844,
+  "lon": -78.016038,
+  "prec": "town",
+  "name": "Coudersport, PA"
+ },
+ "Coudersport, Potter County, Pennsylvania, USA": {
+  "lat": 41.775844,
+  "lon": -78.016038,
+  "prec": "town",
+  "name": "Coudersport, PA"
+ },
+ "County Clare, Ireland (per family trees)": {
+  "lat": 52.86,
+  "lon": -8.98,
+  "prec": "county",
+  "name": "Co. Clare, Ireland"
+ },
+ "Dale, Berks County, Pennsylvania, USA": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA",
+  "note": "'Dale' not located; shown at county level"
+ },
+ "Dayton, Montgomery County, Ohio": {
+  "lat": 39.784743,
+  "lon": -84.199632,
+  "prec": "town",
+  "name": "Dayton, OH"
+ },
+ "Dayton, Montgomery County, Ohio, USA": {
+  "lat": 39.784743,
+  "lon": -84.199632,
+  "prec": "town",
+  "name": "Dayton, OH"
+ },
+ "DeLand, Volusia County, Florida": {
+  "lat": 29.022663,
+  "lon": -81.286498,
+  "prec": "town",
+  "name": "DeLand, FL"
+ },
+ "Decatur County, Indiana, USA": {
+  "lat": 39.30598,
+  "lon": -85.499831,
+  "prec": "county",
+  "name": "Decatur Co., IN"
+ },
+ "Durant, Bryan County, Oklahoma": {
+  "lat": 33.995153,
+  "lon": -96.39254,
+  "prec": "town",
+  "name": "Durant, OK"
+ },
+ "East Liverpool, Columbiana County, Ohio, USA": {
+  "lat": 40.632996,
+  "lon": -80.567393,
+  "prec": "town",
+  "name": "East Liverpool, OH"
+ },
+ "Egypt, Lehigh County, Pennsylvania": {
+  "lat": 40.685278,
+  "lon": -75.533025,
+  "prec": "town",
+  "name": "Egypt, PA"
+ },
+ "Elkhart, Elkhart County, Indiana, USA": {
+  "lat": 41.691543,
+  "lon": -85.962248,
+  "prec": "town",
+  "name": "Elkhart, IN"
+ },
+ "Elyria, Lorain County, Ohio, USA": {
+  "lat": 41.372778,
+  "lon": -82.108009,
+  "prec": "town",
+  "name": "Elyria, OH"
+ },
+ "Emmaus, Lehigh County, Pennsylvania": {
+  "lat": 40.535188,
+  "lon": -75.497883,
+  "prec": "town",
+  "name": "Emmaus, PA"
+ },
+ "Emmaus, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.535188,
+  "lon": -75.497883,
+  "prec": "town",
+  "name": "Emmaus, PA"
+ },
+ "Erwitte, Kreis Soest, Nordrhein-Westfalen, Germany": {
+  "lat": 51.614,
+  "lon": 8.34,
+  "prec": "town",
+  "name": "Erwitte, Westphalia"
+ },
+ "Evergreen Park, Cook County, Illinois": {
+  "lat": 41.721275,
+  "lon": -87.701334,
+  "prec": "town",
+  "name": "Evergreen Park, IL"
+ },
+ "Florissant, St. Louis County, Missouri": {
+  "lat": 38.799725,
+  "lon": -90.327076,
+  "prec": "town",
+  "name": "Florissant, MO"
+ },
+ "Florissant, St. Louis County, Missouri, USA": {
+  "lat": 38.799725,
+  "lon": -90.327076,
+  "prec": "town",
+  "name": "Florissant, MO"
+ },
+ "Fogelsville, Lehigh Co., PA": {
+  "lat": 40.583,
+  "lon": -75.632,
+  "prec": "town",
+  "name": "Fogelsville, PA"
+ },
+ "Fogelsville, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.583,
+  "lon": -75.632,
+  "prec": "town",
+  "name": "Fogelsville, PA"
+ },
+ "Frankfort, Clinton County, Indiana": {
+  "lat": 40.281025,
+  "lon": -86.521254,
+  "prec": "town",
+  "name": "Frankfort, IN"
+ },
+ "Frederick County, Maryland": {
+  "lat": 39.470177,
+  "lon": -77.397636,
+  "prec": "county",
+  "name": "Frederick Co., MD"
+ },
+ "Frederick County, Maryland, USA": {
+  "lat": 39.470177,
+  "lon": -77.397636,
+  "prec": "county",
+  "name": "Frederick Co., MD"
+ },
+ "Frederick, Frederick County, Maryland": {
+  "lat": 39.434089,
+  "lon": -77.414539,
+  "prec": "town",
+  "name": "Frederick, MD"
+ },
+ "Friesoythe, Oldenburg, Germany": {
+  "lat": 53.021,
+  "lon": 7.859,
+  "prec": "town",
+  "name": "Friesoythe, Oldenburg"
+ },
+ "Fullerton, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.630707,
+  "lon": -75.480152,
+  "prec": "town",
+  "name": "Fullerton, PA"
+ },
+ "German Township, St. Joseph County, Indiana, USA": {
+  "lat": 41.726729,
+  "lon": -86.30752,
+  "prec": "township",
+  "name": "German Twp., IN"
+ },
+ "Germany": {
+  "lat": 51.2,
+  "lon": 10.4,
+  "prec": "country",
+  "name": "Germany"
+ },
+ "Gilead, Miami County, Indiana": {
+  "lat": 40.772883,
+  "lon": -86.044258,
+  "prec": "county",
+  "name": "Miami Co., IN",
+  "note": "'Gilead' not located; shown at county level"
+ },
+ "Glenwood, Cook County, Illinois": {
+  "lat": 41.541017,
+  "lon": -87.611759,
+  "prec": "town",
+  "name": "Glenwood, IL"
+ },
+ "Greensburg, Decatur County, Indiana": {
+  "lat": 39.351019,
+  "lon": -85.501189,
+  "prec": "town",
+  "name": "Greensburg, IN"
+ },
+ "Greensburg, Decatur County, Indiana, USA": {
+  "lat": 39.351019,
+  "lon": -85.501189,
+  "prec": "town",
+  "name": "Greensburg, IN"
+ },
+ "Greenwich Township, Berks County, Pennsylvania, USA": {
+  "lat": 40.562619,
+  "lon": -75.82859,
+  "prec": "township",
+  "name": "Greenwich Twp., PA"
+ },
+ "Greenwood, Johnson County, Indiana": {
+  "lat": 39.60299,
+  "lon": -86.108505,
+  "prec": "town",
+  "name": "Greenwood, IN"
+ },
+ "Guthsville, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Guthsville' not located; shown at county level"
+ },
+ "Hackensack, Bergen Co., NJ": {
+  "lat": 40.889398,
+  "lon": -74.045698,
+  "prec": "town",
+  "name": "Hackensack, NJ"
+ },
+ "Hackensack, Bergen County, New Jersey, USA": {
+  "lat": 40.889398,
+  "lon": -74.045698,
+  "prec": "town",
+  "name": "Hackensack, NJ"
+ },
+ "Hamlet, Starke County, Indiana": {
+  "lat": 41.379372,
+  "lon": -86.583216,
+  "prec": "town",
+  "name": "Hamlet, IN"
+ },
+ "Harrison, Boone County, Arkansas, USA": {
+  "lat": 36.242592,
+  "lon": -93.11765,
+  "prec": "town",
+  "name": "Harrison, AR"
+ },
+ "Hartsville, Bartholomew County, Indiana": {
+  "lat": 39.266964,
+  "lon": -85.699189,
+  "prec": "town",
+  "name": "Hartsville, IN"
+ },
+ "Hartsville, Bartholomew County, Indiana, USA": {
+  "lat": 39.266964,
+  "lon": -85.699189,
+  "prec": "town",
+  "name": "Hartsville, IN"
+ },
+ "Haw Creek Township, Bartholomew County, Indiana": {
+  "lat": 39.30391,
+  "lon": -85.733296,
+  "prec": "township",
+  "name": "Haw Creek Twp., IN"
+ },
+ "Haw Creek Township, Bartholomew County, Indiana, USA": {
+  "lat": 39.30391,
+  "lon": -85.733296,
+  "prec": "township",
+  "name": "Haw Creek Twp., IN"
+ },
+ "Hawkins County, Tennessee": {
+  "lat": 36.452089,
+  "lon": -82.931485,
+  "prec": "county",
+  "name": "Hawkins Co., TN"
+ },
+ "Hawkins County, Tennessee, USA": {
+  "lat": 36.452089,
+  "lon": -82.931485,
+  "prec": "county",
+  "name": "Hawkins Co., TN"
+ },
+ "Heetberg, Markhausen, Friesoythe, Oldenburg, Germany": {
+  "lat": 52.943,
+  "lon": 7.835,
+  "prec": "township",
+  "name": "Heetberg, Markhausen parish, Oldenburg"
+ },
+ "Heidelberg Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.704655,
+  "lon": -75.699722,
+  "prec": "township",
+  "name": "Heidelberg Twp., PA"
+ },
+ "Hillsborough County, Florida, USA": {
+  "lat": 27.893154,
+  "lon": -82.379991,
+  "prec": "county",
+  "name": "Hillsborough Co., FL"
+ },
+ "Hohefeld, Altenoythe, Friesoythe, Oldenburg, Germany": {
+  "lat": 53.039,
+  "lon": 7.901,
+  "prec": "town",
+  "name": "Hohefeld, Altenoythe parish, Oldenburg"
+ },
+ "Hope, Bartholomew County, Indiana": {
+  "lat": 39.299263,
+  "lon": -85.765976,
+  "prec": "town",
+  "name": "Hope, IN"
+ },
+ "Hope, Bartholomew County, Indiana, USA": {
+  "lat": 39.299263,
+  "lon": -85.765976,
+  "prec": "town",
+  "name": "Hope, IN"
+ },
+ "Hopkins, Nodaway County, Missouri": {
+  "lat": 40.551183,
+  "lon": -94.816961,
+  "prec": "town",
+  "name": "Hopkins, MO"
+ },
+ "Hopkins, Nodaway County, Missouri, USA": {
+  "lat": 40.551183,
+  "lon": -94.816961,
+  "prec": "town",
+  "name": "Hopkins, MO"
+ },
+ "Huffs Church, Berks County, Pennsylvania": {
+  "lat": 40.413957,
+  "lon": -75.92686,
+  "prec": "county",
+  "name": "Berks Co., PA",
+  "note": "'Huffs Church' not located; shown at county level"
+ },
+ "Hunterdon County, New Jersey, USA": {
+  "lat": 40.565283,
+  "lon": -74.911969,
+  "prec": "county",
+  "name": "Hunterdon Co., NJ"
+ },
+ "Illinois, USA": {
+  "lat": 40.0,
+  "lon": -89.2,
+  "prec": "state",
+  "name": "Illinois"
+ },
+ "Indiana": {
+  "lat": 39.9,
+  "lon": -86.3,
+  "prec": "state",
+  "name": "Indiana"
+ },
+ "Indiana, USA": {
+  "lat": 39.9,
+  "lon": -86.3,
+  "prec": "state",
+  "name": "Indiana"
+ },
+ "Indianapolis, Indiana": {
+  "lat": 39.776664,
+  "lon": -86.145935,
+  "prec": "town",
+  "name": "Indianapolis, IN"
+ },
+ "Indianapolis, Marion Co., IN": {
+  "lat": 39.776664,
+  "lon": -86.145935,
+  "prec": "town",
+  "name": "Indianapolis, IN"
+ },
+ "Indianapolis, Marion County, Indiana": {
+  "lat": 39.776664,
+  "lon": -86.145935,
+  "prec": "town",
+  "name": "Indianapolis, IN"
+ },
+ "Indianapolis, Marion County, Indiana, USA": {
+  "lat": 39.776664,
+  "lon": -86.145935,
+  "prec": "town",
+  "name": "Indianapolis, IN"
+ },
+ "Ireland": {
+  "lat": 53.4,
+  "lon": -7.9,
+  "prec": "country",
+  "name": "Ireland"
+ },
+ "Italy": {
+  "lat": 42.8,
+  "lon": 12.8,
+  "prec": "country",
+  "name": "Italy"
+ },
+ "Ittlingen, Germany": {
+  "lat": 49.196,
+  "lon": 8.927,
+  "prec": "town",
+  "name": "Ittlingen, near Heilbronn"
+ },
+ "Jackson County, Indiana, USA": {
+  "lat": 38.911957,
+  "lon": -86.042516,
+  "prec": "county",
+  "name": "Jackson Co., IN"
+ },
+ "Jefferson County, Indiana, USA": {
+  "lat": 38.783604,
+  "lon": -85.44009,
+  "prec": "county",
+  "name": "Jefferson Co., IN"
+ },
+ "Jefferson County, Iowa, USA": {
+  "lat": 41.006376,
+  "lon": -91.966628,
+  "prec": "county",
+  "name": "Jefferson Co., IA"
+ },
+ "Jefferson County, Kentucky": {
+  "lat": 38.189532,
+  "lon": -85.657624,
+  "prec": "county",
+  "name": "Jefferson Co., KY"
+ },
+ "Kansas": {
+  "lat": 38.5,
+  "lon": -98.4,
+  "prec": "state",
+  "name": "Kansas"
+ },
+ "Kent Island, Queen Anne's County, Maryland": {
+  "lat": 39.040693,
+  "lon": -76.082405,
+  "prec": "county",
+  "name": "Queen Anne's Co., MD",
+  "note": "'Kent Island' not located; shown at county level"
+ },
+ "Kentucky": {
+  "lat": 37.5,
+  "lon": -85.3,
+  "prec": "state",
+  "name": "Kentucky"
+ },
+ "Kentucky, USA": {
+  "lat": 37.5,
+  "lon": -85.3,
+  "prec": "state",
+  "name": "Kentucky"
+ },
+ "Knox, Starke County, Indiana, USA": {
+  "lat": 41.291003,
+  "lon": -86.621247,
+  "prec": "town",
+  "name": "Knox, IN"
+ },
+ "Kokomo, Howard County, Indiana, USA": {
+  "lat": 40.464011,
+  "lon": -86.127349,
+  "prec": "town",
+  "name": "Kokomo, IN"
+ },
+ "Lake Township, Cook County, Illinois, USA": {
+  "lat": 41.79,
+  "lon": -87.65,
+  "prec": "township",
+  "name": "Lake Township (now Chicago’s South Side)"
+ },
+ "Lancaster County, Pennsylvania": {
+  "lat": 40.041992,
+  "lon": -76.250198,
+  "prec": "county",
+  "name": "Lancaster Co., PA"
+ },
+ "Lehigh County, Pennsylvania, USA": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA"
+ },
+ "Lemay Township, St. Louis County, Missouri": {
+  "lat": 38.517637,
+  "lon": -90.294569,
+  "prec": "township",
+  "name": "Lemay Twp., MO"
+ },
+ "Lindale, Smith County, Texas": {
+  "lat": 32.494132,
+  "lon": -95.407344,
+  "prec": "town",
+  "name": "Lindale, TX"
+ },
+ "Longview, Cowlitz County, Washington, USA": {
+  "lat": 46.145707,
+  "lon": -122.964299,
+  "prec": "town",
+  "name": "Longview, WA"
+ },
+ "Lower Macungie Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.532912,
+  "lon": -75.56745,
+  "prec": "township",
+  "name": "Lower Macungie Twp., PA"
+ },
+ "Lower Macungie Twp, Lehigh Co., PA": {
+  "lat": 40.532912,
+  "lon": -75.56745,
+  "prec": "township",
+  "name": "Lower Macungie Twp., PA"
+ },
+ "Lower Milford Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.468158,
+  "lon": -75.476715,
+  "prec": "township",
+  "name": "Lower Milford Twp., PA"
+ },
+ "Lower Southampton Township, Bucks County, Pennsylvania": {
+  "lat": 40.154812,
+  "lon": -74.989653,
+  "prec": "township",
+  "name": "Lower Southampton Twp., PA"
+ },
+ "Macungie, Lehigh County, Pennsylvania": {
+  "lat": 40.515911,
+  "lon": -75.554084,
+  "prec": "town",
+  "name": "Macungie, PA"
+ },
+ "Macungie, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.515911,
+  "lon": -75.554084,
+  "prec": "town",
+  "name": "Macungie, PA"
+ },
+ "Madison Township, St. Joseph County, Indiana, USA": {
+  "lat": 41.531974,
+  "lon": -86.127806,
+  "prec": "township",
+  "name": "Madison Twp., IN"
+ },
+ "Madison, Jefferson County, Indiana, USA": {
+  "lat": 38.758829,
+  "lon": -85.397135,
+  "prec": "town",
+  "name": "Madison, IN"
+ },
+ "Marion Township, Lawrence County, Indiana, USA": {
+  "lat": 38.74895,
+  "lon": -86.48669,
+  "prec": "township",
+  "name": "Marion Twp., IN"
+ },
+ "Maryland": {
+  "lat": 39.05,
+  "lon": -76.8,
+  "prec": "state",
+  "name": "Maryland"
+ },
+ "Maxatawny Twp, Berks Co., PA": {
+  "lat": 40.525398,
+  "lon": -75.74592,
+  "prec": "township",
+  "name": "Maxatawny Twp., PA"
+ },
+ "Mertztown, Berks County, Pennsylvania": {
+  "lat": 40.501714,
+  "lon": -75.664612,
+  "prec": "town",
+  "name": "Mertztown, PA"
+ },
+ "Mertztown, Berks County, Pennsylvania, USA": {
+  "lat": 40.501714,
+  "lon": -75.664612,
+  "prec": "town",
+  "name": "Mertztown, PA"
+ },
+ "Miami County, Indiana, USA": {
+  "lat": 40.772883,
+  "lon": -86.044258,
+  "prec": "county",
+  "name": "Miami Co., IN"
+ },
+ "Mickleys, Lehigh County, Pennsylvania": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Mickleys' not located; shown at county level"
+ },
+ "Milford, Decatur County, Indiana": {
+  "lat": 39.350389,
+  "lon": -85.619728,
+  "prec": "town",
+  "name": "Milford, IN"
+ },
+ "Milford, Decatur County, Indiana, USA": {
+  "lat": 39.350389,
+  "lon": -85.619728,
+  "prec": "town",
+  "name": "Milford, IN"
+ },
+ "Missouri, USA": {
+  "lat": 38.4,
+  "lon": -92.5,
+  "prec": "state",
+  "name": "Missouri"
+ },
+ "Mitchell, Lawrence County, Indiana": {
+  "lat": 38.737092,
+  "lon": -86.47522,
+  "prec": "town",
+  "name": "Mitchell, IN"
+ },
+ "Montgomery County, Pennsylvania, USA": {
+  "lat": 40.209999,
+  "lon": -75.370201,
+  "prec": "county",
+  "name": "Montgomery Co., PA"
+ },
+ "Morgan County, Illinois, USA": {
+  "lat": 39.717657,
+  "lon": -90.204993,
+  "prec": "county",
+  "name": "Morgan Co., IL"
+ },
+ "Morgan County, Indiana, USA": {
+  "lat": 39.482646,
+  "lon": -86.447457,
+  "prec": "county",
+  "name": "Morgan Co., IN"
+ },
+ "Moscow Mills, Lincoln County, Missouri, USA": {
+  "lat": 38.943519,
+  "lon": -90.924705,
+  "prec": "town",
+  "name": "Moscow Mills, MO"
+ },
+ "New Jersey, USA": {
+  "lat": 40.2,
+  "lon": -74.6,
+  "prec": "state",
+  "name": "New Jersey"
+ },
+ "New Market, Clark County, Indiana, USA": {
+  "lat": 38.476217,
+  "lon": -85.711122,
+  "prec": "county",
+  "name": "Clark Co., IN",
+  "note": "'New Market' not located; shown at county level"
+ },
+ "New Tripoli, Lehigh County, Pennsylvania": {
+  "lat": 40.673927,
+  "lon": -75.747569,
+  "prec": "town",
+  "name": "New Tripoli, PA"
+ },
+ "New York, New York, USA": {
+  "lat": 40.662712,
+  "lon": -73.938677,
+  "prec": "town",
+  "name": "New York, NY"
+ },
+ "Newton County, Indiana, USA": {
+  "lat": 40.962399,
+  "lon": -87.402172,
+  "prec": "county",
+  "name": "Newton Co., IN"
+ },
+ "Niantic, Montgomery County, Pennsylvania": {
+  "lat": 40.209999,
+  "lon": -75.370201,
+  "prec": "county",
+  "name": "Montgomery Co., PA",
+  "note": "'Niantic' not located; shown at county level"
+ },
+ "Niantic, Montgomery County, Pennsylvania, USA": {
+  "lat": 40.209999,
+  "lon": -75.370201,
+  "prec": "county",
+  "name": "Montgomery Co., PA",
+  "note": "'Niantic' not located; shown at county level"
+ },
+ "North Whitehall Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.679195,
+  "lon": -75.578278,
+  "prec": "township",
+  "name": "North Whitehall Twp., PA"
+ },
+ "North Whitehall Twp., Lehigh Co., PA": {
+  "lat": 40.679195,
+  "lon": -75.578278,
+  "prec": "township",
+  "name": "North Whitehall Twp., PA"
+ },
+ "Northampton Co., PA": {
+  "lat": 40.752791,
+  "lon": -75.307447,
+  "prec": "county",
+  "name": "Northampton Co., PA"
+ },
+ "Oak Lawn, Cook Co., IL": {
+  "lat": 41.713885,
+  "lon": -87.752777,
+  "prec": "town",
+  "name": "Oak Lawn, IL"
+ },
+ "Oak Lawn, Cook County, Illinois, USA": {
+  "lat": 41.713885,
+  "lon": -87.752777,
+  "prec": "town",
+  "name": "Oak Lawn, IL"
+ },
+ "Ohio, USA": {
+  "lat": 40.3,
+  "lon": -82.8,
+  "prec": "state",
+  "name": "Ohio"
+ },
+ "Old Zionsville, Lehigh County, Pennsylvania": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Old Zionsville' not located; shown at county level"
+ },
+ "Oley Township, Berks County, PA": {
+  "lat": 40.371719,
+  "lon": -75.771407,
+  "prec": "township",
+  "name": "Oley Twp., PA"
+ },
+ "Orefield, Lehigh County, Pennsylvania": {
+  "lat": 40.627,
+  "lon": -75.59,
+  "prec": "town",
+  "name": "Orefield, PA"
+ },
+ "Orefield, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.627,
+  "lon": -75.59,
+  "prec": "town",
+  "name": "Orefield, PA"
+ },
+ "Paramus, Bergen County, New Jersey": {
+  "lat": 40.947299,
+  "lon": -74.070169,
+  "prec": "town",
+  "name": "Paramus, NJ"
+ },
+ "Pennsburg, Montgomery County, Pennsylvania": {
+  "lat": 40.393586,
+  "lon": -75.496411,
+  "prec": "town",
+  "name": "Pennsburg, PA"
+ },
+ "Pennsburg, Montgomery County, Pennsylvania, USA": {
+  "lat": 40.393586,
+  "lon": -75.496411,
+  "prec": "town",
+  "name": "Pennsburg, PA"
+ },
+ "Pennsylvania": {
+  "lat": 40.9,
+  "lon": -77.8,
+  "prec": "state",
+  "name": "Pennsylvania"
+ },
+ "Pennsylvania, USA": {
+  "lat": 40.9,
+  "lon": -77.8,
+  "prec": "state",
+  "name": "Pennsylvania"
+ },
+ "Pfungstadt, Hesse-Darmstadt, Germany": {
+  "lat": 49.794,
+  "lon": 8.588,
+  "prec": "town",
+  "name": "Pfungstadt, Hesse"
+ },
+ "Philadelphia County, PA": {
+  "lat": 40.009376,
+  "lon": -75.133346,
+  "prec": "county",
+  "name": "Philadelphia Co., PA"
+ },
+ "Philadelphia, PA": {
+  "lat": 40.009376,
+  "lon": -75.133346,
+  "prec": "town",
+  "name": "Philadelphia, PA"
+ },
+ "Philadelphia, Pennsylvania, USA": {
+  "lat": 40.009376,
+  "lon": -75.133346,
+  "prec": "town",
+  "name": "Philadelphia, PA"
+ },
+ "Philadelphia, Philadelphia County, Pennsylvania, USA": {
+  "lat": 40.009376,
+  "lon": -75.133346,
+  "prec": "town",
+  "name": "Philadelphia, PA"
+ },
+ "Polo, Ogle County, Illinois": {
+  "lat": 41.984849,
+  "lon": -89.580431,
+  "prec": "town",
+  "name": "Polo, IL"
+ },
+ "Polo, Ogle County, Illinois, USA": {
+  "lat": 41.984849,
+  "lon": -89.580431,
+  "prec": "town",
+  "name": "Polo, IL"
+ },
+ "Poteau, Le Flore County, Oklahoma, USA": {
+  "lat": 35.06665,
+  "lon": -94.610269,
+  "prec": "town",
+  "name": "Poteau, OK"
+ },
+ "Powder Valley, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Powder Valley' not located; shown at county level"
+ },
+ "Preston, Waterloo Regional Municipality, Ontario, Canada": {
+  "lat": 43.392,
+  "lon": -80.353,
+  "prec": "town",
+  "name": "Preston, Ontario"
+ },
+ "Preston, Waterloo, Ontario, Canada": {
+  "lat": 43.392,
+  "lon": -80.353,
+  "prec": "town",
+  "name": "Preston, Ontario"
+ },
+ "Prince George's County, Maryland": {
+  "lat": 38.829278,
+  "lon": -76.848188,
+  "prec": "county",
+  "name": "Prince George's Co., MD"
+ },
+ "Pueblo, Pueblo County, Colorado, USA": {
+  "lat": 38.269228,
+  "lon": -104.610816,
+  "prec": "town",
+  "name": "Pueblo, CO"
+ },
+ "Queens County, New York, USA": {
+  "lat": 40.654658,
+  "lon": -73.841209,
+  "prec": "county",
+  "name": "Queens Co., NY"
+ },
+ "Raleigh, NC": {
+  "lat": 35.831868,
+  "lon": -78.641042,
+  "prec": "town",
+  "name": "Raleigh, NC"
+ },
+ "Reading, Berks County, Pennsylvania, USA": {
+  "lat": 40.33922,
+  "lon": -75.926277,
+  "prec": "town",
+  "name": "Reading, PA"
+ },
+ "Red Hill, Montgomery County, Pennsylvania": {
+  "lat": 40.377078,
+  "lon": -75.48381,
+  "prec": "town",
+  "name": "Red Hill, PA"
+ },
+ "Reiffton, Berks County, Pennsylvania": {
+  "lat": 40.310553,
+  "lon": -75.861438,
+  "prec": "town",
+  "name": "Reiffton, PA"
+ },
+ "Richmond, Wayne County, Indiana, USA": {
+  "lat": 39.832086,
+  "lon": -84.890917,
+  "prec": "town",
+  "name": "Richmond, IN"
+ },
+ "Rifle, Garfield County, Colorado": {
+  "lat": 39.537565,
+  "lon": -107.770344,
+  "prec": "town",
+  "name": "Rifle, CO"
+ },
+ "Rifle, Garfield County, Colorado, USA": {
+  "lat": 39.537565,
+  "lon": -107.770344,
+  "prec": "town",
+  "name": "Rifle, CO"
+ },
+ "Ripley County, Indiana, USA": {
+  "lat": 39.100226,
+  "lon": -85.260494,
+  "prec": "county",
+  "name": "Ripley Co., IN"
+ },
+ "Rockcastle County, Kentucky, USA": {
+  "lat": 37.36105,
+  "lon": -84.314368,
+  "prec": "county",
+  "name": "Rockcastle Co., KY"
+ },
+ "Rugby, Bartholomew County, Indiana, USA": {
+  "lat": 39.205843,
+  "lon": -85.897999,
+  "prec": "county",
+  "name": "Bartholomew Co., IN",
+  "note": "'Rugby' not located; shown at county level"
+ },
+ "Salisbury Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.59697,
+  "lon": -75.429613,
+  "prec": "township",
+  "name": "Salisbury Twp., PA"
+ },
+ "Seipstown, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Seipstown' not located; shown at county level"
+ },
+ "Sellersville, Bucks County, Pennsylvania, USA": {
+  "lat": 40.36054,
+  "lon": -75.306872,
+  "prec": "town",
+  "name": "Sellersville, PA"
+ },
+ "Sharon, Litchfield County, Connecticut, USA": {
+  "lat": 41.879026,
+  "lon": -73.46163,
+  "prec": "town",
+  "name": "Sharon, CT"
+ },
+ "Sharpsville, Tipton County, Indiana": {
+  "lat": 40.379683,
+  "lon": -86.086897,
+  "prec": "town",
+  "name": "Sharpsville, IN"
+ },
+ "Siesholtzville, Berks Co., Pennsylvania, USA": {
+  "lat": 40.473,
+  "lon": -75.586,
+  "prec": "town",
+  "name": "Siesholtzville, PA"
+ },
+ "Sigmund, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Sigmund' not located; shown at county level"
+ },
+ "South Bend, St. Joseph Co., IN": {
+  "lat": 41.676643,
+  "lon": -86.268809,
+  "prec": "town",
+  "name": "South Bend, IN"
+ },
+ "South Bend, St. Joseph County, Indiana, USA": {
+  "lat": 41.676643,
+  "lon": -86.268809,
+  "prec": "town",
+  "name": "South Bend, IN"
+ },
+ "South Whitehall Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.619284,
+  "lon": -75.545102,
+  "prec": "township",
+  "name": "South Whitehall Twp., PA"
+ },
+ "Southport (Indianapolis), Indiana": {
+  "lat": 39.65998,
+  "lon": -86.117116,
+  "prec": "town",
+  "name": "Southport, IN"
+ },
+ "Southport, Marion County, Indiana, USA": {
+  "lat": 39.65998,
+  "lon": -86.117116,
+  "prec": "town",
+  "name": "Southport, IN"
+ },
+ "St. Charles County, Missouri, USA": {
+  "lat": 38.781102,
+  "lon": -90.674915,
+  "prec": "county",
+  "name": "St. Charles Co., MO"
+ },
+ "St. Francois County, Missouri, USA": {
+  "lat": 37.810707,
+  "lon": -90.473868,
+  "prec": "county",
+  "name": "St. Francois Co., MO"
+ },
+ "St. Joseph County, Indiana, USA": {
+  "lat": 41.617723,
+  "lon": -86.288048,
+  "prec": "county",
+  "name": "St. Joseph Co., IN"
+ },
+ "St. Louis County, Missouri, USA": {
+  "lat": 38.635699,
+  "lon": -90.244582,
+  "prec": "county",
+  "name": "St. Louis Co., MO"
+ },
+ "St. Louis, MO": {
+  "lat": 38.635699,
+  "lon": -90.244582,
+  "prec": "town",
+  "name": "St. Louis, MO"
+ },
+ "St. Louis, Missouri, USA": {
+  "lat": 38.635699,
+  "lon": -90.244582,
+  "prec": "town",
+  "name": "St. Louis, MO"
+ },
+ "Steger, Will County, Illinois": {
+  "lat": 41.472313,
+  "lon": -87.617697,
+  "prec": "town",
+  "name": "Steger, IL"
+ },
+ "Tampa, Hillsborough County, Florida": {
+  "lat": 27.966262,
+  "lon": -82.477618,
+  "prec": "town",
+  "name": "Tampa, FL"
+ },
+ "Tennessee, USA": {
+  "lat": 35.85,
+  "lon": -86.4,
+  "prec": "state",
+  "name": "Tennessee"
+ },
+ "Termini Imerese, Palermo, Sicily, Italy": {
+  "lat": 37.985,
+  "lon": 13.696,
+  "prec": "town",
+  "name": "Termini Imerese, Sicily"
+ },
+ "Texas, USA": {
+  "lat": 31.26,
+  "lon": -98.55,
+  "prec": "state",
+  "name": "Texas"
+ },
+ "Topton, Berks County, Pennsylvania, USA": {
+  "lat": 40.503371,
+  "lon": -75.702538,
+  "prec": "town",
+  "name": "Topton, PA"
+ },
+ "Trexlertown, Lehigh County, Pennsylvania": {
+  "lat": 40.556831,
+  "lon": -75.593645,
+  "prec": "town",
+  "name": "Trexlertown, PA"
+ },
+ "Trexlertown, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.556831,
+  "lon": -75.593645,
+  "prec": "town",
+  "name": "Trexlertown, PA"
+ },
+ "Upper Hanover Township, Montgomery County, Pennsylvania, USA": {
+  "lat": 40.388157,
+  "lon": -75.510674,
+  "prec": "township",
+  "name": "Upper Hanover Twp., PA"
+ },
+ "Upper Hanover Twp., Montgomery Co., PA": {
+  "lat": 40.388157,
+  "lon": -75.510674,
+  "prec": "township",
+  "name": "Upper Hanover Twp., PA"
+ },
+ "Upper Macungie Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.568743,
+  "lon": -75.624364,
+  "prec": "township",
+  "name": "Upper Macungie Twp., PA"
+ },
+ "Upper Macungie Twp., Lehigh Co., PA": {
+  "lat": 40.568743,
+  "lon": -75.624364,
+  "prec": "township",
+  "name": "Upper Macungie Twp., PA"
+ },
+ "Upper Milford Township, Lehigh County, Pennsylvania, USA": {
+  "lat": 40.493852,
+  "lon": -75.522061,
+  "prec": "township",
+  "name": "Upper Milford Twp., PA"
+ },
+ "Upper Milford Twp., Lehigh Co., PA": {
+  "lat": 40.493852,
+  "lon": -75.522061,
+  "prec": "township",
+  "name": "Upper Milford Twp., PA"
+ },
+ "Upper Saucon Twp, Lehigh Co., PA": {
+  "lat": 40.537548,
+  "lon": -75.406372,
+  "prec": "township",
+  "name": "Upper Saucon Twp., PA"
+ },
+ "Vader, Lewis County, Washington": {
+  "lat": 46.404515,
+  "lon": -122.956943,
+  "prec": "town",
+  "name": "Vader, WA"
+ },
+ "Vicksburg, Warren County, Mississippi, USA": {
+  "lat": 32.322004,
+  "lon": -90.881557,
+  "prec": "town",
+  "name": "Vicksburg, MS"
+ },
+ "Virginia": {
+  "lat": 37.5,
+  "lon": -78.8,
+  "prec": "state",
+  "name": "Virginia"
+ },
+ "Virginia, USA": {
+  "lat": 37.5,
+  "lon": -78.8,
+  "prec": "state",
+  "name": "Virginia"
+ },
+ "Warsaw, Wyoming County, New York, USA": {
+  "lat": 42.742788,
+  "lon": -78.14079,
+  "prec": "town",
+  "name": "Warsaw, NY"
+ },
+ "Washington County, Pennsylvania, USA": {
+  "lat": 40.200005,
+  "lon": -80.252132,
+  "prec": "county",
+  "name": "Washington Co., PA"
+ },
+ "Weldon Spring, St. Charles County, Missouri, USA": {
+  "lat": 38.709381,
+  "lon": -90.652536,
+  "prec": "town",
+  "name": "Weldon Spring, MO"
+ },
+ "Wells County, Indiana, USA": {
+  "lat": 40.735547,
+  "lon": -85.213349,
+  "prec": "county",
+  "name": "Wells Co., IN"
+ },
+ "West Catasauqua, Lehigh County, Pennsylvania": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'West Catasauqua' not located; shown at county level"
+ },
+ "West Lafayette, Indiana": {
+  "lat": 40.443707,
+  "lon": -86.923616,
+  "prec": "town",
+  "name": "West Lafayette, IN"
+ },
+ "West Lafayette, Indiana (from, per Facebook)": {
+  "lat": 40.443707,
+  "lon": -86.923616,
+  "prec": "town",
+  "name": "West Lafayette, IN"
+ },
+ "West Penn Township, Schuylkill County, Pennsylvania, USA": {
+  "lat": 40.742676,
+  "lon": -75.867438,
+  "prec": "township",
+  "name": "West Penn Twp., PA"
+ },
+ "Wesuwe, Emsland, Lower Saxony, Germany": {
+  "lat": 52.758,
+  "lon": 7.212,
+  "prec": "town",
+  "name": "Wesuwe, Emsland"
+ },
+ "Whitley County, Indiana, USA": {
+  "lat": 41.136426,
+  "lon": -85.501892,
+  "prec": "county",
+  "name": "Whitley Co., IN"
+ },
+ "Xenia, Greene County, Ohio": {
+  "lat": 39.683133,
+  "lon": -83.940808,
+  "prec": "town",
+  "name": "Xenia, OH"
+ },
+ "Zionsville, Lehigh County, Pennsylvania": {
+  "lat": 40.614241,
+  "lon": -75.590627,
+  "prec": "county",
+  "name": "Lehigh Co., PA",
+  "note": "'Zionsville' not located; shown at county level"
+ },
+ "near Madison, Jefferson Co., Indiana": {
+  "lat": 38.783604,
+  "lon": -85.44009,
+  "prec": "county",
+  "name": "Jefferson Co., IN",
+  "note": "'near Madison' not located; shown at county level"
+ }
+}

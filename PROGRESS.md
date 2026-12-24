@@ -6,9 +6,9 @@ Read this first each session. Newest entry on top.
 - **TWO families, two data files**, both published **private** at github.com/skuhns/family-history
   (main only — muse branch absorbed + deleted 2026-12-23):
   - `data/tree.json` = **Sam's family** (Kuhns paternal + Mobley maternal) + his living immediate
-    family. **233 persons / 392 relationships.**
+    family.
   - `data/rohn-clark.json` = **Madeline Rose Rohn's family** (Sam's fiancée — getting engaged).
-    **87 persons / 140 relationships**, all four grandparent lines 4–5 generations deep.
+    All four grandparent lines 4–5 generations deep.
 - **Board** (`board/index.html`) is an **interactive hourglass** centred on one focus person at a time
   (default Sam). Shows that person's local family only — grandparents + aunts/uncles (right), you +
   siblings + spouse/engaged (centre), children + grandchildren (left) — so it is always clean, never
@@ -33,17 +33,20 @@ Read this first each session. Newest entry on top.
   aunts/uncles (Tim, Douglas, Ben, David Mobley+Jan), grandmother Jean, Leier in-laws. All flagged
   `living`, rated likely/oral, Facebook = lead not proof. 5 family photos pulled with provenance
   (`sources/kuhns-paternal/facebook/sources.md`). See `research/facebook-relationships-and-photos.md`.
-- **Lines back:** Kuhns → John Phillip Kuntz (1762, likely; immigrant chain above DEBUNKED). Mobley →
-  John Lewis Mobley (b.1790). Rohn → Gustav Rohn (b.1853 Reichenberg, German Bohemia). Stanfa/Pagoria
-  → Caccamo, Sicily. Clark/Guinnane → St. Louis + Co. Clare Ireland. Derhake/Kloppenburg → German
-  Catholic St. Louis. Per-line detail + honest gaps in `research/findings-*.md`.
-- **Open gaps / next actions:**
-  1. Confirm Madeline's 6 siblings + the Ramona photo IDs directly with the family.
-  2. Re-mine SAM's side for more living cousins (late brother Stephen; Prosser family Tulsa; any
-     deceased spouse in the aunts'/uncles' generation) — his grandparents' obituaries didn't name
-     grandchildren, so his living family is less exposed than Madeline's.
-  3. Push Guinnane (Co. Clare) back with Irish records; split the Derhake nephews (Allan's vs Larry's).
-  4. Jordan Lutheran baptism register (FamilySearch cat. 293199) → PROVE Jonathan→Kuntz.
+- **Atlas** (`atlas/index.html`): Map, Lifelines, Graves, Tree. Living people show a name and family links only.
+- **Lines back** (deepest person; the weakest link on the way there):
+  - Lichtenwalner → Jacob Liechtenwaller, dead by 1733, Colmberg near Ansbach. Proven from Peter Frank Kuhns up; the three links below Peter are likely, no record on file.
+  - Kuhns → Theobald Kuntz, in Macungie by 1762. Proven. Ship not settled.
+  - Kuntz → Steininger: George (d. 1790s) proven; Leonhard, landed 1731, likely. Also Stettler, likely.
+  - Walter → Siegfried, in Oley by 1719; Weber → Erdman, Romig, Butz → George Wendel Romich, 1600s Palatinate. Likely.
+  - Mobley → John Mobberly Jr., b. about 1657. Thomas → John is weak.
+  - Mobley → Elder → Edward Dorsey, in Maryland by 1650. Ruth's parents are a tree claim only.
+  - Galbraith → Arthur Galbraith (1728–1818), proven by his will; Andrew above him is a tree claim.
+  - Pumphrey, Alley: likely (1850 census, 1909 history). Bottorff: tree claim, then weak.
+  - Rohn → Ferdinand Rohn, Bohemia. Stanfa/Pagoria/Bova/Guzzo → Caccamo, Sicily.
+  - Kloppenburg → Johann Lucas Cloppenburg, bap. 1790 Altenoythe. Derhake → Hermann Derhake, b. 1789, German parish not found. Hollander → Joseph, b. 1803. Kruessel → Herman John, b. 1848, Wesuwe. Likely.
+  - Rohn → Zell, b. 1820; Apgar, b. 1811 New Jersey: likely. Homuth → Buck and Chamberlain, 1750s: Esther Buck’s parents are a tree claim.
+- **Next:** see `audit/DISCOVERY-BACKLOG.md`.
 - **Browser:** CDP scripts in the session scratchpad drive the logged-in Chrome (:9222) — reads
   bot-walled legacy.com / Find A Grave, paid Ancestry + FamilySearch, and (Sam's logged-in) Facebook.
   Launch via `tools/launch-chrome-debug.sh`; do NOT restart if already running. Helpers: cdp-read.js
@@ -65,8 +68,8 @@ Read this first each session. Newest entry on top.
 ### 2026-12-23 — Browser pass: maternal line unlocked, paternal spine verified
 - Wired the logged-in Chrome via CDP scripts (read bot-walled legacy.com + Find A Grave).
 - Mobley obituary (Ramon, Indianapolis Star 2005) → built maternal line 6 generations deep.
-- Find A Grave pass confirmed the Kuhns spine at Jordan Lutheran; dated Jonathan (1795–1881);
-  upgraded Kuntz→Jonathan to likely; added Wisser & Walter branches; verified Grace Walter.
+- Find A Grave pass confirmed the Kuhns spine at Jordan Lutheran; dated Jonathan (1797–1881);
+  added Wisser & Walter branches; verified Grace Walter.
 - tree.json 31 persons/40 rels; board + detail sources updated; 2 findings docs added.
 
 ### 2026-12-23 — Docs ingested, paternal line built, board v1

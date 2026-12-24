@@ -1,0 +1,187 @@
+[
+ {
+  "persons": [
+   "johnlewis-mobley"
+  ],
+  "type": "residence",
+  "date": "1840",
+  "place": "Clifty Township, Bartholomew County, Indiana, USA",
+  "source": "SRC-1840-bartholomew-mobley",
+  "label": "Head of household, 1840 census"
+ },
+ {
+  "persons": [
+   "milton-bottorff",
+   "sarah-wilson"
+  ],
+  "type": "residence",
+  "date": "1850",
+  "place": "Charlestown Township, Clark County, Indiana, USA",
+  "source": "SRC-1850-clark-bottorff",
+  "label": "1850 census; Milton a cooper"
+ },
+ {
+  "persons": [
+   "ferdinand-rohn",
+   "theresa-ressel",
+   "gustav-rohn"
+  ],
+  "type": "residence",
+  "date": "1860",
+  "place": "Lake Township, Cook County, Illinois, USA",
+  "source": "SRC-fs-1860-rohn",
+  "label": "1860 census"
+ },
+ {
+  "persons": [
+   "jonathan-kuhns"
+  ],
+  "type": "residence",
+  "date": "1863",
+  "place": "Upper Macungie Township, Lehigh County, Pennsylvania, USA",
+  "source": "SRC-tax1863",
+  "label": "1863 federal tax list, income $46"
+ },
+ {
+  "persons": [
+   "orwin-kuhns",
+   "anna-wisser"
+  ],
+  "type": "marriage",
+  "date": "1891-12-05",
+  "place": "Fogelsville, Lehigh County, Pennsylvania, USA",
+  "source": "SRC-fs-pa-marriage-orwin",
+  "label": "Married, 5 December 1891"
+ },
+ {
+  "persons": [
+   "peter-pagoria",
+   "margaret-bova-pagoria"
+  ],
+  "type": "marriage",
+  "date": "1909-04-29",
+  "place": "Caccamo, Palermo, Sicily, Italy",
+  "source": "SRC-caccamo-nati-1873",
+  "label": "Married, 29 April 1909"
+ },
+ {
+  "persons": [
+   "james-galbraith",
+   "ada-galbraith",
+   "virgal-galbraith",
+   "kemp-galbraith"
+  ],
+  "type": "residence",
+  "date": "1910",
+  "place": "Clay Township, Decatur County, Indiana, USA",
+  "source": "SRC-census",
+  "label": "1910 census"
+ },
+ {
+  "persons": [
+   "stephen-osborn",
+   "harriet-osborn",
+   "belle-osborn",
+   "joyce-osborn",
+   "elias-osborn",
+   "margery-osborn",
+   "silas-osborn"
+  ],
+  "type": "residence",
+  "date": "1910",
+  "place": "Indianapolis, Marion County, Indiana, USA",
+  "source": "SRC-census",
+  "label": "1910 census"
+ },
+ {
+  "persons": [
+   "john-henry-derhake-sr",
+   "helen-kruessel-derhake"
+  ],
+  "type": "residence",
+  "date": "1930",
+  "place": "Florissant, St. Louis County, Missouri, USA",
+  "source": "SRC-fs-1930-derhake",
+  "label": "1930 census, St. Ferdinand Township"
+ },
+ {
+  "persons": [
+   "merritt-osborn",
+   "hazel-osborn",
+   "martha-osborn",
+   "steven-osborn",
+   "david-osborn"
+  ],
+  "type": "residence",
+  "date": "1940",
+  "place": "Southport, Marion County, Indiana, USA",
+  "source": "SRC-census",
+  "label": "1940 census"
+ },
+ {
+  "persons": [
+   "henry-kloppenburg-sr",
+   "catherine-timme-kloppenburg"
+  ],
+  "type": "marriage",
+  "date": "1863-02-14",
+  "place": "Friesoythe, Oldenburg, Germany",
+  "source": "SRC-ogf-henry-sr",
+  "label": "Married, 14 February 1863"
+ },
+ {
+  "persons": [
+   "catherine-timme-kloppenburg",
+   "henry-kloppenburg",
+   "wilhelm-kloppenburg-1875",
+   "george-kloppenburg-1863"
+  ],
+  "type": "immigration",
+  "date": "1877-08-09",
+  "place": "New York, New York, USA",
+  "source": "SRC-ogf-henry",
+  "label": "Steamer Neckar from Bremen, 9 August 1877"
+ },
+ {
+  "persons": [
+   "johann-lucas-cloppenburg",
+   "gesina-bauken"
+  ],
+  "type": "marriage",
+  "date": "1820-04-13",
+  "place": "Altenoythe, Friesoythe, Oldenburg, Germany",
+  "source": "SRC-ogf-lucas",
+  "label": "Married, 13 April 1820"
+ },
+ {
+  "persons": [
+   "milton-bottorff",
+   "jacob-mobley"
+  ],
+  "type": "residence",
+  "date": "1903",
+  "place": "Hartsville, Bartholomew County, Indiana, USA",
+  "source": "SRC-bartholomew-directory-1903",
+  "label": "1903-04 county directory"
+ },
+ {
+  "persons": [
+   "jonathan-kuhns"
+  ],
+  "type": "residence",
+  "date": "1823-04-01",
+  "place": "Upper Macungie Township, Lehigh County, Pennsylvania, USA",
+  "source": "SRC-kz-deed-1823",
+  "label": "Bought 87 acres of his grandfather Theobald’s land"
+ },
+ {
+  "persons": [
+   "leonhard-steininger"
+  ],
+  "type": "immigration",
+  "date": "1731-09-21",
+  "place": "Philadelphia, Pennsylvania, USA",
+  "source": "SRC-kz-britannia-1731",
+  "label": "Landed on the ship Britannia, aged 35"
+ }
+]

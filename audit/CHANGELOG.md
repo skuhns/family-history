@@ -1,20 +1,33 @@
 # Source-audit changelog
 
+## 2026-12-24 — Kuntz line settled
+- **Proven:** John Philip Kuntz → Jonathan (1832 estate file); Theobald → John Philip (1766 baptism); Catharina Steininger → her parents George and Anna Barbara (1799 heirs' agreement).
+- **New ancestors:** George Steininger, Anna Barbara Stettler, Leonhard Steininger (landed 1731), his wife Anna Barbara. Christopher Stettler is now an ancestor on both the Kuntz and Lichtenwalner sides (likely).
+- **Philip's children:** Henry, Elizabeth, Daniel, George and Anna Maria added beside Jonathan and Catharine.
+- **Documents:** clicking a saved record in the atlas shows its title and a link to the original; five Caccamo records now appear on their people.
+- **Corrected:** Theobald's 1749 landing was stated as fact; three men of the name landed in 1749-1750.
+
+## 2026-12-24 — Caccamo acts read; claims corrected; atlas
+- **Two birth acts read from the scans:** Pietro Pagoria (act 175, 1873; born 1 July) and Margherita Bova (act 215, 1888). New ancestors: Domenico Guzzo, Santa Prinzi, Salvatore Bova, Giuseppe Stanfa.
+- **Corrected:** removed an unsupported Caccamo birthplace from Joseph Stanfa and Gloria Bova; moved the 1902 obituary from John Lewis Mobley to his son Lewis; restored Milton Bottorff's headstone evidence; downgraded the Derhake naturalizations to same-name leads.
+- **Leads separated from evidence:** ship lists, militia, tax and parish-collection pages that name no one in the tree now sit in a `leads` list, not on people.
+- **Tests** (`tests/test_atlas.py`) guard these and basic plausibility.
+
 ## 2026-12-24 — FamilySearch census/records round (parallel lines)
 - **Rohn immigrant generation (primary):** 1860 Cook Co. census gives Gustav Rohn's parents Ferdinand + Theresa (Ressel) Rohn, both b. Bohemia; children's birthplaces date the emigration to ~1854. Gustav Adolph Rohn pinned (b.27 Mar 1853, d.2 Jan 1937, Oak Woods; m. Mary Susan Zell). Parentage upgraded likely→proven; merged two duplicate nodes I'd briefly created.
-- **Caccamo endogamy documented (primary):** Nick Stanfa's Cook Co. death record names parents Joseph Stanfa + Gloria Bova and confirms b.19 Aug 1906 PA. Endogamy on two axes (Stanfa + Bova) with wife Jennie Pagoria's family.
+- **Nick Stanfa's parents:** Cook Co. death index names Joseph Stanfa + Gloria Bova, b.19 Aug 1906 PA. Surnames match his wife's maternal line; kinship unproven.
 - **Clark parentage resolved:** Charles Bennett Clark's SSA application → father Oscar Clark + mother Ida Bennett (b.20 Feb 1917 St. Louis); sibling Paul Hall Clark added; wrong Oscar (#30099) ruled out by his death cert.
 - **Orwin Kuhns birth resolved:** 1891 marriage record + 1930 census → 28 Nov 1868, Siesholtzville, Berks Co. (not Montgomery's 1865).
-- **Derhake:** Herman Derhake's 1871 St. Louis naturalization (German/Prussian origin, primary); John Derhake 1930 census household (St. Ferdinand).
-- **Guinnane:** Clare home confirmed — Rahona East townland, Carrigaholt/Kilballyowen parish (Clare Library + NLI 02485).
+- **Derhake:** a Hermann Derhake's 1871 St. Louis naturalization (same name, identity not established); John Derhake 1930 census household (St. Ferdinand).
+- **Guinnane:** surname present in Rahona East, Carrigaholt parish (Clare Library); not tied to our family.
 - Newspaper obituaries (Rohn 1937, Stanfa 1969, Pagoria 1953, the Kuhnses): all paywalled/blocked in free archives — logged as leads, nothing fabricated.
 
 ## 2026-12-23 — Deep-documents round: ships, militia, tax, German parishes, dad's Ancestry tree
 - **Immigration ships (Strassburger-Hinke via OliveTree):** Charming Nancy 1738 (Hans Jacob Kuntz 42 & 21 — Berks/Bernhard line, disambiguation only), Samuel 1737 (Jacob Kuntz), Samuel 1733 (Jacob Fegely + family). Cited on john-phillip-kuntz; no false links made.
 - **Revolutionary War + tax:** SAR patriot records Jacob Kuntz (Pvt) & George Kuntz (1st Lt), 4th Bn Northampton Co. militia, Lehigh Twp (cite PA Archives 5th Ser. Vol.8); Capt. Frederick Kuntz, 8th Co, 1783. Confirmed the 1782 & 1783 Lehigh Township supply-tax lists survive (Northampton Co. Archives). Elijah Mobley, Co. I, 84th Indiana Inf.
-- **German church records (the Bavaria ask — honestly NW Germany):** the Kloppenburg/Derhake families are Oldenburg-Münsterland; their Catholic registers are FREE on Matricula (region `vechta`). Wired Cloppenburg St. Andreas + Essen(Oldb) St. Bartholomäus as candidate origin parishes. Added Henry Kloppenburg's German-born parents (Henry Sr + Catherine Timme, grave #47786074). Birth village still needed (via US naturalization papers).
-- **Dad's Ancestry tree now a cited source:** reclassified SRC to the family-maintained "Kuhns Family Tree" (live URL, tree 214054659, read via the logged-in browser — login-walled to web agents) as a family-confirmed secondary; added the Wisser/Muthart ancestors it shows (Jacob Wisser, Anna Debertheiser, Abraham Muthart, Leah Long) as tree-claims. Next: harvest the record images attached to its nodes.
-- **Lichtenwalner** immigrant origin: two conflicting unverified claims (Kolmberg vs Kreuth) recorded as leads; **Bottorff** "Sgt" Civil-War claim remains unverified (no record found).
+- **German church records (the Bavaria ask — honestly NW Germany):** the Kloppenburg/Derhake surnames suggest Oldenburg-Münsterland (not proven); that region's Catholic registers are FREE on Matricula (region `vechta`). Wired Cloppenburg St. Andreas + Essen(Oldb) St. Bartholomäus as candidate origin parishes. Added Henry Kloppenburg's German-born parents (Henry Sr + Catherine Timme, grave #47786074). Birth village still needed (via US naturalization papers).
+- **Ancestry tree now a cited source:** reclassified SRC to the family-maintained "Kuhns Family Tree" (live URL, tree 214054659, read via the logged-in browser — login-walled to web agents) as a user tree; added the Wisser/Muthart ancestors it shows (Jacob Wisser, Anna Debertheiser, Abraham Muthart, Leah Long) as tree-claims. Next: harvest the record images attached to its nodes.
+- **Lichtenwalner** immigrant origin: two conflicting unverified claims (Kolmberg vs Kreuth) recorded as leads; **Bottorff** "Sgt" Civil-War claim rank unverified (his headstone does carry Co. F, 38th Reg.).
 - Totals: tree.json 237 persons / 55 sources; rohn-clark.json 104 / 48; board 341 persons, 488 parent-child links.
 
 ## 2026-12-23 — Audit kickoff: infrastructure + Rohn/Clark wave 1
@@ -80,3 +93,17 @@ Tree now **336 people**. Resolved flags: Jonathan dates, Jesse county, Jacob yea
 
 ### Method note / limitation found
 Web-research agents **cannot** open FindAGrave, legacy.com, or paywalled Ancestry (HTTP 403 to bots; not in search index). They succeed on compiled-genealogy sites (the-pagorias.com), archive.org books, FamilySearch catalogs, and free government portals. **Primary-record capture (census images, Missouri/Caccamo civil records, wills, deeds) and FindAGrave verification require the serial logged-in Chrome pass** — queued as Phase 3.
+
+## 2026-12-24 — Older generations, graves, atlas
+- Added 85 older-generation people and 2 Kuntz immigrants (`tree.json`) from Roberts 1914, the 1900 Lichtenwalner history, Pennsylvania German Pioneers, the Kutztown history, the Dorsey genealogy, Maryland will abstracts and county histories. Each link has its own evidence tier.
+- Removed Johannes George Wieser and Elizabeth Kohler as Jacob Wisser’s parents; Daniel Wisser added.
+- Corrected dates: Jonathan Kuhns, Johannes and Catharina Lichtenwalner, Thomas and Matilda Walter, Aeneas Galbraith Sr.
+- Kloppenburg/Timme grandparents and the 1877 *Neckar* landing added (`rohn-clark.json`).
+- `data/findagrave.json`: 208 memorials in 70 cemeteries, one memorial per person.
+- Atlas warns on any ancestor reached only through a tree claim or weak link.
+- Caccamo civil acts of 1865, 1887 and 1897 merged; Joseph Stanfa and Gloria Bova linked to their parents (likely).
+- Maryland and Indiana links tested: Aeneas Galbraith’s father Arthur is proven by his 1818 will; Pumphrey and Alley are likely; John Henry Bottorff is now weak.
+- 24 older people added on Madeline’s lines: Derhake, Hollander, Kruessel, Zell, Apgar (likely); Buck, Schock, Chamberlain (reached through a tree claim).
+- 18 photos that are not gravestones relabelled.
+- `research/older-name-clues.md`: unproven parents claimed on Find a Grave.
+- Lehigh County links tested: Anna Davidheiser’s parents now likely (pension file W.3391). Henry Davidheiser died in 1838, his widow by spring 1851. No other rating changed.

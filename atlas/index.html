@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Kuhns &amp; Rohn Atlas</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/map.css"><link rel="stylesheet" href="css/lifelines.css"><link rel="stylesheet" href="css/graves.css"><link rel="stylesheet" href="css/tree.css">
+</head><body>
+<main id="stage" aria-label="Chart area"></main>
+<svg id="dots" aria-hidden="true"></svg>
+<header id="top">
+  <div id="cartouche"><h1>Kuhns <i>&amp;</i> Rohn</h1><p id="viewnote"></p></div>
+  <nav id="views" aria-label="Views"></nav>
+  <div id="tools"><label class="sr" for="q">Find a person</label><input id="q" type="search" placeholder="Find a person" autocomplete="off"><ul id="hits" hidden></ul></div>
+</header>
+<div id="lines" role="group" aria-label="Family lines"></div>
+<footer id="time" aria-label="Year">
+  <button id="play" aria-label="Play through the years"></button>
+  <output id="year"></output>
+  <div id="scrub"><svg id="hist" aria-hidden="true"></svg><input id="yr" type="range" aria-label="Year"></div>
+  <button id="all">All years</button>
+</footer>
+<aside id="panel" aria-label="Person" hidden></aside>
+<div id="tip" role="tooltip" hidden></div>
+<div id="lightbox" hidden></div>
+<script src="vendor/d3.min.js"></script><script src="vendor/topojson-client.min.js"></script>
+<script src="data/geo.js"></script><script src="data/atlas.js"></script>
+<script src="js/app.js"></script>
+<script src="js/views/map.js"></script><script src="js/views/lifelines.js"></script><script src="js/views/graves.js"></script><script src="js/views/tree.js"></script>
+<script>Atlas.start()</script>
+</body></html>

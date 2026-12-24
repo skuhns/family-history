@@ -338,21 +338,23 @@
     },
     {
       "id": "SRC-caccamo-nati-1873",
-      "type": "civil registration (Antenati scan)",
+      "type": "civil registration",
       "class": "primary",
-      "title": "Caccamo Nati 1873, Registro 55 — Pietro Pagoria's birth act (Antenati, free scans)",
+      "title": "Caccamo Nati 1873, Reg. 55, act 175: birth of Pietro Pagoria (Antenati)",
       "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36076152",
       "rights": "public record (free)",
-      "notes": "Archivio di Stato di Palermo / Comune di Caccamo. Contains Pietro (Peter) Pagoria's atto di nascita (b.2 Jul 1873). Antenati has NO name index for Palermo — read the volume's in-register alphabetical index for the atto number. Italian handwriting."
+      "notes": "Read from the scan (canvas 90 of 166; image https://iiif-antenati.cultura.gov.it/iiif/2/wQ18aXn/full/full/0/default.jpg). Registered 2 Jul 1873; born 'del primo detto mese' = 1 Jul 1873. Father 'Pagoria Giovanni nato in Caccamo di anni trentacinque villico di fu Filippo e di fu Sireci Giuseppa'. Mother 'Guzzo Giovanna nata in Caccamo di anni trenta di fu Domenico e di fu Prinzi Santa'. Marginal note: married Bova Margherita 29 Apr 1909. Archivio di Stato di Palermo.",
+      "localFile": "sources/rohn-clark/records/caccamo-1873-atto-175-pietro-pagoria.jpg"
     },
     {
       "id": "SRC-caccamo-nati-1888",
-      "type": "civil registration (Antenati scan)",
+      "type": "civil registration",
       "class": "primary",
-      "title": "Caccamo Nati 1888, Registro 70 — Margherita Bova's birth act (Antenati, free scans)",
+      "title": "Caccamo Nati 1888, Reg. 70, act 215: birth of Margherita Bova (Antenati)",
       "url": "https://antenati.cultura.gov.it/ark:/12657/an_ua36081120",
       "rights": "public record (free)",
-      "notes": "Contains Margherita (Margaret) Bova's atto di nascita (b.~1 Sep 1888); the act names her parents Ignazio Bova & Filippa Stanfa and often the maternal grandparents — the first step of the endogamy test. Handwritten."
+      "notes": "Read from the scan (canvas 145 of 238; image https://iiif-antenati.cultura.gov.it/iiif/2/58daRvX/full/full/0/default.jpg). Registered 1 Sep 1888; born the 30th of the previous month. Declared by 'Bova Ignazio di Salvatore', 25, villico; mother 'Stanfa Filippa di Giuseppe', his wife. Marginal note: married Pagoria Pietro 29 Apr 1909. Archivio di Stato di Palermo.",
+      "localFile": "sources/rohn-clark/records/caccamo-1888-atto-215-margherita-bova.jpg"
     },
     {
       "id": "SRC-caccamo-matr-1909",
@@ -411,7 +413,7 @@
       "class": "primary",
       "type": "parish register",
       "title": "Matricula-Online — Essen (Oldenburg), St. Bartholomäus Kirchenbücher",
-      "url": "https://data.matricula-online.eu/en/deutschland/vechta/essen-st-bartholomaeus/",
+      "url": "https://data.matricula-online.eu/en/deutschland/vechta/",
       "notes": "Catholic registers of Essen(Oldb): baptisms 1811-1846 & 1888-1918, marriages 1811-1853, burials 1889-1933. Candidate origin parish for Derhake/Kloppenburg (both Oldenburg-Münsterland names). German Kurrent/Latin hand."
     },
     {
@@ -444,7 +446,7 @@
       "type": "naturalization record (declaration)",
       "title": "Missouri State Archives — Hermann Derhake Declaration of Aliens, St. Louis City Court of Common Pleas",
       "url": "https://s1.sos.mo.gov/Records/Archives/ArchivesMvc/Naturalization/Detail?id=117702",
-      "notes": "St. Louis City Court of Common Pleas (1841-1865), Declaration of Aliens; native country 'Prussia'. Reel C 25814, Vol R, p581. Earlier of the two Derhake naturalization cards; confirms the German/Prussian origin of the Derhake line."
+      "notes": "St. Louis City Court of Common Pleas (1841-1865), Declaration of Aliens; native country 'Prussia'. Reel C 25814, Vol R, p581. Earlier of the two Derhake naturalization cards; same-name match, identity not established."
     },
     {
       "id": "SRC-fs-1930-derhake",
@@ -452,7 +454,7 @@
       "type": "US census",
       "title": "1930 US Census — John Derhake household, St. Ferdinand, St. Louis Co., MO",
       "url": "https://www.familysearch.org/ark:/61903/1:1:XHJS-3LV",
-      "notes": "1930 census, St. Ferdinand (Florissant), St. Louis Co.: John Derhake (head, b.~1882 Missouri) + wife Helen; children incl. Bernard (b.1918), Teresa, Henry, John, George, Rose, Francis, Josephine, Annie, Helen. Birth year matches John Henry Derhake Sr. CONFIRM: Loretta Derhake is not among the listed children here (married/moved by 1930, or a different household) — verify her place before wiring siblings. Separately, a record shows Herman Derhake's children as Rosalia, Helen, Mary, Herman (John Henry Sr's siblings)."
+      "notes": "1930 census, St. Ferdinand (Florissant), St. Louis Co.: John Derhake (head, b.~1882 Missouri) + wife Helen; children incl. Bernard (b.1918), Teresa, Henry, John, George, Rose, Francis, Josephine, Annie, Helen. Birth year matches John Henry Derhake Sr. Loretta is not listed, as expected: she was a Kloppenburg by birth and married in later."
     },
     {
       "id": "SRC-clare-carrigaholt-notes",
@@ -499,8 +501,8 @@
       "class": "derivative",
       "type": "death index",
       "title": "Illinois, Cook County Deaths 1871-1998 — children of Gustav Rohn & Mary (Zell) Rohn",
-      "url": "https://www.familysearch.org/search/record/results?q.surname=Rohn&f.collectionId=2542426",
-      "notes": "Multiple Cook Co. death records name Gustav Rohn as father and Mary Susan Zell as mother of: Helen R (Holson), Ada R (Callahan), Eva (Thompson), Catherine M (Tobin), Joseph Austin Rohn, Minnie Beatrice (Miller). Establishes Gustav Rohn m. Mary Susan Zell. (David Adolph Rohn — Madeline's line — to be confirmed as their son.)"
+      "url": "https://www.familysearch.org/en/search/",
+      "notes": "Multiple Cook Co. death records name Gustav Rohn as father and Mary Susan Zell as mother of: Helen R (Holson), Ada R (Callahan), Eva (Thompson), Catherine M (Tobin), Joseph Austin Rohn, Minnie Beatrice (Miller). Establishes Gustav Rohn m. Mary Susan Zell. (David Adolph Rohn — Madeline's line — to be confirmed as their son.) Index entries seen in search results; the individual record links were not saved."
     },
     {
       "id": "SRC-fs-cookco-death-nick-stanfa",
@@ -508,7 +510,7 @@
       "type": "death record",
       "title": "Illinois, Cook County Deaths — Nick Stanfa (1906-1969), Chicago Heights",
       "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MF-W5ZH",
-      "notes": "Nick Stanfa b.19 Aug 1906 Pennsylvania, d.26 Jul 1969 Chicago Heights, buried 30 Jul 1969. Father Joseph Stanfa; Mother Gloria Bova; Spouse Jennie Pagoria. Confirms the 1906 (not 1907) birth and names Nick's immigrant parents."
+      "notes": "Nick Stanfa b.19 Aug 1906 Pennsylvania, d.26 Jul 1969 Chicago Heights, buried 30 Jul 1969. Father Joseph Stanfa; Mother Gloria Bova; Spouse Jennie Pagoria. Confirms the 1906 (not 1907) birth and names Nick's parents. Index entry; the certificate image was not viewed."
     },
     {
       "id": "SRC-ssaci-clark",
@@ -525,6 +527,432 @@
       "title": "MO death cert — Oscar Clark #65-030099 (d.1965) — RULED OUT, not our Oscar",
       "url": "https://www.sos.mo.gov/images/archives/deathcerts/1965/1965_00030099.pdf",
       "notes": "This Oscar Clark (d.24 Jul 1965 St. Louis) is NOT Charles's father: wife Alena, parents William Clark + Fannie Wylie, b.1891 Mound City AR. Rule-out. The correct Oscar's own death cert (candidates #8176 d.1943, #37510 d.1935) still to retrieve via the live MO search."
+    },
+    {
+      "id": "SRC-ogf-henry",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Johann Henrich Cloppenburg/Kloppenburg (1865-1934)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52567&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Cites the Markhausen church book, Bremen passenger lists, New York arrivals and his Missouri death certificate. Same death date, cemetery, wife and five children as our Henry."
+    },
+    {
+      "id": "SRC-ogf-henry-sr",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Johann Lucas Heinrich Cloppenburg (1824-1898)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52565&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Cites the Altenoythe and Friesoythe church books. The baptism register of his children notes his emigration, then that of his wife and children in August 1877."
+    },
+    {
+      "id": "SRC-ogf-timmen",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Maria Catharina Timmen (about 1832-1916)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I52566&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Birth calculated from age. Names her parents Johann Gerd Timme and Maria Eulenbrink."
+    },
+    {
+      "id": "SRC-ogf-lucas",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Johann Lucas Cloppenburg (1790-1837)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93239&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Cites the Altenoythe church book. Lists eight children."
+    },
+    {
+      "id": "SRC-ogf-george",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Johann Gerhard \"George\" Cloppenburg/Kloppenburg (1863-1941)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I33162&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Cites the Markhausen church book, passenger lists and his Missouri death certificate."
+    },
+    {
+      "id": "SRC-ogf-wilhelm",
+      "class": "published",
+      "type": "compiled from church registers",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Johann Wilhelm Cloppenburg (b. 1875)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I33171&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Cites the Markhausen church book and passenger lists."
+    },
+    {
+      "id": "SRC-ogf-korting",
+      "class": "derivative",
+      "type": "compiled genealogy",
+      "title": "Oldenburgische Gesellschaft für Familienkunde, emigrant database: Helen \"Lena\" Korting (1881-1961)",
+      "url": "https://auswanderer-oldenburg.de/getperson.php?personID=I93431&tree=Auswanderer",
+      "rights": "public web",
+      "notes": "Birthplace taken from Find A Grave."
+    },
+    {
+      "id": "SRC-flinthill-marriages",
+      "class": "derivative",
+      "type": "church register index",
+      "title": "St. Theodore Catholic Church, Flint Hill, St. Charles Co., MO: marriages 1896-1982",
+      "url": "https://stcharles.mogenweb.org/marriages_1896-1982_st_theodore_catholic_church.pdf",
+      "rights": "public web",
+      "notes": "'ROETTGER, Joseph Gerard 28 Nov 1900 KORTING, Mary H.'; his parents Hen. and Ch. Moehlenkamp, Florissant; hers Bern. and Mary Wermes, Lincoln Co."
+    },
+    {
+      "id": "SRC-flinthill-baptisms",
+      "class": "derivative",
+      "type": "church register index",
+      "title": "St. Theodore Catholic Church, Flint Hill, St. Charles Co., MO: baptisms 1895-1970",
+      "url": "https://stcharles.mogenweb.org/baptims_1895-1970_st_theodore_catholic_church.pdf",
+      "rights": "public web",
+      "notes": "'ROETTGER, Alexander Henry 22 Jul 1902 25 Jul Gerard & Helena Korteng'"
+    },
+    {
+      "id": "SRC-pagorias-pagoria",
+      "class": "derivative",
+      "type": "family website",
+      "title": "The Pagoria family page, the-pagorias.com",
+      "url": "https://the-pagorias.com/pagoria.html",
+      "rights": "public web",
+      "notes": "Compiled by the family; Caccamo dates are not individually sourced there."
+    },
+    {
+      "id": "SRC-caccamo-matr-1897",
+      "class": "primary",
+      "type": "civil register",
+      "title": "Caccamo, marriages 1897, act 41: Giuseppe Stanfa and Calogera Bova, 2 Oct 1897",
+      "url": "https://iiif-antenati.cultura.gov.it/iiif/2/5d3pGAn/full/2000,/0/default.jpg",
+      "localFile": "sources/rohn-clark/records/caccamo-1897-atto-41-stanfa-bova.jpg",
+      "rights": "Portale Antenati",
+      "notes": "Register an_ua36081207. “Stanfa Giuseppe, celibe, di anni trenta … figlio di Giuseppe … e da Azzarello Rosaria … Bova Calogera, nubile, di anni ventisei, casalinga, nata in Termini … figlia di Salvatore … e da Zuccaro Margherita”"
+    },
+    {
+      "id": "SRC-caccamo-matr-1887",
+      "class": "primary",
+      "type": "civil register",
+      "title": "Caccamo, marriages 1887, act 58: Ignazio Bova and Filippa Stanfa, October 1887",
+      "url": "https://iiif-antenati.cultura.gov.it/iiif/2/5d3pGKK/full/2000,/0/default.jpg",
+      "localFile": "sources/rohn-clark/records/caccamo-1887-atto-58-bova-stanfa.jpg",
+      "rights": "Portale Antenati",
+      "notes": "Register an_ua36081197. “Bova Ignazio celibe, di anni ventiquattro; villico, nato in Termini … figlio da Salvatore … e da fu Zuccaro Margherita già residente in Caccamo; e Stanfa Filippa nubile, di anni ventidue … figlia da Giuseppe … e da Azzarello Rosaria”. The decennial index gives 13 October."
+    },
+    {
+      "id": "SRC-caccamo-nati-1865",
+      "class": "primary",
+      "type": "civil register",
+      "title": "Caccamo, births 1865, act 170: Filippa Stanfa",
+      "url": "https://iiif-antenati.cultura.gov.it/iiif/2/0n3ePal/full/2000,/0/default.jpg",
+      "localFile": "sources/rohn-clark/records/caccamo-1865-atto-170-filippa-stanfa.jpg",
+      "rights": "Portale Antenati",
+      "notes": "Register an_ua36081107. “nata da Azzarello Rosaria in Stanfa, di anni ventidue … e da Stanfa Giuseppe marito, di anni ventisei, di professione villico”"
+    },
+    {
+      "id": "SRC-orc-howard-1907-chamberlain",
+      "class": "published",
+      "type": "county-history",
+      "title": "Timothy E. Howard, A History of St. Joseph County, Indiana, vol. 2 (1907), sketch of Charles Chamberlain, p. 1056-1057",
+      "url": "https://archive.org/details/ahistorystjosep00unkngoog",
+      "rights": "public web",
+      "notes": "“His grandfather, Freegift Chamberlain, was a native of the mother country of England, bom in London ... Mrs. Chamberlain bore the maiden name of Elizabeth Whitaker ... To them were born a larg>e family of children, numbering John, Thomas, Rachael, William, Elizabeth, Nancy and Mary, all now deceased.”"
+    },
+    {
+      "id": "SRC-orc-dar-ind-roster-2",
+      "class": "published",
+      "type": "lineage-society-roster",
+      "title": "Roster of Soldiers and Patriots of the American Revolution Buried in Indiana, vol. 2 (DAR), entry CHAMBERLIN, FREEGIFT, p. 25",
+      "url": "https://archive.org/details/rosterofsoldiers00unse_0",
+      "rights": "public web",
+      "notes": "“Born—Oct. 20, 1758, London, England. ... Proof—Pens. §. 3151; ... Died—Jan., 1838. Bur. Mt. Pleasant Cem., South Bend, Ind. ... Married—Elizabeth Whitaker. Ch. John; Thomas, m. Rachel Hatfield; Rachel; William”"
+    },
+    {
+      "id": "SRC-orc-foster-marshall",
+      "class": "published",
+      "type": "county-history",
+      "title": "History of Marshall County, Kansas, list \"Residents in Blue Rapids, 1870\", p. 142",
+      "url": "https://archive.org/details/historyofmarshal00fost",
+      "rights": "public web",
+      "notes": "“N. Zell.”"
+    },
+    {
+      "id": "SRC-orc-kruessel-obit-1919",
+      "class": "derivative",
+      "type": "newspaper-transcription",
+      "title": "Funeral notice of Herman Kruessel, St. Louis Post-Dispatch, 2 Feb 1919, p. 50, as transcribed on Find a Grave memorial 47786310",
+      "url": "https://www.findagrave.com/memorial/47786310",
+      "rights": "public web",
+      "notes": "“buried 2 February 1919****HERMAN KRUESSEL entered into rest on Thursday, Jan. 30, 1919, at 5:20 a.m., dearly beloved husband of Elizabeth Kruessel, nee Bruske; dear father of Herman, Henry, Bernard, John, and William Kruessel, Helena Derhake, nee Kruessel, Emilia and Joseph Kruessel; our dear father-in-law, grandfather, and brother-in-law; after a lingering illness, aged 70 years.Funeral will take place on Monday, Feb. 3, 1919, at 7:45 a.m. from the residence, Halls Ferry Road and Douglas Road, St. Louis County, to Sacred Heart Church, Florissant, Missouri, thence to the cemetery.  Motor.  ~~~ ST. LOUIS POST DISPATCH, St. Louis, MO, Feb. 2, 1919, page 50”"
+    },
+    {
+      "id": "SRC-orc-fg-55153407",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 55153407, Hermann Derhake",
+      "url": "https://www.findagrave.com/memorial/55153407",
+      "rights": "public web",
+      "notes": "“Birth 1789; Death 9 Apr 1877 (aged 87–88)”"
+    },
+    {
+      "id": "SRC-orc-fg-118911093",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 118911093, Margaritte Sandfield Dierake",
+      "url": "https://www.findagrave.com/memorial/118911093",
+      "rights": "public web",
+      "notes": "“\"March the 20th I buried Margaritte Sandfield 72 yrs wife of H. Dierake\"”"
+    },
+    {
+      "id": "SRC-orc-fg-74650783",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 74650783, Joseph Hollander Sr.",
+      "url": "https://www.findagrave.com/memorial/74650783",
+      "rights": "public web",
+      "notes": "“Birth 16 Feb 1803, Erwitte, Kreis Soest, Nordrhein-Westfalen, Germany; Death 1885 (aged 81–82), Weldon Spring, St. Charles County, Missouri, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-47786310",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 47786310, Herman John Kruessel",
+      "url": "https://www.findagrave.com/memorial/47786310",
+      "rights": "public web",
+      "notes": "“Birth 18 Apr 1848, Wesuwe, Landkreis Emsland, Lower Saxony, Germany; Death 30 Jan 1919 (aged 70), Florissant, St. Louis County, Missouri, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-47786308",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 47786308, Elizabeth Brueske Kruessel",
+      "url": "https://www.findagrave.com/memorial/47786308",
+      "rights": "public web",
+      "notes": "“Birth 13 Apr 1857, Florissant, St. Louis County, Missouri, USA; Death 14 Jun 1928 (aged 71), Florissant, St. Louis County, Missouri, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-151039200",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 151039200, Nicholas Zell",
+      "url": "https://www.findagrave.com/memorial/151039200",
+      "rights": "public web",
+      "notes": "“Birth 8 Apr 1820; Death 8 Jun 1900 (aged 80)”"
+    },
+    {
+      "id": "SRC-orc-fg-151039244",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 151039244, Sophia Rheinhardt Zell",
+      "url": "https://www.findagrave.com/memorial/151039244",
+      "rights": "public web",
+      "notes": "“Birth 1828; Death 16 Mar 1911 (aged 82–83)”"
+    },
+    {
+      "id": "SRC-orc-fg-225311409",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 225311409, Amos Apgar",
+      "url": "https://www.findagrave.com/memorial/225311409",
+      "rights": "public web",
+      "notes": "“Amos was the son of David Apgar and Catharine Apgar nee \"Abgee.\"  Amos had at least 6 siblings:  Nicholas, Mary Jane, George, Elias, Oliver and Isaac.”"
+    },
+    {
+      "id": "SRC-orc-fg-225311854",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 225311854, Thirza Emma Green Apgar",
+      "url": "https://www.findagrave.com/memorial/225311854",
+      "rights": "public web",
+      "notes": "“Thirza was the daughter of John Green.  Both parents were born in England.”"
+    },
+    {
+      "id": "SRC-orc-fg-34084712",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 34084712, David Apgar",
+      "url": "https://www.findagrave.com/memorial/34084712",
+      "rights": "public web",
+      "notes": "“Wife Catherine H., Last name unknown;Children Nicholas APGAR b: 1841 in Ohio Mary Jane APGAR b: 19 Aug 1844 in Indiana/Ohio George APGAR b: 1847 in Ohio Amos APGAR b: 1849 in Ohio Elias APGAR b: 1851 in Ohio Oliver APGAR b: 1853 in Ohio Isaac APGAR b: 1855 in Ind”"
+    },
+    {
+      "id": "SRC-orc-fg-51472244",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 51472244, Catherine H Apgar",
+      "url": "https://www.findagrave.com/memorial/51472244",
+      "rights": "public web",
+      "notes": "“Birth 18 Oct 1818, New Jersey, USA; Death 24 Jan 1892 (aged 73), Illinois, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-83353288",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 83353288, Alonzo Arthur Buck",
+      "url": "https://www.findagrave.com/memorial/83353288",
+      "rights": "public web",
+      "notes": "“Birth 23 Dec 1856; Death 23 Dec 1912 (aged 56)”"
+    },
+    {
+      "id": "SRC-orc-fg-99193741",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 99193741, Emma Joanah Schock Buck",
+      "url": "https://www.findagrave.com/memorial/99193741",
+      "rights": "public web",
+      "notes": "“Birth 21 Mar 1862, South Bend, St. Joseph County, Indiana, USA; Death 26 Jun 1945 (aged 83), South Bend, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-70249855",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 70249855, Henry Horace Buck",
+      "url": "https://www.findagrave.com/memorial/70249855",
+      "rights": "public web",
+      "notes": "“Birth 1823, Chautauqua County, New York, USA; Death 28 Sep 1884 (aged 60–61), South Bend, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-70249911",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 70249911, Sarah Cordelia Stuart Buck",
+      "url": "https://www.findagrave.com/memorial/70249911",
+      "rights": "public web",
+      "notes": "“Birth 1834, Ohio, USA; Death 3 May 1878 (aged 43–44), South Bend, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-137150505",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 137150505, Walter Buck",
+      "url": "https://www.findagrave.com/memorial/137150505",
+      "rights": "public web",
+      "notes": "“Chloe is listed on an 1810 land deed with husband Walter Buck and on a deed selling land to son Henry Horace and the 1850 census with Walter and Henry and 1860 census with son Henry Horace Buck after Walter died.”"
+    },
+    {
+      "id": "SRC-orc-fg-176262083",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 176262083, Chloe Flora Buck",
+      "url": "https://www.findagrave.com/memorial/176262083",
+      "rights": "public web",
+      "notes": "“Birth 1774, Massachusetts, USA; Death unknown, Madison Township, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-95406358",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 95406358, Pvt Jonathan Buck",
+      "url": "https://www.findagrave.com/memorial/95406358",
+      "rights": "public web",
+      "notes": "“Jonathan was the father of Walter Buck and two daughters unknown.”"
+    },
+    {
+      "id": "SRC-orc-fg-75797332",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 75797332, Joseph Schock",
+      "url": "https://www.findagrave.com/memorial/75797332",
+      "rights": "public web",
+      "notes": "“Mr. Schock who died about 1898 in Elkhart, Ind., was the father of James E. Schock, 707 South 25th street, William T. Schock, 1104 South 22d street, and Mrs. Emma Buck, Roseland.”"
+    },
+    {
+      "id": "SRC-orc-fg-196844262",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 196844262, Sarah Chamberlain Schock",
+      "url": "https://www.findagrave.com/memorial/196844262",
+      "rights": "public web",
+      "notes": "“Birth 2 Jun 1827, Ohio, USA; Death 26 May 1898 (aged 70), South Bend, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-196822065",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 196822065, Thomas J. Chamberlain",
+      "url": "https://www.findagrave.com/memorial/196822065",
+      "rights": "public web",
+      "notes": "“Birth 1796, Washington County, Pennsylvania, USA; Death 19 Apr 1873 (aged 76–77), German Township, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-196822208",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 196822208, Rachel Hatfield Chamberlain",
+      "url": "https://www.findagrave.com/memorial/196822208",
+      "rights": "public web",
+      "notes": "“Birth 1799, Kentucky, USA; Death 16 Apr 1882 (aged 82–83), South Bend, St. Joseph County, Indiana, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-17083601",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 17083601, Freegift Chamberlain",
+      "url": "https://www.findagrave.com/memorial/17083601",
+      "rights": "public web",
+      "notes": "“His father's probate records and will in Nov 1789 names him as \"Free Chamberlain\"”"
+    },
+    {
+      "id": "SRC-orc-fg-91060998",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 91060998, Richard Chamberlain",
+      "url": "https://www.findagrave.com/memorial/91060998",
+      "rights": "public web",
+      "notes": "“On March 12, 1747, he married Mary Stout in East Windsor, Middlesex County.”"
+    },
+    {
+      "id": "SRC-orc-fg-54732274",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 54732274, Herman Derhake",
+      "url": "https://www.findagrave.com/memorial/54732274",
+      "rights": "public web",
+      "notes": "“Father: Herman DerhakeMother: Margaret Senfeld  Both B. in Germany”"
+    },
+    {
+      "id": "SRC-orc-fg-47912404",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 47912404, Elisabeth Hollander Derhake",
+      "url": "https://www.findagrave.com/memorial/47912404",
+      "rights": "public web",
+      "notes": "“Father: Joseph Hollauder   b. in Germany”"
+    },
+    {
+      "id": "SRC-orc-fg-277137786",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 277137786, Mary Zell Rohn",
+      "url": "https://www.findagrave.com/memorial/277137786",
+      "rights": "public web",
+      "notes": "“Mary was the daughter of Nicholas Zell and Sophie Zell nee Rheinhardt, both of Germany.”"
+    },
+    {
+      "id": "SRC-orc-fg-224673433",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 224673433, Grace Evelyn Apgar Morin",
+      "url": "https://www.findagrave.com/memorial/224673433",
+      "rights": "public web",
+      "notes": "“Birth 16 May 1887, Chicago, Cook County, Illinois, USA; Death 8 Apr 1941 (aged 53), Chicago, Cook County, Illinois, USA”"
+    },
+    {
+      "id": "SRC-orc-fg-151048426",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 151048426, Esther Buck Homuth",
+      "url": "https://www.findagrave.com/memorial/151048426",
+      "rights": "public web",
+      "notes": "“Birth 30 Mar 1890; Death Nov 1970 (aged 80)”"
+    },
+    {
+      "id": "SRC-orc-fg-151048414",
+      "class": "derivative",
+      "type": "grave-memorial",
+      "title": "Find a Grave memorial 151048414, John Emil Homuth",
+      "url": "https://www.findagrave.com/memorial/151048414",
+      "rights": "public web",
+      "notes": "“Birth 29 Jan 1891, Preston, Waterloo Regional Municipality, Ontario, Canada; Death 22 Oct 1962 (aged 71), Knox, Starke County, Indiana, USA”"
     }
   ],
   "persons": [
@@ -681,7 +1109,7 @@
       "name": "Nick Stanfa",
       "sex": "M",
       "living": false,
-      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found. Parents UNKNOWN — dead-end. Possible Stanfa-Stanfa endogamy with Filippa (Stanfa) Bova (both Caccamo); test via Caccamo civil registers (FS film 481396). Not present on the-pagorias.com. PROVEN b.19 Aug 1906 Pennsylvania (not 1907), d.26 Jul 1969 Chicago Heights, per Cook Co. death record; parents Joseph Stanfa + Gloria Bova.",
+      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). If his parents are the couple married at Caccamo in 1897, he was a double first cousin of his wife Jennie’s mother.",
       "birth": {
         "date": "1906-08-19",
         "place": "Pennsylvania, USA"
@@ -698,7 +1126,6 @@
         "SRC-caccamo-series",
         "SRC-caccamo-indici",
         "SRC-stanfa-forum-caccamo",
-        "SRC-candeloro-chicago-heights",
         "SRC-fs-cookco-death-nick-stanfa"
       ]
     },
@@ -830,10 +1257,7 @@
       ],
       "sourceRefs": [
         "SRC-sacred-heart-cem",
-        "SRC-fg-lillian-guinnane",
-        "SRC-nli-carrigaholt",
-        "SRC-clare-carrigaholt-notes",
-        "SRC-nli-cpr-02485"
+        "SRC-fg-lillian-guinnane"
       ]
     },
     {
@@ -1030,7 +1454,7 @@
       "notes": "David A. Rohn III's paternal grandfather (father of David Rohn Jr.). Field circulation sales manager for Newsweek (1934-1940) and the Wall Street Journal (1940-1954). Buried George Washington Memorial Park, Paramus, Bergen Co., NJ. Son of Gustav Adolph Rohn & Mary (Zell). m. (1) Grace (Apgar) 1906 Chicago (div.), (2) Elizabeth (Rinier) 1918. (Find A Grave 277136664; obituary in The Record, Teaneck NJ, Feb 1971.)",
       "media": [
         {
-          "type": "grave",
+          "type": "clipping",
           "file": "sources/rohn-clark/graves/david-rohn-sr-1.jpg"
         }
       ]
@@ -1077,14 +1501,17 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1855"
+        "date": "1855-02-01",
+        "place": "Warsaw, Wyoming County, New York, USA"
       },
       "death": {
-        "date": "1940"
+        "date": "1940-05-28",
+        "place": "Chicago, Cook County, Illinois, USA"
       },
       "notes": "David A. Rohn III's paternal great-grandmother. m. Gustav Adolph Rohn. (Find A Grave 277137786.)",
       "sourceRefs": [
-        "SRC-fs-cookco-deaths-rohn"
+        "SRC-fs-cookco-deaths-rohn",
+        "SRC-orc-fg-277137786"
       ]
     },
     {
@@ -1121,12 +1548,17 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1891"
+        "date": "1891-01-29",
+        "place": "Preston, Waterloo, Ontario, Canada"
       },
       "death": {
-        "date": "1962"
+        "date": "1962-10-22",
+        "place": "Knox, Starke County, Indiana, USA"
       },
-      "notes": "David A. Rohn III's maternal grandfather (father of Eileen Homuth). (Find A Grave, via Eileen 264093209.)"
+      "notes": "David A. Rohn III's maternal grandfather (father of Eileen Homuth). (Find A Grave, via Eileen 264093209.)",
+      "sourceRefs": [
+        "SRC-orc-fg-151048414"
+      ]
     },
     {
       "id": "esther-buck",
@@ -1134,12 +1566,15 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1890"
+        "date": "1890-03-30"
       },
       "death": {
-        "date": "1970"
+        "date": "1970-11"
       },
-      "notes": "David A. Rohn III's maternal grandmother (mother of Eileen Homuth). (Find A Grave, via Eileen 264093209.)"
+      "notes": "David A. Rohn III's maternal grandmother (mother of Eileen Homuth). (Find A Grave, via Eileen 264093209.)",
+      "sourceRefs": [
+        "SRC-orc-fg-151048426"
+      ]
     },
     {
       "id": "peter-n-stanfa",
@@ -1151,10 +1586,12 @@
         "place": ""
       },
       "death": {
-        "date": "",
-        "place": ""
+        "date": "2009-12-01"
       },
-      "notes": "Rita's brother (deceased; predeceased Joseph before 2010). Wife Sharlene. Named as 'the late Peter (Sharlene) Stanfa' in Joseph's 2010 obit and 'Peter N. (Sharlene) Stanfa' in Nicholas's 2015 obit. Birth 12 Sep 1944 per the-pagorias.com (death date not confirmed)."
+      "notes": "Rita's brother (deceased; predeceased Joseph before 2010). Wife Sharlene. Named as 'the late Peter (Sharlene) Stanfa' in Joseph's 2010 obit and 'Peter N. (Sharlene) Stanfa' in Nicholas's 2015 obit. Birth and death dates per the-pagorias.com.",
+      "sourceRefs": [
+        "SRC-pagorias-pagoria"
+      ]
     },
     {
       "id": "gloria-stanfa-bitz",
@@ -1219,18 +1656,22 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1873",
+        "date": "1873-07-01",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "death": {
         "date": "1953",
         "place": "Chicago Heights, Cook County, Illinois, USA"
       },
-      "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com. the-pagorias.com: b.2 Jul 1873 Caccamo, d.19 Oct 1953; parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo.",
+      "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com. the-pagorias.com: b.2 Jul 1873 Caccamo, d.19 Oct 1953; parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo. Birth act 175 of 1873 gives 1 July (registered 2 July, the date the family site uses).",
       "media": [
         {
           "type": "grave",
           "file": "sources/rohn-clark/graves/peter-pagoria-1.jpg"
+        },
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1873-atto-175-pietro-pagoria.jpg"
         }
       ],
       "sourceRefs": [
@@ -1241,8 +1682,7 @@
         "SRC-caccamo-nati-1873",
         "SRC-caccamo-matr-1909",
         "SRC-caccamo-indici",
-        "SRC-caccamo-series",
-        "SRC-candeloro-chicago-heights"
+        "SRC-caccamo-series"
       ]
     },
     {
@@ -1267,6 +1707,12 @@
         "SRC-caccamo-nati-1888",
         "SRC-caccamo-matr-1909",
         "SRC-caccamo-indici"
+      ],
+      "media": [
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1888-atto-215-margherita-bova.jpg"
+        }
       ]
     },
     {
@@ -1276,19 +1722,26 @@
       "living": false,
       "birth": {
         "date": "1863",
-        "place": "Caccamo, Palermo, Sicily, Italy"
+        "place": "Termini Imerese, Palermo, Sicily, Italy"
       },
       "death": {
         "date": "1941",
         "place": ""
       },
-      "notes": "Father of Margaret (Bova) Pagoria; great-great-grandfather of the Stanfa siblings. Find A Grave #263524111. Parent link via FG family links and the-pagorias.com.",
+      "notes": "Father of Margaret (Bova) Pagoria. Villico. Born in Termini, per his 1887 marriage act. Find A Grave #263524111.",
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
         "SRC-fg-ignazio-bova",
         "SRC-caccamo-nati-1888",
-        "SRC-caccamo-series"
+        "SRC-caccamo-series",
+        "SRC-caccamo-matr-1887"
+      ],
+      "media": [
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1887-atto-58-bova-stanfa.jpg"
+        }
       ]
     },
     {
@@ -1297,14 +1750,14 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1865-09-11",
+        "date": "1865-09-12",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "death": {
         "date": "1947-03-31",
         "place": ""
       },
-      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com. Grave (#233474246): b.11 Sep 1865, d.31 Mar 1947; the eldest of 8 Stanfa siblings incl. Giuseppe (1867), NICASIO (1870), Maria Antonia (1872), Filippo (1877), Salvatore (1880), Vincenzo (1884). ENDOGAMY LEAD: whether our Nick Stanfa (b.~1906) descends from this Caccamo Stanfa family (e.g. via Nicasio b.1870) is the open question — chase Nicasio Stanfa in the Caccamo registers.",
+      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa . Find A Grave #233474246. Parent link via FG family links and the-pagorias.com. Grave (#233474246): b.11 Sep 1865, d.31 Mar 1947; the eldest of 8 Stanfa siblings incl. Giuseppe (1867), NICASIO (1870), Maria Antonia (1872), Filippo (1877), Salvatore (1880), Vincenzo (1884). ENDOGAMY LEAD: whether our Nick Stanfa (b.~1906) descends from this Caccamo Stanfa family (e.g. via Nicasio b.1870) is the open question — chase Nicasio Stanfa in the Caccamo registers. Her birth act gives 12 Sep; the stone says 11 Sep.",
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
@@ -1312,7 +1765,19 @@
         "SRC-caccamo-nati-1888",
         "SRC-caccamo-matr-1909",
         "SRC-caccamo-indici",
-        "SRC-stanfa-forum-caccamo"
+        "SRC-stanfa-forum-caccamo",
+        "SRC-caccamo-nati-1865",
+        "SRC-caccamo-matr-1887"
+      ],
+      "media": [
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1887-atto-58-bova-stanfa.jpg"
+        },
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1865-atto-170-filippa-stanfa.jpg"
+        }
       ]
     },
     {
@@ -1324,8 +1789,7 @@
       "death": {},
       "notes": "Father of Charles Bennett Clark; of St. Louis, MO (Charles b. there 1917). Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark ('son of OSCAR CLARK (father) and IDA BENNETT'). No vital-record dates located.",
       "sourceRefs": [
-        "SRC-ssaci-clark",
-        "SRC-oscar-clark-dc-1965-ruleout"
+        "SRC-ssaci-clark"
       ]
     },
     {
@@ -1349,13 +1813,8 @@
         "place": "County Clare, Ireland (per family trees)"
       },
       "death": {},
-      "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record). Surname Ginnane/Guinnane documented in Rahona East townland, Carrigaholt/Moyarta parish, Co. Clare — the parish register (NLI 02485) is the lead to search.",
-      "sourceRefs": [
-        "SRC-nli-carrigaholt",
-        "SRC-clare-ginnane",
-        "SRC-clare-carrigaholt-notes",
-        "SRC-nli-cpr-02485"
-      ]
+      "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record). The surname occurs at Rahona East, Carrigaholt parish, but nothing ties this family to that townland.",
+      "sourceRefs": []
     },
     {
       "id": "sarah-dwyer-guinnane",
@@ -1365,9 +1824,7 @@
       "birth": {},
       "death": {},
       "notes": "Mother of M. Lillian (Guinnane) Clark. Source: MyHeritage/Ancestry user trees (not a primary vital record). Dwyer is also an Irish (Co. Clare area) surname.",
-      "sourceRefs": [
-        "SRC-nli-carrigaholt"
-      ]
+      "sourceRefs": []
     },
     {
       "id": "john-h-derhake",
@@ -1385,7 +1842,7 @@
       "notes": "Kathleen (Derhake) Clark's father. WWII US Army PFC. Husband of Loretta F. (Kloppenburg) Derhake. Buried Sacred Heart Cemetery, Florissant, MO (Sec. OLD Lot 73). Source: Find A Grave memorial 52350335 (dates, burial, spouse & parent links); confirmed as Kathleen's father by Loretta's 2017 obituary ('Beloved wife of the late John H. Derhake'). Grave/portrait photos: graves/john-h-derhake-1..3.jpg.",
       "media": [
         {
-          "type": "grave",
+          "type": "portrait",
           "file": "sources/rohn-clark/graves/john-h-derhake-1.jpg"
         },
         {
@@ -1393,7 +1850,7 @@
           "file": "sources/rohn-clark/graves/john-h-derhake-2.jpg"
         },
         {
-          "type": "grave",
+          "type": "clipping",
           "file": "sources/rohn-clark/graves/john-h-derhake-3.jpg"
         }
       ],
@@ -1416,11 +1873,11 @@
       "notes": "Kathleen (Derhake) Clark's mother. Nee Kloppenburg. Longtime parishioner of St. Ferdinand Church, Florissant. Buried Sacred Heart Cemetery (Section OLD Lot 73). Source: obituary, Hutchens Funeral Homes / St. Louis Post-Dispatch, Mar 2017 (file sources/rohn-clark/loretta-derhake-obituary-2017.txt); Find A Grave memorial 176937012. Grave photos: graves/loretta-derhake-1..3.jpg.",
       "media": [
         {
-          "type": "grave",
+          "type": "portrait",
           "file": "sources/rohn-clark/graves/loretta-derhake-1.jpg"
         },
         {
-          "type": "grave",
+          "type": "portrait",
           "file": "sources/rohn-clark/graves/loretta-derhake-2.jpg"
         },
         {
@@ -1498,8 +1955,6 @@
       "sourceRefs": [
         "SRC-mo-deathcerts",
         "SRC-mo-dc-john-derhake-sr",
-        "SRC-matricula-essen-oldb",
-        "SRC-matricula-vechta",
         "SRC-sacred-heart-florissant",
         "SRC-fs-1930-derhake"
       ]
@@ -1529,14 +1984,14 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1865-05-07",
-        "place": "Germany"
+        "date": "1865-06-25",
+        "place": "Heetberg, Markhausen, Friesoythe, Oldenburg, Germany"
       },
       "death": {
         "date": "1934-10-01",
-        "place": "Missouri, USA"
+        "place": "St. Francois County, Missouri, USA"
       },
-      "notes": "Kathleen (Derhake) Clark's maternal grandfather (father of Loretta). Husband of Helen 'Lena' Korting. Source: Find A Grave memorial 47786074 (parent link on Loretta's memorial 176937012); confirmed deceased by Loretta's 2017 obituary ('late Henry and Helen Kloppenburg'). Grave photo: graves/henry-kloppenburg-1.jpg.",
+      "notes": "Farmer of Florissant. Baptised Johann Henrich Cloppenburg at Markhausen on 26 June 1865. Landed at New York on 9 Aug 1877, aged 12, on the steamer Neckar from Bremen with his mother and brothers. Husband of Helen 'Lena' Korting. Find A Grave #47786074 gives his birth as 7 May 1865; the baptism record is preferred. Kathleen (Derhake) Clark's maternal grandfather.",
       "media": [
         {
           "type": "grave",
@@ -1549,10 +2004,9 @@
         "SRC-sacred-heart-cem",
         "SRC-mo-dc-henry-kloppenburg",
         "SRC-fg-henry-kloppenburg",
-        "SRC-matricula-cloppenburg",
-        "SRC-matricula-vechta",
         "SRC-myheritage-henry-kloppenburg",
-        "SRC-sacred-heart-florissant"
+        "SRC-sacred-heart-florissant",
+        "SRC-ogf-henry"
       ]
     },
     {
@@ -1561,7 +2015,8 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1881-06-24"
+        "date": "1881-06-24",
+        "place": "Moscow Mills, Lincoln County, Missouri, USA"
       },
       "death": {
         "date": "1961-05-28"
@@ -1578,7 +2033,9 @@
         "SRC-myheritage-kloppenburg",
         "SRC-mo-deathcerts",
         "SRC-mo-dc-helen-kloppenburg",
-        "SRC-fg-helen-korting"
+        "SRC-fg-helen-korting",
+        "SRC-ogf-korting",
+        "SRC-flinthill-marriages"
       ]
     },
     {
@@ -1593,37 +2050,44 @@
       "name": "Giovanni Pagoria",
       "sex": "M",
       "birth": {
-        "date": "1824-03-28",
+        "date": "abt 1838",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
-        "SRC-caccamo-series"
+        "SRC-caccamo-series",
+        "SRC-pagorias-pagoria"
       ],
-      "notes": "Father of Pietro Pagoria, per the-pagorias.com (compiled from Caccamo civil/LDS records). Birth-year approximate; confirm via Caccamo stato civile."
+      "notes": "Father of Pietro Pagoria. Villico (farm worker), aged 35 in July 1873 per his son's birth act, so born about 1838; son of the late Filippo Pagoria and the late Giuseppa Sireci. CONFLICT: the-pagorias.com gives 28 Mar 1824. The family website gives his death as 23 Jan 1896, Caccamo; that act would test his age."
     },
     {
       "id": "giovanna-guzzo",
       "name": "Giovanna (Guzzo) Pagoria",
       "sex": "F",
       "birth": {
+        "date": "abt 1843",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers",
-        "SRC-fs-caccamo-civil"
+        "SRC-fs-caccamo-civil",
+        "SRC-pagorias-pagoria"
       ],
-      "notes": "Mother of Pietro Pagoria, per the-pagorias.com. Maiden name Guzzo. Dates unknown; confirm via Caccamo stato civile."
+      "notes": "Mother of Pietro Pagoria. Aged 30 in July 1873, born in Caccamo, daughter of the late Domenico Guzzo and the late Santa Prinzi, per Pietro's birth act. CONFLICT: the family website gives 22 Sep 1832, and death on 7 Mar 1902."
     },
     {
       "id": "william-korting",
-      "name": "William Korting",
+      "name": "Bernard (or William) Korting",
       "sex": "M",
       "sourceRefs": [
-        "SRC-mo-dc-helen-kloppenburg"
+        "SRC-mo-dc-helen-kloppenburg",
+        "SRC-flinthill-marriages"
       ],
-      "notes": "Father of Helen Mary (Korting) Kloppenburg, per her 1961 Missouri death certificate (cert. #18688). Dates unknown."
+      "notes": "Father of Helen Korting, of Lincoln Co., Missouri. The 1900 marriage index names him Bern.; Helen's 1961 death certificate names him William. The original register at Flint Hill would settle it.",
+      "living": false
     },
     {
       "id": "herman-derhake",
@@ -1631,25 +2095,41 @@
       "sex": "M",
       "sourceRefs": [
         "SRC-mo-dc-john-derhake-sr",
-        "SRC-matricula-essen-oldb",
-        "SRC-matricula-vechta",
         "SRC-derhake-natz-1871",
-        "SRC-derhake-natz-decl"
+        "SRC-derhake-natz-decl",
+        "SRC-orc-fg-54732274"
       ],
-      "notes": "Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown. Naturalized in St. Louis (Declaration of Aliens as 'Prussia'; 2nd papers 25 Sep 1871 as 'Germany') per MO State Archives index — proves German origin; birth village not in the index."
+      "notes": "Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown. A Hermann Derhake was naturalized in St. Louis (declaration as 'Prussia'; second papers 25 Sep 1871 as 'Germany'); same name, but not shown to be this man. The surname clusters at Ostbevern, Westphalia, then in Prussia; no link to Herman has been found.",
+      "birth": {
+        "date": "1822-09-27",
+        "place": "Germany"
+      },
+      "death": {
+        "date": "1910-08-02",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      }
     },
     {
       "id": "elizabeth-hollander-derhake",
       "name": "Elizabeth (Hollander) Derhake",
       "sex": "F",
       "sourceRefs": [
-        "SRC-mo-dc-john-derhake-sr"
+        "SRC-mo-dc-john-derhake-sr",
+        "SRC-orc-fg-47912404"
       ],
-      "notes": "Mother of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Maiden name Hollander. Dates unknown."
+      "notes": "Mother of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Maiden name Hollander. Dates unknown.",
+      "birth": {
+        "date": "1839-02-22",
+        "place": "Germany"
+      },
+      "death": {
+        "date": "1914-01-17",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      }
     },
     {
       "id": "gerhard-roettger",
-      "name": "Gerhard Roettger",
+      "name": "Joseph Gerard Roettger",
       "sex": "M",
       "birth": {
         "date": "1874"
@@ -1659,23 +2139,24 @@
       },
       "sourceRefs": [
         "SRC-fg-gerhard-roettger",
-        "SRC-matricula-vechta",
-        "SRC-sacred-heart-florissant"
+        "SRC-sacred-heart-florissant",
+        "SRC-flinthill-marriages"
       ],
-      "notes": "Find A Grave #199476939, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster."
+      "notes": "Of Florissant. Find A Grave #199476939. Parents Hen. Roettger and Ch. Moehlenkamp, per the 1900 marriage index."
     },
     {
       "id": "henry-a-roettger",
-      "name": "Henry A. Roettger",
+      "name": "Alexander Henry Roettger",
       "sex": "M",
       "birth": {
-        "date": "1902"
+        "date": "1902-07-22"
       },
       "death": {
         "date": "1977"
       },
       "sourceRefs": [
-        "SRC-fg-henry-a-roettger"
+        "SRC-fg-henry-a-roettger",
+        "SRC-flinthill-baptisms"
       ],
       "notes": "Find A Grave #81370543, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster."
     },
@@ -1744,13 +2225,15 @@
       "name": "Herman George Kloppenburg",
       "sex": "M",
       "birth": {
-        "date": "1916"
+        "date": "1916-02-25",
+        "place": "Florissant, St. Louis County, Missouri, USA"
       },
       "death": {
-        "date": "1988"
+        "date": "1988-10-07"
       },
       "sourceRefs": [
-        "SRC-fg-herman-kloppenburg"
+        "SRC-fg-herman-kloppenburg",
+        "SRC-ogf-henry"
       ],
       "notes": "Find A Grave #47786075, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster."
     },
@@ -1773,78 +2256,96 @@
       "id": "filippo-pagoria",
       "name": "Filippo Pagoria",
       "sex": "M",
-      "birth": {
-        "place": "Caccamo, Palermo, Sicily, Italy"
-      },
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers",
         "SRC-caccamo-series"
       ],
-      "notes": "Father of Giovanni Pagoria (b.1824), per the-pagorias.com. Confirm in the Caccamo registers."
+      "notes": "Father of Giovanni Pagoria; dead by July 1873, per his grandson Pietro's birth act.",
+      "living": false
     },
     {
       "id": "giuseppa-sireci",
       "name": "Giuseppa (Sireci) Pagoria",
       "sex": "F",
-      "birth": {
-        "place": "Caccamo, Palermo, Sicily, Italy"
-      },
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers",
         "SRC-caccamo-series"
       ],
-      "notes": "Mother of Giovanni Pagoria (b.1824), per the-pagorias.com. Maiden name Sireci."
+      "notes": "Mother of Giovanni Pagoria; dead by July 1873, per her grandson Pietro's birth act.",
+      "living": false
     },
     {
       "id": "henry-kloppenburg-sr",
-      "name": "Henry Kloppenburg Sr.",
+      "name": "Johann Lucas Heinrich \"Henry\" Cloppenburg",
       "sex": "M",
       "birth": {
-        "place": "Germany"
+        "date": "1824-12-19",
+        "place": "Hohefeld, Altenoythe, Friesoythe, Oldenburg, Germany"
       },
       "sourceRefs": [
         "SRC-fg-henry-kloppenburg",
-        "SRC-matricula-cloppenburg",
-        "SRC-matricula-vechta"
+        "SRC-ogf-henry-sr"
       ],
-      "notes": "Father of Henry Kloppenburg (b.1865), born in Germany, per his son's Find A Grave memorial (#47786074). German village not yet identified — Matricula-Online lead (Kloppenburg/Cloppenburg, Oldenburg region)."
+      "notes": "Smallholder (Anbauer) at Heetberg. Baptised 20 Dec 1824 at Altenoythe. Emigrated to Missouri about 1876, a year ahead of his wife and sons. Buried at Sacred Heart, Florissant.",
+      "living": false,
+      "death": {
+        "date": "1898",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      }
     },
     {
       "id": "catherine-timme-kloppenburg",
-      "name": "Catherine (Timme) Kloppenburg",
+      "name": "Maria Catharina (Timme) Kloppenburg",
       "sex": "F",
       "birth": {
+        "date": "abt 1832",
         "place": "Germany"
       },
       "sourceRefs": [
         "SRC-fg-henry-kloppenburg",
-        "SRC-matricula-vechta"
+        "SRC-ogf-timmen",
+        "SRC-ogf-henry-sr"
       ],
-      "notes": "Mother of Henry Kloppenburg (b.1865), born in Germany, per his Find A Grave memorial. Maiden name Timme (an Oldenburg/Münsterland name)."
+      "notes": "Also written Timmen. Crossed on the Neckar in the summer of 1877 with three sons. Two children had died at Heetberg within three weeks of each other in January 1873, and a son was stillborn that March.",
+      "living": false,
+      "death": {
+        "date": "1916-09-26",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      }
     },
     {
       "id": "joseph-stanfa-sr",
       "name": "Joseph Stanfa (Sr.)",
       "sex": "M",
-      "birth": {
-        "place": "Caccamo, Palermo, Sicily, Italy"
-      },
       "sourceRefs": [
-        "SRC-fs-cookco-death-nick-stanfa"
+        "SRC-fs-cookco-death-nick-stanfa",
+        "SRC-caccamo-matr-1897"
       ],
-      "notes": "Father of Nick Stanfa (b.1906 PA), per Nick's Cook Co. death record. Caccamo (Sicily) Stanfa immigrant generation. DISTINCT from Joseph M. Stanfa (Nick's son). Endogamy test: is he related to Filippa (Stanfa) Bova's Caccamo Stanfa family? (Caccamo registers needed.)"
+      "notes": "Father of Nick Stanfa, named in Nick’s Cook Co. death index entry. Probably the Giuseppe Stanfa, aged 30, who married Calogera Bova at Caccamo on 2 Oct 1897; if so, he was a brother of Filippa (Stanfa) Bova.",
+      "media": [
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1897-atto-41-stanfa-bova.jpg"
+        }
+      ]
     },
     {
       "id": "gloria-bova-stanfa",
       "name": "Gloria (Bova) Stanfa",
       "sex": "F",
-      "birth": {
-        "place": "Caccamo, Palermo, Sicily, Italy"
-      },
       "sourceRefs": [
-        "SRC-fs-cookco-death-nick-stanfa"
+        "SRC-fs-cookco-death-nick-stanfa",
+        "SRC-caccamo-matr-1897"
       ],
-      "notes": "Mother of Nick Stanfa (b.1906 PA), per Nick's Cook Co. death record. A BOVA — Nick's wife Jennie Pagoria's mother is also a Bova (Margaret Bova). Likely connects to the Caccamo Bova family (Ignazio Bova / filippa-stanfa-bova) — unproven; a documented Bova endogamy lead."
+      "notes": "Mother of Nick Stanfa, named Gloria in his Cook Co. death index entry. Probably the Calogera Bova, aged 26 and born in Termini, who married Giuseppe Stanfa at Caccamo on 2 Oct 1897; if so, she was a sister of Ignazio Bova.",
+      "media": [
+        {
+          "type": "record",
+          "file": "sources/rohn-clark/records/caccamo-1897-atto-41-stanfa-bova.jpg"
+        }
+      ]
     },
     {
       "id": "paul-hall-clark",
@@ -1858,6 +2359,602 @@
         "SRC-ssaci-clark"
       ],
       "notes": "Son of Oscar Clark + Ida Bennett; full brother of Charles Bennett Clark. Per the SSA Applications & Claims Index."
+    },
+    {
+      "id": "domenico-guzzo",
+      "name": "Domenico Guzzo",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873",
+        "SRC-pagorias-pagoria"
+      ],
+      "notes": "Father of Giovanna Guzzo; dead by July 1873, per Pietro Pagoria's birth act. The family website dates his marriage to Santa Prinzi 8 Apr 1812."
+    },
+    {
+      "id": "santa-prinzi",
+      "name": "Santa (Prinzi) Guzzo",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873"
+      ],
+      "notes": "Mother of Giovanna Guzzo; dead by July 1873, per Pietro Pagoria's birth act."
+    },
+    {
+      "id": "salvatore-bova",
+      "name": "Salvatore Bova",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-matr-1887",
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "Living in Caccamo in 1887 and 1897. His children Ignazio and Calogera were born in Termini."
+    },
+    {
+      "id": "giuseppe-stanfa-caccamo",
+      "name": "Giuseppe Stanfa",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-nati-1865",
+        "SRC-caccamo-matr-1887",
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "Villico (farm worker), aged 26 in September 1865. Living in Caccamo in October 1897.",
+      "birth": {
+        "date": "abt 1839"
+      }
+    },
+    {
+      "id": "johann-lucas-cloppenburg",
+      "name": "Johann Lucas Cloppenburg",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1790-08",
+        "place": "Altenoythe, Friesoythe, Oldenburg, Germany"
+      },
+      "death": {
+        "date": "1837-02-27",
+        "place": "Altenoythe, Friesoythe, Oldenburg, Germany"
+      },
+      "sourceRefs": [
+        "SRC-ogf-lucas"
+      ],
+      "notes": "Smallholder (Anbauer). Baptised 13 Aug 1790, buried 2 Mar 1837, both at Altenoythe. His youngest daughter was born seven months after he died."
+    },
+    {
+      "id": "gesina-bauken",
+      "name": "Gesina Maria Margaretha (Bauken) Cloppenburg",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1797-02",
+        "place": "Altenoythe, Friesoythe, Oldenburg, Germany"
+      },
+      "death": {
+        "date": "bef 1868"
+      },
+      "sourceRefs": [
+        "SRC-ogf-lucas",
+        "SRC-ogf-henry-sr"
+      ],
+      "notes": "m. Johann Lucas Cloppenburg 13 Apr 1820, Altenoythe."
+    },
+    {
+      "id": "johann-gerd-timme",
+      "name": "Johann Gerd Timme",
+      "sex": "M",
+      "living": false,
+      "sourceRefs": [
+        "SRC-ogf-timmen"
+      ],
+      "notes": "Father of Maria Catharina Timme. Dates unknown."
+    },
+    {
+      "id": "maria-eulenbrink",
+      "name": "Maria (Eulenbrink) Timme",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-ogf-timmen"
+      ],
+      "notes": "Mother of Maria Catharina Timme. Dates unknown."
+    },
+    {
+      "id": "george-kloppenburg-1863",
+      "name": "Johann Gerhard \"George\" Kloppenburg",
+      "sex": "M",
+      "living": false,
+      "collateral": true,
+      "birth": {
+        "date": "1863-06-02",
+        "place": "Heetberg, Markhausen, Friesoythe, Oldenburg, Germany"
+      },
+      "death": {
+        "date": "1941-06-24",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "sourceRefs": [
+        "SRC-ogf-george"
+      ],
+      "notes": "Older brother of Henry. Crossed on the Neckar in 1877."
+    },
+    {
+      "id": "wilhelm-kloppenburg-1875",
+      "name": "Johann Wilhelm Kloppenburg",
+      "sex": "M",
+      "living": false,
+      "collateral": true,
+      "birth": {
+        "date": "1875-07-30",
+        "place": "Heetberg, Markhausen, Friesoythe, Oldenburg, Germany"
+      },
+      "sourceRefs": [
+        "SRC-ogf-wilhelm"
+      ],
+      "notes": "Younger brother of Henry. Crossed on the Neckar in 1877, aged two."
+    },
+    {
+      "id": "mary-wermes",
+      "name": "Mary (Wermes) Korting",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-flinthill-marriages"
+      ],
+      "notes": "Mother of Helen Korting, per the 1900 marriage index. Possibly the Mary Korting-Kreienbaum (1848-1892) buried at Old Monroe, Find A Grave #194649958; not confirmed."
+    },
+    {
+      "id": "rosaria-azzarello",
+      "name": "Rosaria (Azzarello) Stanfa",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "abt 1843"
+      },
+      "sourceRefs": [
+        "SRC-caccamo-nati-1865",
+        "SRC-caccamo-matr-1887",
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "Aged 22 in September 1865. Living in Caccamo in October 1897."
+    },
+    {
+      "id": "margherita-zuccaro",
+      "name": "Margherita (Zuccaro) Bova",
+      "sex": "F",
+      "living": false,
+      "death": {
+        "date": "bef 1887-10-15"
+      },
+      "sourceRefs": [
+        "SRC-caccamo-matr-1887",
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "Recorded as dead (\"fu\") in her son’s 1887 marriage act. The 1897 act for Calogera omits the word."
+    },
+    {
+      "id": "hermann-derhake-1789",
+      "name": "Hermann Derhake",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1789"
+      },
+      "death": {
+        "date": "1877-04-09"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-55153407"
+      ],
+      "notes": "Buried at Sacred Heart, Florissant. German parish not known. Vitals from a compiled memorial."
+    },
+    {
+      "id": "margaret-senfeld-derhake",
+      "name": "Margaret (Senfeld) Derhake",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1791"
+      },
+      "death": {
+        "date": "1863-03"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-118911093"
+      ],
+      "notes": "Surname written Senfeld and Sandfield. Buried 20 March 1863 by the Jesuit J. F. Van Assche, aged 72; the birth year is worked out from that age."
+    },
+    {
+      "id": "joseph-hollander-sr",
+      "name": "Joseph Hollander",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1803-02-16",
+        "place": "Erwitte, Kreis Soest, Nordrhein-Westfalen, Germany"
+      },
+      "death": {
+        "date": "1885",
+        "place": "Weldon Spring, St. Charles County, Missouri, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-74650783"
+      ],
+      "notes": "The birthplace Erwitte is a contributor's entry with no record cited. Burial Saint Joseph Cemetery, Cottleville."
+    },
+    {
+      "id": "herman-john-kruessel",
+      "name": "Herman John Kruessel",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1848-04-18",
+        "place": "Wesuwe, Emsland, Lower Saxony, Germany"
+      },
+      "death": {
+        "date": "1919-01-30",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-47786310",
+        "SRC-orc-kruessel-obit-1919"
+      ],
+      "notes": "Funeral notice names his daughter Helena Derhake. The birthplace Wesuwe is a memorial entry, not a register reading."
+    },
+    {
+      "id": "elizabeth-brueske-kruessel",
+      "name": "Elizabeth (Brueske) Kruessel",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1857-04-13",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "death": {
+        "date": "1928-06-14",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-47786308",
+        "SRC-orc-kruessel-obit-1919"
+      ],
+      "notes": "Written Bruske in her husband's funeral notice."
+    },
+    {
+      "id": "nicholas-zell",
+      "name": "Nicholas Zell",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1820-04-08"
+      },
+      "death": {
+        "date": "1900-06-08"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-151039200",
+        "SRC-orc-foster-marshall"
+      ],
+      "notes": "Buried Prospect Hill Cemetery, Blue Rapids, Kansas. \"N. Zell\" is in the 1870 list of Blue Rapids residents. German birthplace not known."
+    },
+    {
+      "id": "sophia-rheinhardt-zell",
+      "name": "Sophia (Rheinhardt) Zell",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1828"
+      },
+      "death": {
+        "date": "1911-03-16"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-151039244"
+      ],
+      "notes": "Buried Prospect Hill Cemetery, Blue Rapids, Kansas."
+    },
+    {
+      "id": "amos-apgar",
+      "name": "Amos Apgar",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1848-08-23",
+        "place": "Ohio, USA"
+      },
+      "death": {
+        "date": "1920-09-09",
+        "place": "Chicago, Cook County, Illinois, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-225311409"
+      ],
+      "notes": "Iron molder."
+    },
+    {
+      "id": "thirza-green",
+      "name": "Thirza Emma (Green) Apgar",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1854-01-06",
+        "place": "East Liverpool, Columbiana County, Ohio, USA"
+      },
+      "death": {
+        "date": "1941-11-21",
+        "place": "Chicago, Cook County, Illinois, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-225311854"
+      ],
+      "notes": "Daughter of a John Green; both parents born in England."
+    },
+    {
+      "id": "david-apgar-1811",
+      "name": "David Apgar",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1811-08-11",
+        "place": "Hunterdon County, New Jersey, USA"
+      },
+      "death": {
+        "date": "1886-10-24",
+        "place": "Clermont County, Ohio, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-34084712"
+      ],
+      "notes": "Buried Stonelick IOOF Cemetery, Clermont County, Ohio. No parents found; Chambers, Early Germans of New Jersey, has no David who fits."
+    },
+    {
+      "id": "catherine-apgar-1818",
+      "name": "Catherine H. Apgar",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1818-10-18",
+        "place": "New Jersey, USA"
+      },
+      "death": {
+        "date": "1892-01-24",
+        "place": "Illinois, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-51472244"
+      ],
+      "notes": "Maiden name uncertain: \"Abgee\" on her son's memorial, unknown on her husband's. \"Abgee\" may only be a form of Apgar."
+    },
+    {
+      "id": "alonzo-buck",
+      "name": "Alonzo Arthur Buck",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1856-12-23"
+      },
+      "death": {
+        "date": "1912-12-23"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-83353288"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "emma-schock-buck",
+      "name": "Emma Joanah (Schock) Buck",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1862-03-21",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "death": {
+        "date": "1945-06-26",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-99193741"
+      ],
+      "notes": "Named \"Mrs. Emma Buck, Roseland\" as a daughter of Joseph Schock in the South Bend Tribune, 16 Oct 1924."
+    },
+    {
+      "id": "henry-horace-buck",
+      "name": "Henry Horace Buck",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1823",
+        "place": "Chautauqua County, New York, USA"
+      },
+      "death": {
+        "date": "1884-09-28",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-70249855"
+      ],
+      "notes": "Civil War veteran per the memorial."
+    },
+    {
+      "id": "sarah-stuart-buck",
+      "name": "Sarah Cordelia (Stuart) Buck",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1834",
+        "place": "Ohio, USA"
+      },
+      "death": {
+        "date": "1878-05-03",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-70249911"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "walter-buck-1776",
+      "name": "Walter Buck",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1776",
+        "place": "Connecticut, USA"
+      },
+      "death": {
+        "date": "1858",
+        "place": "St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-137150505"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "chloe-buck",
+      "name": "Chloe Flora Buck",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "abt 1785"
+      },
+      "death": {
+        "place": "Madison Township, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-176262083"
+      ],
+      "notes": "Maiden name unknown. Her own page says born 1774, her husband's says about 1784/85; only the later date fits children born 1821-1826."
+    },
+    {
+      "id": "jonathan-buck-1751",
+      "name": "Jonathan Buck",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1751",
+        "place": "Sharon, Litchfield County, Connecticut, USA"
+      },
+      "death": {
+        "date": "1840",
+        "place": "Elyria, Lorain County, Ohio, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-95406358"
+      ],
+      "notes": "Revolutionary War pension S3108 per the memorial. Wife Irena, surname unknown. The Mary Breckenridge given in some trees is a different man's wife, per the memorial."
+    },
+    {
+      "id": "joseph-schock",
+      "name": "Joseph Schock",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1824-02-13",
+        "place": "Ohio, USA"
+      },
+      "death": {
+        "date": "1905-09-20",
+        "place": "Elkhart, Elkhart County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-75797332"
+      ],
+      "notes": "Civil War soldier. The 1924 newspaper says he died about 1898; the memorial says 1905."
+    },
+    {
+      "id": "sarah-chamberlain-schock",
+      "name": "Sarah (Chamberlain) Schock",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1827-06-02",
+        "place": "Ohio, USA"
+      },
+      "death": {
+        "date": "1898-05-26",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-196844262"
+      ],
+      "notes": "Divorced 17 March 1884."
+    },
+    {
+      "id": "thomas-chamberlain-1796",
+      "name": "Thomas J. Chamberlain",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1796",
+        "place": "Washington County, Pennsylvania, USA"
+      },
+      "death": {
+        "date": "1873-04-19",
+        "place": "German Township, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-196822065"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "rachel-hatfield",
+      "name": "Rachel (Hatfield) Chamberlain",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1799",
+        "place": "Kentucky, USA"
+      },
+      "death": {
+        "date": "1882-04-16",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-196822208",
+        "SRC-orc-dar-ind-roster-2"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "freegift-chamberlain",
+      "name": "Freegift Chamberlain",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1758-10-20"
+      },
+      "death": {
+        "date": "1838-01",
+        "place": "South Bend, St. Joseph County, Indiana, USA"
+      },
+      "sourceRefs": [
+        "SRC-orc-fg-17083601",
+        "SRC-orc-howard-1907-chamberlain",
+        "SRC-orc-dar-ind-roster-2"
+      ],
+      "notes": "Revolutionary War pensioner, file S. 3151. Born in London per the 1907 county history and the DAR roster; Find a Grave says East Amwell, New Jersey."
+    },
+    {
+      "id": "elizabeth-whitaker",
+      "name": "Elizabeth (Whitaker) Chamberlain",
+      "sex": "F",
+      "living": false,
+      "sourceRefs": [
+        "SRC-orc-howard-1907-chamberlain",
+        "SRC-orc-dar-ind-roster-2"
+      ],
+      "notes": "Buried Mount Pleasant Cemetery, South Bend, per Howard. One sketch calls her family Irish, another in the same book calls her a native of Scotland."
     }
   ],
   "relationships": [
@@ -2442,7 +3539,10 @@
       "type": "spouse",
       "a": "ignazio-bova",
       "b": "filippa-stanfa-bova",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1887"
+      ]
     },
     {
       "type": "parent-child",
@@ -2556,13 +3656,21 @@
       "type": "parent-child",
       "parent": "ignazio-bova",
       "child": "margaret-bova-pagoria",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888"
+      ],
+      "notes": "Named in birth act 215 of 1888, Caccamo."
     },
     {
       "type": "parent-child",
       "parent": "filippa-stanfa-bova",
       "child": "margaret-bova-pagoria",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888"
+      ],
+      "notes": "Named in birth act 215 of 1888, Caccamo."
     },
     {
       "type": "parent-child",
@@ -2724,24 +3832,33 @@
       "type": "parent-child",
       "parent": "giovanni-pagoria",
       "child": "peter-pagoria",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers"
-      ]
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
     },
     {
       "type": "parent-child",
       "parent": "giovanna-guzzo",
       "child": "peter-pagoria",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers"
-      ]
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
     },
     {
       "type": "spouse",
       "a": "giovanni-pagoria",
-      "b": "giovanna-guzzo"
+      "b": "giovanna-guzzo",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873"
+      ],
+      "notes": "The family website dates the marriage 16 Oct 1859."
     },
     {
       "type": "parent-child",
@@ -2779,7 +3896,11 @@
       "type": "spouse",
       "a": "gerhard-roettger",
       "b": "helen-korting-kloppenburg",
-      "notes": "m. 1901"
+      "notes": "m. 28 Nov 1900, St. Theodore, Flint Hill, MO",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-flinthill-marriages"
+      ]
     },
     {
       "type": "parent-child",
@@ -2911,19 +4032,23 @@
       "type": "parent-child",
       "parent": "filippo-pagoria",
       "child": "giovanni-pagoria",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers"
-      ]
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
     },
     {
       "type": "parent-child",
       "parent": "giuseppa-sireci",
       "child": "giovanni-pagoria",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
+        "SRC-caccamo-nati-1873",
         "SRC-pagorias-oldtimers"
-      ]
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
     },
     {
       "type": "spouse",
@@ -2934,24 +4059,31 @@
       "type": "parent-child",
       "parent": "henry-kloppenburg-sr",
       "child": "henry-kloppenburg",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
-        "SRC-fg-henry-kloppenburg"
+        "SRC-fg-henry-kloppenburg",
+        "SRC-ogf-henry"
       ]
     },
     {
       "type": "parent-child",
       "parent": "catherine-timme-kloppenburg",
       "child": "henry-kloppenburg",
-      "evidence": "likely",
+      "evidence": "proven",
       "sourceRefs": [
-        "SRC-fg-henry-kloppenburg"
+        "SRC-fg-henry-kloppenburg",
+        "SRC-ogf-henry"
       ]
     },
     {
       "type": "spouse",
       "a": "henry-kloppenburg-sr",
-      "b": "catherine-timme-kloppenburg"
+      "b": "catherine-timme-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ],
+      "notes": "m. 14 Feb 1863, Friesoythe"
     },
     {
       "type": "parent-child",
@@ -2974,7 +4106,11 @@
     {
       "type": "spouse",
       "a": "joseph-stanfa-sr",
-      "b": "gloria-bova-stanfa"
+      "b": "gloria-bova-stanfa",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1897"
+      ]
     },
     {
       "type": "parent-child",
@@ -2993,6 +4129,693 @@
       "sourceRefs": [
         "SRC-ssaci-clark"
       ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "domenico-guzzo",
+      "child": "giovanna-guzzo",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873"
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
+    },
+    {
+      "type": "parent-child",
+      "parent": "santa-prinzi",
+      "child": "giovanna-guzzo",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873"
+      ],
+      "notes": "Named in birth act 175 of 1873, Caccamo."
+    },
+    {
+      "type": "parent-child",
+      "parent": "salvatore-bova",
+      "child": "ignazio-bova",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-matr-1887"
+      ],
+      "notes": "Named in birth act 215 of 1888, Caccamo."
+    },
+    {
+      "type": "parent-child",
+      "parent": "giuseppe-stanfa-caccamo",
+      "child": "filippa-stanfa-bova",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1888",
+        "SRC-caccamo-nati-1865",
+        "SRC-caccamo-matr-1887"
+      ],
+      "notes": "Named in birth act 215 of 1888, Caccamo."
+    },
+    {
+      "type": "spouse",
+      "a": "domenico-guzzo",
+      "b": "santa-prinzi",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1873"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johann-lucas-cloppenburg",
+      "child": "henry-kloppenburg-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "gesina-bauken",
+      "child": "henry-kloppenburg-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "johann-lucas-cloppenburg",
+      "b": "gesina-bauken",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-lucas"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "johann-gerd-timme",
+      "child": "catherine-timme-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-timmen"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "maria-eulenbrink",
+      "child": "catherine-timme-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-timmen"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "johann-gerd-timme",
+      "b": "maria-eulenbrink",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-timmen"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-kloppenburg-sr",
+      "child": "george-kloppenburg-1863",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catherine-timme-kloppenburg",
+      "child": "george-kloppenburg-1863",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-kloppenburg-sr",
+      "child": "wilhelm-kloppenburg-1875",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "catherine-timme-kloppenburg",
+      "child": "wilhelm-kloppenburg-1875",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-ogf-henry-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "mary-wermes",
+      "child": "helen-korting-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-flinthill-marriages"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "william-korting",
+      "b": "mary-wermes",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-flinthill-marriages"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "rosaria-azzarello",
+      "child": "filippa-stanfa-bova",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1865",
+        "SRC-caccamo-matr-1887"
+      ],
+      "notes": ""
+    },
+    {
+      "type": "parent-child",
+      "parent": "margherita-zuccaro",
+      "child": "ignazio-bova",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1887"
+      ],
+      "notes": ""
+    },
+    {
+      "type": "parent-child",
+      "parent": "giuseppe-stanfa-caccamo",
+      "child": "joseph-stanfa-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "The 1897 act proves these parents for Giuseppe Stanfa and Calogera Bova. That the couple are Nick’s parents Joseph and \"Gloria\" is inferred: same surnames, Joseph is Giuseppe, and theirs is the only Stanfa–Bova marriage under a Stanfa groom in the Caccamo index for 1886–1910."
+    },
+    {
+      "type": "parent-child",
+      "parent": "rosaria-azzarello",
+      "child": "joseph-stanfa-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "The 1897 act proves these parents for Giuseppe Stanfa and Calogera Bova. That the couple are Nick’s parents Joseph and \"Gloria\" is inferred: same surnames, Joseph is Giuseppe, and theirs is the only Stanfa–Bova marriage under a Stanfa groom in the Caccamo index for 1886–1910."
+    },
+    {
+      "type": "parent-child",
+      "parent": "salvatore-bova",
+      "child": "gloria-bova-stanfa",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "The 1897 act proves these parents for Giuseppe Stanfa and Calogera Bova. That the couple are Nick’s parents Joseph and \"Gloria\" is inferred: same surnames, Joseph is Giuseppe, and theirs is the only Stanfa–Bova marriage under a Stanfa groom in the Caccamo index for 1886–1910."
+    },
+    {
+      "type": "parent-child",
+      "parent": "margherita-zuccaro",
+      "child": "gloria-bova-stanfa",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1897"
+      ],
+      "notes": "The 1897 act proves these parents for Giuseppe Stanfa and Calogera Bova. That the couple are Nick’s parents Joseph and \"Gloria\" is inferred: same surnames, Joseph is Giuseppe, and theirs is the only Stanfa–Bova marriage under a Stanfa groom in the Caccamo index for 1886–1910."
+    },
+    {
+      "type": "spouse",
+      "a": "giuseppe-stanfa-caccamo",
+      "b": "rosaria-azzarello",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-nati-1865"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "salvatore-bova",
+      "b": "margherita-zuccaro",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-caccamo-matr-1887"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "hermann-derhake-1789",
+      "child": "herman-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-54732274",
+        "SRC-orc-fg-118911093",
+        "SRC-orc-fg-55153407"
+      ],
+      "notes": "The son's memorial names father Herman Derhake and mother Margaret Senfeld; a separate 1863 burial entry has Margaritte Sandfield, wife of H. Dierake."
+    },
+    {
+      "type": "parent-child",
+      "parent": "margaret-senfeld-derhake",
+      "child": "herman-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-54732274",
+        "SRC-orc-fg-118911093"
+      ],
+      "notes": "Mother's surname agrees between the son's memorial (Senfeld) and the 1863 burial entry (Sandfield). Neither original was seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "joseph-hollander-sr",
+      "child": "elizabeth-hollander-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-47912404",
+        "SRC-orc-fg-74650783"
+      ],
+      "notes": "Her memorial names father \"Joseph Hollauder\". That he is the Joseph of Cottleville rests on a memorial link."
+    },
+    {
+      "type": "parent-child",
+      "parent": "herman-john-kruessel",
+      "child": "helen-kruessel-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-kruessel-obit-1919"
+      ],
+      "notes": "1919 notice, \"dear father of ... Helena Derhake, nee Kruessel\". Transcription only; becomes proven when the page is seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "elizabeth-brueske-kruessel",
+      "child": "helen-kruessel-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-kruessel-obit-1919",
+        "SRC-orc-fg-47786308"
+      ],
+      "notes": "Wife named in the 1919 notice that names Helena as his daughter; motherhood is inferred."
+    },
+    {
+      "type": "parent-child",
+      "parent": "nicholas-zell",
+      "child": "mary-zell",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-277137786",
+        "SRC-orc-foster-marshall"
+      ],
+      "notes": "Named in her memorial. The family is placed at Blue Rapids in 1870, where Mary's son David Rohn was born in 1884. No record image seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "sophia-rheinhardt-zell",
+      "child": "mary-zell",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-277137786",
+        "SRC-orc-foster-marshall"
+      ],
+      "notes": "Named in her memorial. The family is placed at Blue Rapids in 1870, where Mary's son David Rohn was born in 1884. No record image seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "amos-apgar",
+      "child": "grace-apgar",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-225311409",
+        "SRC-orc-fg-225311854",
+        "SRC-orc-fg-224673433"
+      ],
+      "notes": "Grace is listed among the children on both parents' memorials."
+    },
+    {
+      "type": "parent-child",
+      "parent": "thirza-green",
+      "child": "grace-apgar",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-225311409",
+        "SRC-orc-fg-225311854",
+        "SRC-orc-fg-224673433"
+      ],
+      "notes": "Grace is listed among the children on both parents' memorials."
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-apgar-1811",
+      "child": "amos-apgar",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-225311409",
+        "SRC-orc-fg-34084712"
+      ],
+      "notes": "Both memorials give the same seven children (Nicholas, Mary Jane, George, Amos, Elias, Oliver, Isaac). Compiled, not a record."
+    },
+    {
+      "type": "parent-child",
+      "parent": "catherine-apgar-1818",
+      "child": "amos-apgar",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-225311409",
+        "SRC-orc-fg-34084712"
+      ],
+      "notes": "Both memorials give the same seven children (Nicholas, Mary Jane, George, Amos, Elias, Oliver, Isaac). Compiled, not a record."
+    },
+    {
+      "type": "parent-child",
+      "parent": "alonzo-buck",
+      "child": "esther-buck",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-151048426",
+        "SRC-orc-fg-99193741"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it. Every older Buck, Schock, Chamberlain and Stout generation depends on this link."
+    },
+    {
+      "type": "parent-child",
+      "parent": "emma-schock-buck",
+      "child": "esther-buck",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-151048426",
+        "SRC-orc-fg-99193741"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it. Every older Buck, Schock, Chamberlain and Stout generation depends on this link."
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-horace-buck",
+      "child": "alonzo-buck",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-83353288",
+        "SRC-orc-fg-70249855"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it."
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-stuart-buck",
+      "child": "alonzo-buck",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-83353288",
+        "SRC-orc-fg-70249911"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it."
+    },
+    {
+      "type": "parent-child",
+      "parent": "walter-buck-1776",
+      "child": "henry-horace-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-137150505"
+      ],
+      "notes": "The memorial cites a deed to son Henry Horace and the 1850 and 1860 censuses. Those were not seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "chloe-buck",
+      "child": "henry-horace-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-137150505"
+      ],
+      "notes": "The memorial cites a deed to son Henry Horace and the 1850 and 1860 censuses. Those were not seen."
+    },
+    {
+      "type": "parent-child",
+      "parent": "jonathan-buck-1751",
+      "child": "walter-buck-1776",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-95406358",
+        "SRC-orc-fg-137150505"
+      ],
+      "notes": "The memorial states it; no record naming Walter as his son is quoted."
+    },
+    {
+      "type": "parent-child",
+      "parent": "joseph-schock",
+      "child": "emma-schock-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-75797332"
+      ],
+      "notes": "South Bend Tribune, 16 Oct 1924, p. 15, transcribed: father of \"Mrs. Emma Buck, Roseland\"."
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-chamberlain-schock",
+      "child": "emma-schock-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-75797332",
+        "SRC-orc-fg-196844262"
+      ],
+      "notes": "The same article quotes Joseph's 1864 letter to his wife Sarah, two years after Emma's birth; the memorial dates the marriage 1844."
+    },
+    {
+      "type": "parent-child",
+      "parent": "thomas-chamberlain-1796",
+      "child": "sarah-chamberlain-schock",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-196844262",
+        "SRC-orc-fg-196822065"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it."
+    },
+    {
+      "type": "parent-child",
+      "parent": "rachel-hatfield",
+      "child": "sarah-chamberlain-schock",
+      "evidence": "tree-claim",
+      "sourceRefs": [
+        "SRC-orc-fg-196844262",
+        "SRC-orc-fg-196822065"
+      ],
+      "notes": "Memorial family link only; no obituary or record supports it."
+    },
+    {
+      "type": "parent-child",
+      "parent": "freegift-chamberlain",
+      "child": "thomas-chamberlain-1796",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-howard-1907-chamberlain",
+        "SRC-orc-dar-ind-roster-2"
+      ],
+      "notes": "Two published accounts list son Thomas; the DAR roster adds that he married Rachel Hatfield."
+    },
+    {
+      "type": "parent-child",
+      "parent": "elizabeth-whitaker",
+      "child": "thomas-chamberlain-1796",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-howard-1907-chamberlain",
+        "SRC-orc-dar-ind-roster-2"
+      ],
+      "notes": "Same two published accounts."
+    },
+    {
+      "type": "spouse",
+      "a": "hermann-derhake-1789",
+      "b": "margaret-senfeld-derhake",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-118911093"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "herman-john-kruessel",
+      "b": "elizabeth-brueske-kruessel",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-kruessel-obit-1919"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "nicholas-zell",
+      "b": "sophia-rheinhardt-zell",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-151039200"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "amos-apgar",
+      "b": "thirza-green",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-225311854"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "david-apgar-1811",
+      "b": "catherine-apgar-1818",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-34084712"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "alonzo-buck",
+      "b": "emma-schock-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-99193741"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "henry-horace-buck",
+      "b": "sarah-stuart-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-70249855"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "walter-buck-1776",
+      "b": "chloe-buck",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-137150505"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "joseph-schock",
+      "b": "sarah-chamberlain-schock",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-fg-196844262",
+        "SRC-orc-fg-75797332"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "thomas-chamberlain-1796",
+      "b": "rachel-hatfield",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-dar-ind-roster-2"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "freegift-chamberlain",
+      "b": "elizabeth-whitaker",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-orc-dar-ind-roster-2",
+        "SRC-orc-howard-1907-chamberlain"
+      ]
+    }
+  ],
+  "leads": [
+    {
+      "source": "SRC-nli-carrigaholt",
+      "persons": [
+        "lillian-guinnane",
+        "patrick-guinnane",
+        "sarah-dwyer-guinnane"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-clare-ginnane",
+      "persons": [
+        "patrick-guinnane"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-matricula-vechta",
+      "persons": [
+        "john-henry-derhake-sr",
+        "henry-kloppenburg",
+        "herman-derhake",
+        "gerhard-roettger",
+        "henry-kloppenburg-sr",
+        "catherine-timme-kloppenburg"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-matricula-cloppenburg",
+      "persons": [
+        "henry-kloppenburg",
+        "henry-kloppenburg-sr"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-matricula-essen-oldb",
+      "persons": [
+        "john-henry-derhake-sr",
+        "herman-derhake"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-clare-carrigaholt-notes",
+      "persons": [
+        "lillian-guinnane",
+        "patrick-guinnane"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-nli-cpr-02485",
+      "persons": [
+        "lillian-guinnane",
+        "patrick-guinnane"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-candeloro-chicago-heights",
+      "persons": [
+        "nick-stanfa-sr",
+        "peter-pagoria"
+      ],
+      "why": "Same surname or place only; no entry for this person has been found in it."
+    },
+    {
+      "source": "SRC-oscar-clark-dc-1965-ruleout",
+      "persons": [
+        "oscar-clark"
+      ],
+      "why": "Ruled out: a different Oscar Clark."
+    },
+    {
+      "source": "SRC-orc-fg-91060998",
+      "persons": [
+        "freegift-chamberlain"
+      ],
+      "why": "Find a Grave makes Freegift a son of Richard Chamberlain and Mary Stout of New Jersey, and through her a descendant of Richard and Penelope Stout of Middletown. Two published accounts say he was born in London. His pension file and Richard’s 1789 will (Washington Co., Pennsylvania) would settle it."
     }
   ]
 }
