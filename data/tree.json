@@ -393,7 +393,8 @@
         "SRC-jordanluth",
         "SRC-fg-judith-lichtenwalner",
         "SRC-hopkinthomas-lichtenwalner",
-        "SRC-forgottenbooks-lichtenwalner"
+        "SRC-forgottenbooks-lichtenwalner",
+        "SRC-montgomery-lichtenwalner"
       ],
       "media": [
         {
@@ -431,7 +432,8 @@
         "SRC-samuel-1737-kuntz",
         "SRC-kuntz-jacob-sar",
         "SRC-kuntz-george-sar",
-        "SRC-northampton-revtax"
+        "SRC-northampton-revtax",
+        "SRC-burgert-northern-alsace"
       ]
     },
     {
@@ -7991,6 +7993,30 @@
       "title": "Bottorff (John Bottorff) Family Cemetery transcription, Charlestown, Clark Co. IN",
       "url": "https://usgennet.org/usa/in/county/clark/cemeteries/bottorffcem.html",
       "notes": "Full transcription (fetched): ~16-17 Bottorff burials incl. John Bottorff (1779-1867), Gabriel (1819-1909), Lewis (1788-1837). NONE named Milton or Milton Smyser Bottorff. This cemetery (FG #84400) is in CLARK Co., not Bartholomew. Baird's History of Clark Co. (1909) notes an unnamed Bottorff sibling b.17 Feb 1826 — a plausible but unproven match for 'Milton (1826)'."
+    },
+    {
+      "id": "SRC-burgert-northern-alsace",
+      "class": "published",
+      "type": "emigration-origin study",
+      "title": "Annette K. Burgert, Eighteenth Century Emigrants from the Northern Alsace to America (PA German Society v.26, 1992)",
+      "url": "https://www.familysearch.org/search/catalog/613535",
+      "notes": "The standard village-origin study for Northern Alsace emigrants — the book most likely to name the Kuntz emigration village & parish. Index must be read directly (not yet consulted). The Niederbronn/Alsace Kuntz claim traces to this work but via the Johan Jacob Kuntz (1692, ship Charming Nancy) line, NOT confirmed as John Philip Kuntz's."
+    },
+    {
+      "id": "SRC-montgomery-lichtenwalner",
+      "class": "derivative",
+      "type": "county-history family sketch",
+      "title": "Montgomery, Historical & Biographical Annals of Berks County — Lichtenwalner family sketch",
+      "url": "https://www.pa-roots.com/?p=25117",
+      "notes": "'Johannes Lichtenwallner, the common ancestor... was born at or near Kolmberg, Germany, in about the year 1708. He emigrated... in 1733... arrived at Philadelphia, Aug. 17, 1733, on the ship Samuel, of London, from the Palatinate or Rhine country.' The 'Kolmberg' tradition (competes with the 'Kreuth' one); places the family in the Palatinate/Rhineland. 'Kolmberg' not yet located in a gazetteer."
+    },
+    {
+      "id": "SRC-samuel-1731-steininger",
+      "class": "published",
+      "type": "ship arrival list",
+      "title": "Passenger list, ship Samuel (Hugh Percy), Philadelphia, qualified 17 Aug 1731 — Leonart Steininger",
+      "url": "https://www.geocities.ws/dtbostwick/shiplists_pa1731.html",
+      "notes": "Transcription (Strassburger-Hinke List 14B): 'Leonart Steininger' qualified at Philadelphia 17 Aug 1731 on the ship Samuel from Rotterdam. Candidate immigrant for the Steininger line (Maria C. Steininger, John Philip Kuntz's wife). Arrival only; no origin village. Verify against the printed S-H list (geocities 403s bots)."
     }
   ]
 }
