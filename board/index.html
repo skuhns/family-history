@@ -43,6 +43,17 @@
   #homebtn,#madbtn{margin-top:9px;margin-left:6px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);
     background:#fffdf8;color:var(--ink);font-family:-apple-system,sans-serif;font-size:12px;cursor:pointer;vertical-align:top}
   #homebtn:hover,#madbtn:hover{background:#f3efe4}
+  #modes{display:inline-flex;gap:0;margin-right:10px;border:1px solid var(--line);border-radius:9px;overflow:hidden;vertical-align:top}
+  #modes button{padding:7px 14px;border:0;border-right:1px solid var(--line);background:#fffdf8;color:var(--ink);
+    font-family:-apple-system,sans-serif;font-size:12.5px;cursor:pointer}
+  #modes button:last-child{border-right:0}
+  #modes button.on{background:#2a2622;color:#f6f3ec}
+  .node .more{position:absolute;right:-9px;bottom:-9px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;
+    background:#3f7fc4;color:#fff;font-size:10.5px;font-weight:700;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 1px 4px rgba(0,0,0,.3);cursor:pointer}
+  .node .more:hover{background:#2a2622}
+  .node .meta{margin-top:3px;font-size:9.5px;color:#b4ab98;letter-spacing:.2px}
+  text.fan-name{font-family:-apple-system,sans-serif;fill:var(--ink)}
   #rohnbtn.on{background:#8a6fc4;color:#fff;border-color:#8a6fc4}
   .node.rohn{box-shadow:0 0 0 1px #c9bbe6 inset}
   body.hide-rohn .node.rohn{display:none}
@@ -95,13 +106,17 @@
   .srcitem{font-size:12.5px;color:#4a443a;margin:8px 0;font-family:-apple-system,sans-serif}
   .srcitem .t{font-weight:600;color:var(--doc)}
   a{color:#3f7fc4}
+  .rootbtn{display:block;margin:11px 0 2px;padding:6px 11px;border-radius:8px;border:1px solid var(--line);background:#fffdf8;color:var(--ink);font-family:-apple-system,sans-serif;font-size:12px;cursor:pointer}
+  .rootbtn:hover{background:#f3efe4}
+  .fanlabel{font-family:-apple-system,sans-serif}
 </style>
 </head>
 <body>
 <div id="hud">
   <h1>Kuhns &amp; Rohn — family tree</h1>
-  <p>One family at a time, centred on <b id="focusName">Samuel Kuhns</b>: grandparents &amp; aunts/uncles to the right, you + siblings + spouse in the middle, children to the left. <b>Click any person to re-centre the tree on them</b> and walk the whole family. Node colour = how well the parent link is proven. Framed records are the actual source documents.</p>
-  <input id="search" placeholder="Search a name…"><button id="homebtn">⌂ Sam</button><button id="madbtn">Madeline</button>
+  <p id="modehelp">Three views of the same tree — pick one. Click any person for their sources &amp; photos.</p>
+  <div id="modes"><button data-m="pedigree" class="on">Pedigree</button><button data-m="fan">Fan chart</button><button data-m="explore">Explore</button></div>
+  <input id="search" placeholder="Search a name… (Enter)"><button id="homebtn">⌂ Sam</button><button id="madbtn">Madeline</button>
 </div>
 <div id="zoom"><button data-z="out">–</button><button data-z="in">+</button><button data-z="fit">⤢</button></div>
 <div id="legend">
@@ -930,7 +945,7 @@ const EVCOL={proven:"#2f9e55",likely:"#3f7fc4","tree-claim":"#c9972f",weak:"#cc5
 const ORAL={t:"Oral testimony — Samuel Kuhns, 2026"};
 const ALLSRC=Object.assign({},SRC,DSRC);
 
-/* ===================== interactive hourglass family tree ===================== */
+/* ===================== family tree — three views (pedigree / fan / explore) ===================== */
 const parents={}, childrenOf={}, evOf={};
 LINKS.forEach(([p,c,e])=>{(parents[c]=parents[c]||[]).push(p);(childrenOf[p]=childrenOf[p]||[]).push(c);evOf[c]=e;});
 const spouseOf={};
@@ -938,118 +953,190 @@ SPOUSES.forEach(([a,b])=>{(spouseOf[a]=spouseOf[a]||[]).push(b);(spouseOf[b]=spo
 const engagedOf={};
 ENGAGED.forEach(([a,b])=>{(engagedOf[a]=engagedOf[a]||[]).push(b);(engagedOf[b]=engagedOf[b]||[]).push(a);});
 const sp=id=>spouseOf[id]||[];
-const COLW=250, ROWH=96, NODEW=168;
-let focus="sam-kuhns";
+const NODEW=168;
 const bday=id=>(((P[id].birth&&(P[id].birth.date||P[id].birth))||"9999")+"");
 const byBirth=(a,b)=>bday(a).localeCompare(bday(b))||(a<b?-1:1);
-
-/* the local family around a focus person, each tagged with a relative generation (column) */
-function computeView(F){
-  const node={}; const add=(id,rg,role)=>{ if(id&&P[id]&&!(id in node)) node[id]={rg,role}; };
-  add(F,0,"focus");
-  sp(F).forEach(s=>add(s,0,"spouse"));
-  (engagedOf[F]||[]).forEach(e=>add(e,0,"engaged"));
-  const par=(parents[F]||[]);
-  const sibs=new Set(); par.forEach(p=>(childrenOf[p]||[]).forEach(k=>{if(k!==F)sibs.add(k);}));
-  sibs.forEach(s=>{add(s,0,"sibling"); sp(s).forEach(x=>add(x,0,"in-law"));});
-  par.forEach(p=>add(p,1,"parent"));
-  par.forEach(p=>(parents[p]||[]).forEach(gp=>add(gp,2,"grandparent")));
-  par.forEach(p=>(parents[p]||[]).forEach(gp=>(childrenOf[gp]||[]).forEach(au=>{
-    if(!par.includes(au)){ add(au,1,"auntuncle"); sp(au).forEach(x=>add(x,1,"in-law")); }})));
-  const kids=new Set(childrenOf[F]||[]); sp(F).forEach(s=>(childrenOf[s]||[]).forEach(k=>kids.add(k)));
-  kids.forEach(k=>{add(k,-1,"child"); sp(k).forEach(x=>add(x,-1,"in-law"));});
-  kids.forEach(k=>(childrenOf[k]||[]).forEach(gk=>{add(gk,-2,"grandchild"); sp(gk).forEach(x=>add(x,-2,"in-law"));}));
-  return node;
-}
-
-/* X = relative generation (ancestors right, descendants left). Y seeded by role, then a per-column
-   sweep guarantees no overlaps. Small set, so it stays clean and never crosses between families. */
-function layoutView(F,node){
-  const X={},Y={}; const ids=Object.keys(node);
-  ids.forEach(id=>X[id]=node[id].rg*COLW);
-  const par=(parents[F]||[]).slice().sort((a,b)=>(P[a].sex==="M"?-1:1)); // father first (up), mother (down)
-  Y[F]=0;
-  if(par[0]) Y[par[0]]=-1.7*ROWH;
-  if(par[1]) Y[par[1]]= 1.7*ROWH;
-  par.forEach(p=>{ const gps=(parents[p]||[]).filter(g=>g in node).sort((a,b)=>(P[a].sex==="M"?-1:1));
-    gps.forEach((g,i)=>Y[g]=(Y[p]||0)+(i===0?-1:1)*1.05*ROWH); });
-  ids.forEach(id=>{ if(node[id].role==="auntuncle"){
-    const g=parents[id]||[]; const side=par.find(p=>(parents[p]||[]).some(x=>g.includes(x)));
-    Y[id]=(side!==undefined?Y[side]:0); }});
-  const sibs=ids.filter(id=>node[id].role==="sibling").sort(byBirth);
-  sibs.forEach((s,i)=>Y[s]=-(sibs.length-i)*ROWH*0.8);                 // siblings stacked just above you
-  ids.filter(id=>node[id].role==="spouse"||node[id].role==="engaged").forEach((m,i)=>Y[m]=(i+1)*ROWH*0.8);
-  const kids=ids.filter(id=>node[id].role==="child").sort(byBirth);
-  kids.forEach((k,i)=>Y[k]=(i-(kids.length-1)/2)*ROWH);
-  ids.forEach(id=>{ if(node[id].role==="grandchild"){ const p=(parents[id]||[]).find(x=>x in Y); Y[id]=(p!==undefined?Y[p]:0);}});
-  ids.forEach(id=>{ if(node[id].role==="in-law"){ const pr=sp(id).find(s=>s in Y); if(pr!==undefined)Y[id]=Y[pr]; }});
-  ids.forEach(id=>{ if(!(id in Y)) Y[id]=0; });
-  const col={}; ids.forEach(id=>{(col[node[id].rg]=col[node[id].rg]||[]).push(id);});
-  Object.values(col).forEach(list=>{ list.sort((a,b)=>(Y[a]-Y[b])||byBirth(a,b));
-    for(let i=1;i<list.length;i++){ if(Y[list[i]]<Y[list[i-1]]+ROWH) Y[list[i]]=Y[list[i-1]]+ROWH; }});
-  return {X,Y};
-}
-
-const RGLAB={2:"Grandparents",1:"Parents · aunts & uncles",0:"You · siblings · spouse","-1":"Children","-2":"Grandchildren"};
-const rgLabel=g=>RGLAB[g]||(g>0?g+" gen. up":(-g)+" gen. down");
 const dateStr=p=>(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"";
+const short=nm=>nm.length>26?nm.slice(0,25)+"…":nm;
 
-/* ---------- render the current focus ---------- */
-const world=document.getElementById("world"), svg=document.getElementById("links");
+/* generation relative to Sam (parents +1, children −1, spouse/engaged 0), for stable columns/rings */
+const genOf={};
+(function(){const q=["sam-kuhns"];genOf["sam-kuhns"]=0;
+  for(let i=0;i<q.length;i++){const id=q[i];
+    (parents[id]||[]).forEach(p=>{if(genOf[p]===undefined){genOf[p]=genOf[id]+1;q.push(p);}});
+    (childrenOf[id]||[]).forEach(c=>{if(genOf[c]===undefined){genOf[c]=genOf[id]-1;q.push(c);}});
+    sp(id).forEach(s=>{if(genOf[s]===undefined){genOf[s]=genOf[id];q.push(s);}});
+    (engagedOf[id]||[]).forEach(e=>{if(genOf[e]===undefined){genOf[e]=genOf[id];q.push(e);}});}
+  Object.keys(P).forEach(r=>{if(genOf[r]!==undefined)return;genOf[r]=0;const s=[r];
+    for(let i=0;i<s.length;i++){const id=s[i];
+      (parents[id]||[]).forEach(p=>{if(genOf[p]===undefined){genOf[p]=genOf[id]+1;s.push(p);}});
+      (childrenOf[id]||[]).forEach(c=>{if(genOf[c]===undefined){genOf[c]=genOf[id]-1;s.push(c);}});
+      sp(id).forEach(x=>{if(genOf[x]===undefined){genOf[x]=genOf[id];s.push(x);}});
+      (engagedOf[id]||[]).forEach(x=>{if(genOf[x]===undefined){genOf[x]=genOf[id];s.push(x);}});}});
+})();
+const UP=["Parents","Grandparents","Great-grandparents","2×-great","3×-great","4×-great","5×-great","6×-great"];
+const DN=["Children","Grandchildren","Gt-grandchildren"];
+const genLabel=g=>g===0?"Your generation":(g>0?(UP[g-1]||(g-1)+"×-great"):(DN[-g-1]||(-g)+" down"));
+
+const world=document.getElementById("world"), svg=document.getElementById("links"), stage=document.getElementById("stage");
+let tx=0,ty=0,scale=1; const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
 let nodeEls={}, curX={}, curY={};
-function render(){
-  const node=computeView(focus), {X,Y}=layoutView(focus,node); curX=X; curY=Y;
-  const vis=new Set(Object.keys(node));
+let MODE="pedigree", ROOT="sam-kuhns";
+
+/* shared: card metadata + how many relatives aren't shown yet (explore mode) */
+const relsOf=id=>{const s=new Set();(parents[id]||[]).forEach(x=>s.add(x));(childrenOf[id]||[]).forEach(x=>s.add(x));
+  sp(id).forEach(x=>s.add(x));(engagedOf[id]||[]).forEach(x=>s.add(x));
+  (parents[id]||[]).forEach(p=>(childrenOf[p]||[]).forEach(k=>{if(k!==id)s.add(k);}));return s;};
+function metaLine(id){const p=P[id];const m=[];const np=(p.media||[]).length;
+  const ns=(PSRC[id]||[]).length; if(np)m.push(np+" photo"+(np>1?"s":"")); if(ns)m.push(ns+" source"+(ns>1?"s":""));
+  return m.join(" · ");}
+function makeNode(id,role){const p=P[id];const d=document.createElement("div");
+  d.className="node ev-"+(evOf[id]||"stated")+(id===ROOT?" center":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
+  const dt=dateStr(p), mt=metaLine(id);
+  d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dt?`<div class="dt">${dt}</div>`:""}`+
+    `${p.place?`<div class="pl">${p.place}</div>`:""}${mt?`<div class="meta">${mt}</div>`:""}`;
+  return d;}
+
+/* elbow link path between two placed boxes (ancestor to the right of child) */
+function elbow(X,Y,OX,OY,c,p,col){const cx=X[c]+NODEW/2+OX,cy=Y[c]+OY,px=X[p]-NODEW/2+OX,py=Y[p]+OY,mx=(cx+px)/2;
+  return `<path d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${col}" stroke-width="1.8" opacity=".6"/>`;}
+
+/* ============ VIEW 1 — horizontal pedigree (direct ancestors of ROOT) ============ */
+function renderPedigree(){
+  const COLW=232, ROWH=70; const X={},Y={}; let yc=0; const seen=new Set();
+  (function lay(id,g){ if(seen.has(id))return; seen.add(id); X[id]=g*COLW;
+    const ps=(parents[id]||[]).slice().sort((a,b)=>(P[a].sex==="M"?-1:1));
+    if(!ps.length){Y[id]=yc*ROWH;yc++;return;}
+    ps.forEach(p=>lay(p,g+1));
+    Y[id]=(Y[ps[0]]+Y[ps[ps.length-1]])/2;
+  })(ROOT,0);
+  const ids=[...seen]; curX=X; curY=Y;
   let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
-  vis.forEach(id=>{minX=Math.min(minX,X[id]);maxX=Math.max(maxX,X[id]);minY=Math.min(minY,Y[id]);maxY=Math.max(maxY,Y[id]);});
-  const tiles={};
-  Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor; if(vis.has(a)){ tiles[k]=[X[a]+205,Y[a]]; maxX=Math.max(maxX,X[a]+205);} });
-  const OX=-minX+NODEW+40, OY=-minY+150, W=(maxX-minX)+2*NODEW+360, H=(maxY-minY)+360;
-  world._ox=OX; world._oy=OY; world._w=W; world._h=H;
-  svg.setAttribute("width",W); svg.setAttribute("height",H);
-  let s="";
-  // parent → child elbows (coloured by how well the child's parentage is proven)
-  vis.forEach(c=>(parents[c]||[]).forEach(p=>{ if(!vis.has(p))return;
-    const cx=X[c]+NODEW/2+OX, cy=Y[c]+OY, px=X[p]-NODEW/2+OX, py=Y[p]+OY, mx=(cx+px)/2;
-    s+=`<path d="M${cx},${cy} L${mx},${cy} L${mx},${py} L${px},${py}" fill="none" stroke="${EVCOL[evOf[c]||'stated']}" stroke-width="2" opacity=".65"/>`;}));
-  const drawn=new Set();
-  vis.forEach(a=>sp(a).forEach(b=>{ if(!vis.has(b))return; const key=[a,b].sort().join("|"); if(drawn.has(key))return; drawn.add(key);
+  ids.forEach(id=>{minX=Math.min(minX,X[id]);maxX=Math.max(maxX,X[id]);minY=Math.min(minY,Y[id]);maxY=Math.max(maxY,Y[id]);});
+  const tiles={}; Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor;if(seen.has(a)){tiles[k]=[X[a]+150,Y[a]];maxX=Math.max(maxX,X[a]+150);}});
+  const OX=-minX+NODEW,OY=-minY+150,W=(maxX-minX)+2*NODEW+320,H=(maxY-minY)+300;
+  world._ox=OX;world._oy=OY;world._w=W;world._h=H;svg.setAttribute("width",W);svg.setAttribute("height",H);
+  let s=""; ids.forEach(c=>(parents[c]||[]).forEach(p=>{if(seen.has(p))s+=elbow(X,Y,OX,OY,c,p,EVCOL[evOf[c]||'stated']);}));
+  Object.keys(tiles).forEach(k=>{const a=SRC[k].anchor;const[tx0,ty0]=tiles[k];
+    s+=`<line x1="${X[a]+NODEW/2+OX}" y1="${Y[a]+OY}" x2="${tx0+OX}" y2="${ty0+OY}" stroke="var(--doc)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".7"/>`;});
+  svg.innerHTML=s; clearWorld();
+  const cols=[...new Set(ids.map(id=>genOf[id]-genOf[ROOT]))];
+  ids.forEach(id=>{const d=makeNode(id);d.style.left=(X[id]+OX)+"px";d.style.top=(Y[id]+OY)+"px";
+    d.style.transform="translate(-50%,-50%)";d.onclick=e=>{e.stopPropagation();openPerson(id);};world.appendChild(d);nodeEls[id]=d;});
+  [...new Set(ids.map(id=>X[id]))].sort((a,b)=>a-b).forEach(x=>{const g=Math.round(x/COLW);
+    const l=document.createElement("div");l.className="colhead";l.style.left=(x+OX)+"px";l.style.top=(minY+OY-70)+"px";
+    l.textContent=g===0?P[ROOT].name.split(" ")[0]:genLabel(g);world.appendChild(l);});
+  drawTiles(tiles,OX,OY);
+}
+
+/* ============ VIEW 2 — fan chart (radial ancestors of ROOT) ============ */
+function renderFan(){
+  const GENS=6, r0=78, rw=86; const maxR=r0+GENS*rw;
+  const pos={};
+  (function walk(id,g,n){ if(!id||!P[id]||g>GENS)return; pos[id]={g,n};
+    const ps=(parents[id]||[]).slice().sort((a,b)=>(P[a].sex==="M"?-1:1));
+    if(ps[0])walk(ps[0],g+1,n*2); if(ps[1])walk(ps[1],g+1,n*2+1);
+  })(ROOT,0,0);
+  const span=Math.PI*1.55, start=-Math.PI/2-span/2;
+  const OX=maxR+40, OY=maxR+40, W=2*OX, H=2*OY;
+  world._ox=OX;world._oy=OY;world._w=W;world._h=H;svg.setAttribute("width",W);svg.setAttribute("height",H);
+  const pol=(r,a)=>[OX+r*Math.cos(a),OY+r*Math.sin(a)];
+  let s=""; const lbls=[];
+  Object.keys(pos).forEach(id=>{const{g,n}=pos[id];const slots=Math.pow(2,g);
+    const a0=start+(n/slots)*span, a1=start+((n+1)/slots)*span, am=(a0+a1)/2;
+    const ri=g===0?0:r0+(g-1)*rw, ro=g===0?r0:r0+g*rw, rm=(ri+ro)/2;
+    const col=EVCOL[evOf[id]||'stated'];
+    if(g===0){ s+=`<circle cx="${OX}" cy="${OY}" r="${r0}" fill="#2a2622" data-id="${id}"/>`; }
+    else{ const[x0,y0]=pol(ro,a0),[x1,y1]=pol(ro,a1),[x2,y2]=pol(ri,a1),[x3,y3]=pol(ri,a0);
+      const lg=(a1-a0)>Math.PI?1:0;
+      s+=`<path d="M${x0},${y0} A${ro},${ro} 0 ${lg} 1 ${x1},${y1} L${x2},${y2} A${ri},${ri} 0 ${lg} 0 ${x3},${y3} Z" fill="#fffdf8" stroke="${col}" stroke-width="2" data-id="${id}" class="fanseg"/>`; }
+    lbls.push({id,am,rm,g,col});
+  });
+  svg.innerHTML=s; clearWorld();
+  // click handlers on segments → re-root
+  [...svg.querySelectorAll("[data-id]")].forEach(el=>{el.style.cursor="pointer";
+    el.onmouseenter=()=>el.setAttribute("fill-opacity","0.85");el.onmouseleave=()=>el.setAttribute("fill-opacity","1");
+    el.onclick=e=>{e.stopPropagation(); if(e.shiftKey){ROOT=el.dataset.id;render();fitView();} openPerson(el.dataset.id);};});
+  // labels as rotated divs
+  lbls.forEach(({id,am,rm,g,col})=>{const p=P[id];const d=document.createElement("div");d.className="fanlabel";
+    let deg=am*180/Math.PI; let rot=deg; if(deg>90||deg<-90)rot=deg+180;
+    const[x,y]=pol(rm,am);
+    d.style.cssText=`position:absolute;left:${x}px;top:${y}px;transform:translate(-50%,-50%) rotate(${rot}deg);`+
+      `width:${g===0?130:(g<3?rw*1.7:rw*1.25)}px;text-align:center;cursor:pointer;color:${g===0?'#f6f3ec':'var(--ink)'};`+
+      `font-size:${g===0?13:(g<3?11.5:9.5)}px;line-height:1.15;pointer-events:auto`;
+    d.innerHTML=`<div style="font-weight:600">${g<4?p.name:short(p.name)}</div>`+
+      `${(p.birth||p.death)&&g<4?`<div style="font-size:${g===0?11:9}px;opacity:.7">${dateStr(p)}</div>`:""}`;
+    d.onclick=e=>{e.stopPropagation(); if(e.shiftKey){ROOT=id;render();fitView();} openPerson(id);};
+    world.appendChild(d);});
+  const hint=document.createElement("div");hint.className="colhead";hint.style.left=(OX)+"px";hint.style.top="8px";
+  hint.style.transform="translateX(-50%)";hint.textContent="shift-click a slice to re-centre the fan";world.appendChild(hint);
+}
+
+/* ============ VIEW 3 — explore (click to expand, additive) ============ */
+const visible=new Set(), layoutParent={};
+function reveal(id,opener){if(visible.has(id)||!P[id])return;visible.add(id);
+  if(layoutParent[id]===undefined)layoutParent[id]=(opener&&visible.has(opener))?opener:null;}
+function expand(id){reveal(id,null);relsOf(id).forEach(r=>reveal(r,id));}
+function exploreInit(){if(visible.size)return;expand("sam-kuhns");(parents["sam-kuhns"]||[]).forEach(expand);}
+function renderExplore(){
+  exploreInit();
+  const COLW=250, ROWH=94; const kids={};
+  visible.forEach(id=>{const lp=layoutParent[id];if(lp!=null&&visible.has(lp))(kids[lp]=kids[lp]||[]).push(id);});
+  const ocmp=(a,b)=>(genOf[b]-genOf[a])||((P[a].sex==="M"?-1:1)-(P[b].sex==="M"?-1:1))||byBirth(a,b);
+  Object.values(kids).forEach(a=>a.sort(ocmp));
+  const roots=[...visible].filter(id=>layoutParent[id]==null||!visible.has(layoutParent[id])).sort((a,b)=>genOf[a]-genOf[b]||byBirth(a,b));
+  const X={},Y={}; let row=0; const seen=new Set();
+  function place(id){if(seen.has(id))return;seen.add(id);const ch=(kids[id]||[]).filter(c=>!seen.has(c));
+    if(!ch.length){Y[id]=row*ROWH;row++;return;}
+    ch.forEach(place);const pl=ch.filter(c=>Y[c]!==undefined);Y[id]=(Y[pl[0]]+Y[pl[pl.length-1]])/2;}
+  roots.forEach((r,i)=>{if(i)row+=0.7;place(r);});
+  visible.forEach(id=>X[id]=(genOf[id]-genOf["sam-kuhns"])*COLW);
+  const col={}; visible.forEach(id=>(col[Math.round(X[id]/COLW)]=col[Math.round(X[id]/COLW)]||[]).push(id));
+  Object.values(col).forEach(list=>{list.sort((a,b)=>Y[a]-Y[b]);
+    for(let i=1;i<list.length;i++){if(Y[list[i]]<Y[list[i-1]]+ROWH)Y[list[i]]=Y[list[i-1]]+ROWH;}});
+  curX=X;curY=Y;
+  let minX=1e9,minY=1e9,maxX=-1e9,maxY=-1e9;
+  visible.forEach(id=>{minX=Math.min(minX,X[id]);maxX=Math.max(maxX,X[id]);minY=Math.min(minY,Y[id]);maxY=Math.max(maxY,Y[id]);});
+  const tiles={}; Object.keys(SRC).forEach(k=>{const a=SRC[k].anchor;if(visible.has(a)){tiles[k]=[X[a]+150,Y[a]];maxX=Math.max(maxX,X[a]+150);}});
+  const OX=-minX+NODEW,OY=-minY+150,W=(maxX-minX)+2*NODEW+320,H=(maxY-minY)+300;
+  world._ox=OX;world._oy=OY;world._w=W;world._h=H;svg.setAttribute("width",W);svg.setAttribute("height",H);
+  let s=""; const drawn=new Set();
+  visible.forEach(c=>(parents[c]||[]).forEach(p=>{if(visible.has(p))s+=elbow(X,Y,OX,OY,c,p,EVCOL[evOf[c]||'stated']);}));
+  visible.forEach(a=>sp(a).forEach(b=>{if(!visible.has(b))return;const k=[a,b].sort().join("|");if(drawn.has(k))return;drawn.add(k);
     s+=`<path d="M${X[a]+OX},${Y[a]+OY} L${X[b]+OX},${Y[b]+OY}" stroke="#c9b48a" stroke-width="2.5" opacity=".85"/>`;}));
-  vis.forEach(a=>(engagedOf[a]||[]).forEach(b=>{ if(!vis.has(b))return; const key="E"+[a,b].sort().join("|"); if(drawn.has(key))return; drawn.add(key);
+  visible.forEach(a=>(engagedOf[a]||[]).forEach(b=>{if(!visible.has(b))return;const k="E"+[a,b].sort().join("|");if(drawn.has(k))return;drawn.add(k);
     s+=`<path d="M${X[a]+OX},${Y[a]+OY} L${X[b]+OX},${Y[b]+OY}" stroke="#8a6fc4" stroke-width="2.5" stroke-dasharray="2 5" opacity=".9"/>`;}));
   Object.keys(tiles).forEach(k=>{const a=SRC[k].anchor;const[tx0,ty0]=tiles[k];
     s+=`<line x1="${X[a]+NODEW/2+OX}" y1="${Y[a]+OY}" x2="${tx0+OX}" y2="${ty0+OY}" stroke="var(--doc)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".7"/>`;});
-  svg.innerHTML=s;
-  [...world.querySelectorAll(".node,.doc,.colhead")].forEach(n=>n.remove());
-  [...new Set(Object.keys(node).map(id=>node[id].rg))].forEach(g=>{const l=document.createElement("div");l.className="colhead";
-    l.style.left=(g*COLW+OX)+"px"; l.style.top=(minY+OY-96)+"px"; l.textContent=rgLabel(g); world.appendChild(l);});
-  nodeEls={};
-  Object.keys(node).forEach(id=>{const p=P[id];const d=document.createElement("div");
-    d.className="node ev-"+(evOf[id]||"stated")+(id===focus?" center":"")+((p.living&&p.living!=="?"&&p.living!=="n")?" living":"");
-    const dt=dateStr(p);
-    d.innerHTML=`<span class="ev"></span><div class="nm">${p.name}</div>${dt?`<div class="dt">${dt}</div>`:""}${p.place?`<div class="pl">${p.place}</div>`:""}`;
-    d.style.left=(X[id]+OX)+"px"; d.style.top=(Y[id]+OY)+"px"; d.style.transform="translate(-50%,-50%)";
-    d.title=node[id].role==="focus"?"":"Click to centre the tree on "+p.name.split(" ")[0];
-    d.onclick=e=>{e.stopPropagation(); setFocus(id);};
-    world.appendChild(d); nodeEls[id]=d;});
-  Object.keys(tiles).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];const d=document.createElement("div");d.className="doc";
-    d.innerHTML=`<img src="${sdef.img}" alt=""><div class="cap"><b>${sdef.kind}</b>${sdef.t}</div>`;
-    d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)";
-    d.onclick=e=>{e.stopPropagation();window.open(sdef.file,"_blank");};
-    world.appendChild(d);});
-  const fn=document.getElementById("focusName"); if(fn) fn.textContent=P[focus].name;
+  svg.innerHTML=s; clearWorld();
+  visible.forEach(id=>{const d=makeNode(id);d.style.left=(X[id]+OX)+"px";d.style.top=(Y[id]+OY)+"px";d.style.transform="translate(-50%,-50%)";
+    const hidden=[...relsOf(id)].filter(r=>!visible.has(r)).length;
+    if(hidden){const b=document.createElement("div");b.className="more";b.textContent="＋"+hidden;
+      b.title=hidden+" more relative"+(hidden>1?"s":"")+" — click to reveal";d.appendChild(b);}
+    d.onclick=e=>{e.stopPropagation();const before=visible.size;expand(id);render();openPerson(id);};
+    world.appendChild(d);nodeEls[id]=d;});
+  drawTiles(tiles,OX,OY);
 }
 
+/* ---------- shared render plumbing ---------- */
+function clearWorld(){nodeEls={};[...world.querySelectorAll(".node,.doc,.colhead,.fanlabel")].forEach(n=>n.remove());}
+function drawTiles(tiles,OX,OY){Object.keys(tiles).forEach(k=>{const sdef=SRC[k];const[x,y]=tiles[k];
+  const d=document.createElement("div");d.className="doc";
+  d.innerHTML=`<img src="${sdef.img}" alt=""><div class="cap"><b>${sdef.kind}</b>${sdef.t}</div>`;
+  d.style.left=(x+OX)+"px";d.style.top=(y+OY)+"px";d.style.transform="translate(-50%,-50%)";
+  d.onclick=e=>{e.stopPropagation();window.open(sdef.file,"_blank");};world.appendChild(d);});}
+function render(){ if(MODE==="pedigree")renderPedigree(); else if(MODE==="fan")renderFan(); else renderExplore();
+  const fn=document.getElementById("focusName"); if(fn)fn.textContent=(MODE==="explore"?visible.size:Object.keys(nodeEls).length)+" people";}
+
 /* ---------- pan & zoom ---------- */
-let tx=0,ty=0,scale=1;const stage=document.getElementById("stage");
-const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`;
-function fitView(){ const vw=innerWidth-380, vh=innerHeight-60;
-  scale=Math.max(0.3,Math.min(vw/world._w, vh/world._h, 0.92));
-  const fx=(curX[focus]+world._ox)*scale, fy=(curY[focus]+world._oy)*scale;
-  tx=Math.round((innerWidth-380)/2 - fx + 40);          // focus just left of centre (ancestors open to the right)
-  ty=Math.round(innerHeight/2 - fy);
-  apply(); }
-function setFocus(id){ focus=id; render(); fitView(); openPerson(id); }
+function fitView(){const vw=innerWidth-380,vh=innerHeight-60;
+  scale=Math.max(0.16,Math.min(vw/world._w,vh/world._h,MODE==="fan"?0.95:0.82));
+  tx=Math.round((innerWidth-380-world._w*scale)/2+ (MODE==="explore"?0:0));
+  ty=Math.round((innerHeight-world._h*scale)/2);
+  if(MODE==="explore"){const rx=(curX["sam-kuhns"]+world._ox)*scale;tx=Math.round((innerWidth-380)/2-rx+40);ty=40;}
+  apply();}
+function panTo(id){if(curX[id]===undefined)return;const x=(curX[id]+world._ox)*scale,y=(curY[id]+world._oy)*scale;
+  tx=Math.round((innerWidth-380)/2-x+40);ty=Math.round(innerHeight/2-y);apply();}
 let drag=false,dsx,dsy;
 stage.addEventListener("mousedown",e=>{drag=true;stage.classList.add("drag");dsx=e.clientX-tx;dsy=e.clientY-ty;});
 addEventListener("mousemove",e=>{if(drag){tx=e.clientX-dsx;ty=e.clientY-dsy;apply();}});
@@ -1061,7 +1148,7 @@ document.querySelectorAll("#zoom button").forEach(b=>b.onclick=()=>{const z=b.da
 stage.addEventListener("click",closePanel);
 
 /* ---------- detail panel ---------- */
-const panel=document.getElementById("panel"),body=document.getElementById("panelBody");
+const panel=document.getElementById("panel"),pbody=document.getElementById("panelBody");
 panel.querySelector(".close").onclick=closePanel;
 function openPerson(id){const p=P[id],ev=evOf[id]||"stated";
   const dates=(p.birth||p.death)?`${p.birth||"?"}–${p.death||(p.living===true?"living":"?")}`:"dates unknown";
@@ -1069,13 +1156,14 @@ function openPerson(id){const p=P[id],ev=evOf[id]||"stated";
     const o=ALLSRC[key];if(!o)return "";return `<div class="srcitem"><span class="t">${o.kind}:</span> ${o.t}<br><a href="${o.file}" target="_blank">open the document ↗</a>${o.img?`<img class="srcimg" src="${o.img}">`:""}</div>`;}).join("")
     ||'<div class="srcitem" style="color:#a39a88">No source attached yet — a research target.</div>';
   const liv=(p.living===true||p.living==="y");
-  const nmLink=i=>`<a onclick="setFocus('${i}')">${P[i].name}</a>${(P[i].birth||P[i].death)?` <span class="dim">(${P[i].birth||"?"}–${P[i].death||(P[i].living?"living":"?")})</span>`:""}`;
+  const nmLink=i=>`<a onclick="go('${i}')">${P[i].name}</a>${(P[i].birth||P[i].death)?` <span class="dim">(${P[i].birth||"?"}–${P[i].death||(P[i].living?"living":"?")})</span>`:""}`;
   const par=parents[id]||[], sibSet=new Set(); par.forEach(pa=>(childrenOf[pa]||[]).forEach(k=>{if(k!==id)sibSet.add(k);}));
   const kids=childrenOf[id]||[], spSet=new Set(sp(id));
   const relRow=(lbl,arr)=>arr.length?`<div class="row"><div class="k">${lbl}</div><div class="relrow">${arr.map(nmLink).join(" · ")}</div></div>`:"";
-  body.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates}${p.place?" · "+p.place:""}</div>
+  pbody.innerHTML=`<h2>${p.name}</h2><div class="sub">${dates}${p.place?" · "+p.place:""}</div>
     <span class="chip" style="background:${EVCOL[ev]}">parentage: ${ev}</span>
     ${liv?'<span class="chip gray" style="margin-left:6px">living — not for publication</span>':""}
+    <button class="rootbtn" onclick="go('${id}')">make centre of tree ⟳</button>
     ${p.notes?`<div class="row"><div class="k">Notes</div><div class="v">${p.notes}</div></div>`:""}
     ${p.fb?`<div class="row"><div class="k">Facebook</div><div class="v"><a href="${p.fb}" target="_blank">profile ↗</a> <span class="dim">(lead, not proof)</span></div></div>`:""}
     ${relRow("Parents",par)}${relRow("Spouse(s)",[...spSet])}${relRow("Siblings",[...sibSet])}${relRow("Children",kids)}
@@ -1084,15 +1172,24 @@ function openPerson(id){const p=P[id],ev=evOf[id]||"stated";
   Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));if(nodeEls[id])nodeEls[id].classList.add("sel");
   panel.classList.add("open");}
 function closePanel(){panel.classList.remove("open");Object.values(nodeEls).forEach(n=>n.classList.remove("sel"));}
-window.setFocus=setFocus; window.openPerson=openPerson;
 
-/* ---------- toolbar + search ---------- */
-const homebtn=document.getElementById("homebtn"); if(homebtn) homebtn.onclick=()=>setFocus("sam-kuhns");
-const madbtn=document.getElementById("madbtn"); if(madbtn) madbtn.onclick=()=>P["madeline-rohn"]&&setFocus("madeline-rohn");
+/* make a person the centre (pedigree/fan root, or expand+reveal in explore) and show them */
+function go(id){if(!P[id])return; if(MODE==="explore"){expand(id);render();panTo(id);} else {ROOT=id;render();fitView();} openPerson(id);}
+window.go=go; window.openPerson=openPerson;
+
+/* ---------- mode switch + toolbar + search ---------- */
+const HELP={pedigree:"Classic ancestor pedigree — direct ancestors of the centre person fan out to the right. Click a card for sources.",
+  fan:"Fan chart — direct ancestors in rings (shift-click a slice to re-centre). The signature genealogy view.",
+  explore:"Explore — the whole family as a graph. Click any card to reveal its relatives; a ＋ badge means there's more. Nothing closes."};
+document.querySelectorAll("#modes button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("#modes button").forEach(x=>x.classList.remove("on"));b.classList.add("on");
+  MODE=b.dataset.m; const mh=document.getElementById("modehelp"); if(mh)mh.textContent=HELP[MODE];
+  render(); fitView();});
+const homebtn=document.getElementById("homebtn"); if(homebtn)homebtn.onclick=()=>go("sam-kuhns");
+const madbtn=document.getElementById("madbtn"); if(madbtn)madbtn.onclick=()=>P["madeline-rohn"]&&go("madeline-rohn");
 const search=document.getElementById("search");
-search.addEventListener("keydown",e=>{ if(e.key!=="Enter")return; const q=search.value.trim().toLowerCase(); if(!q)return;
-  const hit=Object.keys(P).sort(byBirth).find(id=>P[id].name.toLowerCase().includes(q));
-  if(hit){ setFocus(hit); search.blur(); } });
+search.addEventListener("keydown",e=>{if(e.key!=="Enter")return;const q=search.value.trim().toLowerCase();if(!q)return;
+  const hit=Object.keys(P).sort(byBirth).find(id=>P[id].name.toLowerCase().includes(q));if(hit){go(hit);search.blur();}});
 
 render(); fitView();
 </script>
