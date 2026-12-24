@@ -429,6 +429,22 @@
       "title": "Sacred Heart Cemetery, Florissant (Archdiocese of St. Louis), est. 1874",
       "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Cemetery",
       "notes": "Catholic burial ground (980 Graham Rd, Florissant) used by the Kloppenburg/Derhake/Roettger families; sacramental records held by the Archdiocese of St. Louis."
+    },
+    {
+      "id": "SRC-derhake-natz-1871",
+      "class": "primary",
+      "type": "naturalization record",
+      "title": "Missouri State Archives — Hermann Derhake naturalization, St. Louis City, 25 Sep 1871",
+      "url": "https://s1.sos.mo.gov/Records/Archives/ArchivesMvc/Naturalization/Detail?id=117703",
+      "notes": "St. Louis City Circuit Court, Second/Minors Papers, record date 25 Sep 1871; native country 'Germany'. Reel C 25807, Vol 04, p252 (MO State Archives / St. Louis Genealogical Society / St. Louis Circuit Court partnership). Index gives country only — the filmed card may name the birth village."
+    },
+    {
+      "id": "SRC-derhake-natz-decl",
+      "class": "primary",
+      "type": "naturalization record (declaration)",
+      "title": "Missouri State Archives — Hermann Derhake Declaration of Aliens, St. Louis City Court of Common Pleas",
+      "url": "https://s1.sos.mo.gov/Records/Archives/ArchivesMvc/Naturalization/Detail?id=117702",
+      "notes": "St. Louis City Court of Common Pleas (1841-1865), Declaration of Aliens; native country 'Prussia'. Reel C 25814, Vol R, p581. Earlier of the two Derhake naturalization cards; confirms the German/Prussian origin of the Derhake line."
     }
   ],
   "persons": [
@@ -1500,9 +1516,11 @@
       "sourceRefs": [
         "SRC-mo-dc-john-derhake-sr",
         "SRC-matricula-essen-oldb",
-        "SRC-matricula-vechta"
+        "SRC-matricula-vechta",
+        "SRC-derhake-natz-1871",
+        "SRC-derhake-natz-decl"
       ],
-      "notes": "Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown."
+      "notes": "Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown. Naturalized in St. Louis (Declaration of Aliens as 'Prussia'; 2nd papers 25 Sep 1871 as 'Germany') per MO State Archives index — proves German origin; birth village not in the index."
     },
     {
       "id": "elizabeth-hollander-derhake",
