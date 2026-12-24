@@ -297,7 +297,8 @@
       "sourceRefs": [
         "SRC-montgomery",
         "SRC-jordanluth",
-        "SRC-tree"
+        "SRC-tree",
+        "SRC-fg-elias-kuhns"
       ],
       "media": [
         {
@@ -356,7 +357,8 @@
         "SRC-jordanluth",
         "SRC-tax1863",
         "SRC-lehigh",
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-jonathan-kuhns"
       ],
       "media": [
         {
@@ -385,7 +387,8 @@
       "notes": "Wife of Jonathan Kuhns; bur. Jordan Lutheran (RESOLVES the old '[Lichtenwalter?]' card).",
       "sourceRefs": [
         "SRC-montgomery",
-        "SRC-jordanluth"
+        "SRC-jordanluth",
+        "SRC-fg-judith-lichtenwalner"
       ],
       "media": [
         {
@@ -413,7 +416,8 @@
       "sourceRefs": [
         "SRC-jordanluth",
         "SRC-tree",
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-john-phillip-kuntz"
       ]
     },
     {
@@ -1446,7 +1450,8 @@
       "sex": "F",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-maria-kuhns"
       ],
       "birth": {
         "date": "1820"
@@ -1462,7 +1467,8 @@
       "sex": "F",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-juliana-kuhns"
       ],
       "birth": {
         "date": "1823"
@@ -1478,7 +1484,8 @@
       "sex": "M",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-jonas-kuhns"
       ],
       "birth": {
         "date": "1824"
@@ -1494,7 +1501,8 @@
       "sex": "M",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-henry1826-kuhns"
       ],
       "birth": {
         "date": "1826"
@@ -1510,7 +1518,8 @@
       "sex": "F",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-annacarolina-kuhns"
       ],
       "birth": {
         "date": "1830"
@@ -1526,7 +1535,8 @@
       "sex": "F",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-elizaanna-kuhns"
       ],
       "birth": {
         "date": "1835"
@@ -1542,7 +1552,8 @@
       "sex": "M",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-simon-kuhns"
       ],
       "birth": {
         "date": "1837"
@@ -1558,7 +1569,8 @@
       "sex": "F",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-catharinea-kuhns"
       ],
       "birth": {
         "date": "1839"
@@ -1574,7 +1586,8 @@
       "sex": "M",
       "collateral": true,
       "sourceRefs": [
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-fg-phaon-kuhns"
       ],
       "birth": {
         "date": "1840"
@@ -7552,6 +7565,123 @@
       "url": "https://usgenwebsites.org/MDFrederick/county/frederick/wills/index.htm",
       "rights": "public web",
       "notes": "Identifies Frederick Co. Will Book GM-3 (1794-1803) as the volume holding John Mobley's will (dated 18 Aug 1790, probated 6 Jun 1795). Name-searchable indexes: FamilySearch Will Index 1747-1930; Maryland State Archives Will Index 1748-1946 (msa.maryland.gov). Original image not yet pulled."
+    },
+    {
+      "id": "SRC-fg-jonathan-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Jonathan Kuhns — Find A Grave #79529399 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/79529399",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-elias-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Elias Kuhns — Find A Grave #79320432 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/79320432",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-maria-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Maria \"Polly\" (Kuhns) Rauch — Find A Grave #171450504 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/171450504",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-juliana-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Juliana (Kuhns) Fetterman — Find A Grave #38010187 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/38010187",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-jonas-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Jonas Kuhns — Find A Grave #222831299 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/222831299",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-henry1826-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Henry Kuhns — Find A Grave #79327187 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/79327187",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-annacarolina-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Anna Carolina (Kuhns) Fegely — Find A Grave #8296957 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/8296957",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-elizaanna-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Eliza Anna (Kuhns) Fryman — Find A Grave #207546030 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/207546030",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-simon-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Simon Kuhns — Find A Grave #97231053 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/97231053",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-catharinea-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Catharine A. (Kuhns) Seiple — Find A Grave #158929948 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/158929948",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-phaon-kuhns",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Phaon Kuhns — Find A Grave #54970502 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/54970502",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-john-phillip-kuntz",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "John Phillip Kuntz — Find A Grave #17006271 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/17006271",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
+    },
+    {
+      "id": "SRC-fg-judith-lichtenwalner",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Judith Lichtenwalner — Find A Grave #79979526 (Jordan Lutheran Cemetery, Orefield, Lehigh Co. PA)",
+      "url": "https://www.findagrave.com/memorial/79979526",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Jonathan Kuhns family cluster (#79529399). Jordan Lutheran Cemetery, Orefield."
     }
   ]
 }

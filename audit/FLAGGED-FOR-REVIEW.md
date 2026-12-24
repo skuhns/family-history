@@ -25,7 +25,7 @@ MO death-cert portal returns **many** "Oscar Clark" matches. St. Louis-area cand
 ## Integrity corrections made this audit (Kuhns)
 - **Shaub "Kuhns Genealogy" (1910) was a MISATTRIBUTION** — it documents an unrelated family (Bernard Kuntz, Cherryville/Northampton → Black line), no Jonathan/Elias/Upper Macungie. It was cited by no person (so no claim fell), but its catalog entry is now annotated "do not cite for this spine." The PDF stays on disk for reference.
 - **John Phillip Kuntz → Jonathan Kuhns link downgraded `likely` → `weak`.** No source documents it; only circumstantial (same Jordan Lutheran cemetery; stones spell KUNTZ vs KUHNS). The claimed immigrant "John Jacob Kuntz (1692)" is unsupported and is not a node in the tree.
-- **Jonathan Kuhns's 1795–1881 dates are unsourced** (not in Montgomery or the cemetery index) — flagged on the node; need the headstone/church record.
+- ~~Jonathan Kuhns's 1795–1881 dates unsourced~~ **RESOLVED** — his Jordan Lutheran headstone (Find A Grave #79529399) gives b.1795, d.26 Jun 1881; now cited. (FG also family-links John Philip Kuntz as father, but that's a user assertion, not a sourced record — link stays `weak`.)
 - **Duplicate resolved:** two "Milton Orwin Kuhns" nodes (`miltono-kuhns`, `milton-kuhns`, same parents) merged into one.
 
 ## Endogamy — open question (flagged aggressively)
