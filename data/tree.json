@@ -495,7 +495,8 @@
       "notes": "Sam's maternal grandmother; maiden name Osborn, of Indianapolis; nicknamed 'Omi'. m. Ramon Mobley July 3, 1953. Parents not yet identified. Known as \"Omi.\" Master's in community mental health (~age 40); 20+ yrs at Midtown Mental Health; lifelong member Southport Presbyterian Church. Lost her mother young. (Indianapolis Star obituary, 26 Jun 2011.)",
       "sourceRefs": [
         "SRC-ramon-obit",
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-martha-obit"
       ],
       "media": [
         {
@@ -573,7 +574,7 @@
         "date": "1929",
         "place": "Richmond, Wayne County, Indiana, USA"
       },
-      "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569.",
+      "notes": "Irvin's father. m. Jennie Bottorff 1886. FG #8208569. BIRTH-YEAR CONFLICT: 1865 vs 1862 (conflicting user trees) — needs a primary record.",
       "sourceRefs": [
         "SRC-fg-mobley"
       ],
@@ -633,9 +634,10 @@
         "date": "1895",
         "place": "Bartholomew County, Indiana, USA"
       },
-      "notes": "Jacob's father. FG #49399328.",
+      "notes": "Jacob's father. FG #49399328. PLACE CONFLICT: recorded Whitley Co.; FindAGrave #49399328 & a user tree place him at Hartsville, Bartholomew Co., IN (buried College Cemetery), b. Williamsport, Fountain Co. — resolve with census/death record.",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-jesse-mobley-fg"
       ],
       "media": [
         {
@@ -675,7 +677,7 @@
         "date": "1926",
         "place": "Hartsville, Bartholomew County, Indiana, USA"
       },
-      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100.",
+      "notes": "Jennie's father; lived ~100 years. m. Sarah Wilson 1848. FG #33397790. Civil War veteran — Co. F, 38th Indiana Infantry; died at age 100. UNVERIFIED: the 'Sgt'/Civil War attribution is an assumption, not sourced. Check NARA pension / SUVCW Indiana / 1926 centenarian obituary.",
       "sourceRefs": [
         "SRC-fg-mobley"
       ],
@@ -729,7 +731,9 @@
       },
       "notes": "Jesse Ralph's father; deepest Mobley ancestor found (b.1790). Southern-origin surname that migrated into Indiana.",
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-fairfield-mobley",
+        "SRC-lewis-mobley-fg"
       ]
     },
     {
@@ -1930,7 +1934,8 @@
       },
       "living": false,
       "sourceRefs": [
-        "SRC-fg-mobley"
+        "SRC-fg-mobley",
+        "SRC-fairfield-mobley"
       ],
       "notes": "Find A Grave #221016691. Added from FG family links (likely)."
     },
@@ -7477,6 +7482,42 @@
       "rights": "index + image; primary record",
       "localFile": "research/findings-census-ancestry.md",
       "notes": "1940 census (Southport, Marion, IN) = Merritt & Hazel Osborn household; 1910 census (Clay, Decatur, IN) = James T. & Ada Galbraith household; 1880 census (Hendricks, IN) = Rebecca Galbraith household."
+    },
+    {
+      "id": "SRC-fairfield-mobley",
+      "type": "published genealogy",
+      "class": "published",
+      "title": "'Mobley Family Line' — Fairfield County Chapter, Ohio Genealogical Society (compiled PDF)",
+      "url": "https://fairfieldgenealogysociety.org/Members_Only/Families/Mobley/Documents/Mobley%20Family%20Line.pdf",
+      "rights": "public web",
+      "notes": "Documents the Frederick Co., Maryland Mobley/Mobberly family; elder John Moberly will 1683 MD; a will dated 1790, probated 1795 Frederick Co., names sons incl. Mordecai & Lewis (executors); Maryland->Indiana migration. Context for Mordecai(1763)/John Lewis(1790); does not alone prove exact parentage."
+    },
+    {
+      "id": "SRC-lewis-mobley-fg",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Prof. Lewis Mobley (d.1902) — Find A Grave #8208654 (reproduces Columbus Republican obituary, 30 Jan 1902)",
+      "url": "https://www.findagrave.com/memorial/8208654/lewis_mobley",
+      "rights": "public web",
+      "notes": "Obituary names Prof. Lewis Mobley as son of John Lewis Mobley & Ruth Elder Davage; family early settlers of Hartsville, Bartholomew Co., Indiana. (FG 403s bots; content from search snippet — verify in browser.)"
+    },
+    {
+      "id": "SRC-jesse-mobley-fg",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Jesse Ralph Mobley (1818-1895) — Find A Grave #49399328 (College Cemetery, Hartsville, Bartholomew Co., IN)",
+      "url": "https://www.findagrave.com/memorial/49399328/jesse_ralph_mobley",
+      "rights": "public web",
+      "notes": "Jesse Ralph Mobley 1818-1895, buried College Cemetery, Hartsville. Places him in Bartholomew Co. (not Whitley). FG 403s bots; snippet only."
+    },
+    {
+      "id": "SRC-martha-obit",
+      "type": "obituary",
+      "class": "derivative",
+      "title": "Martha (Osborn) Mobley obituary (2011) — Indianapolis Star / legacy.com",
+      "url": "https://www.legacy.com/us/obituaries/indystar/name/martha-mobley-obituary?id=22399313",
+      "localFile": "sources/mobley-maternal/martha-mobley-obituary-2011.txt",
+      "rights": "public obituary"
     }
   ]
 }

@@ -15,6 +15,9 @@
 - **David Adolph Rohn** — two FindAGrave memorials (224674289, 277136664) for the same name; risk of Sr/Jr conflation. Confirm which is which.
 - **John C. Clark burial**: data/notes implied Sacred Heart (Florissant); his 2015 Friedrich-Jones obituary says **Assumption Cemetery, Winfield IL**, St. Thomas the Apostle Parish, Naperville. → corrected.
 - **Nick Stanfa**: FindAGrave gives 1907 birth; family tree gives 1906-08-19. ID "strong but not certain" (no family links on FG).
+- **Jesse Ralph Mobley**: recorded Whitley Co.; FindAGrave #49399328 + a user tree place him at Hartsville, **Bartholomew Co.** (buried College Cemetery), b. Williamsport, Fountain Co. → likely a county error; resolve with census/death.
+- **Jacob A. Mobley**: birth year 1865 (data) vs 1862 (conflicting user trees). Needs a primary.
+- **Sgt Milton Smyser Bottorff**: the **"Sgt" / Civil War** attribution is an **unverified assumption**, not sourced. Confirm (NARA pension / SUVCW Indiana / 1926 obituary) or drop the rank.
 
 ## Endogamy — open question (flagged aggressively)
 - **Stanfa × Stanfa**: Rita's father **Nick Stanfa** (b.1906, parents unknown) and her maternal-line ancestor **Filippa (Stanfa) Bova** (b.~1865, Caccamo) are both Stanfas from the same tiny comune. No source connects or separates them. Only the **Caccamo civil registers (film 481396)** can decide — find Filippa's birth act + parents, and any Stanfa birth matching Nick's father. Until then: possible but unproven cousin marriage; the automated kinship check misses it because Nick Stanfa has no recorded parents.
