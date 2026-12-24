@@ -501,6 +501,14 @@
       "title": "Illinois, Cook County Deaths 1871-1998 — children of Gustav Rohn & Mary (Zell) Rohn",
       "url": "https://www.familysearch.org/search/record/results?q.surname=Rohn&f.collectionId=2542426",
       "notes": "Multiple Cook Co. death records name Gustav Rohn as father and Mary Susan Zell as mother of: Helen R (Holson), Ada R (Callahan), Eva (Thompson), Catherine M (Tobin), Joseph Austin Rohn, Minnie Beatrice (Miller). Establishes Gustav Rohn m. Mary Susan Zell. (David Adolph Rohn — Madeline's line — to be confirmed as their son.)"
+    },
+    {
+      "id": "SRC-fs-cookco-death-nick-stanfa",
+      "class": "primary",
+      "type": "death record",
+      "title": "Illinois, Cook County Deaths — Nick Stanfa (1906-1969), Chicago Heights",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:Q2MF-W5ZH",
+      "notes": "Nick Stanfa b.19 Aug 1906 Pennsylvania, d.26 Jul 1969 Chicago Heights, buried 30 Jul 1969. Father Joseph Stanfa; Mother Gloria Bova; Spouse Jennie Pagoria. Confirms the 1906 (not 1907) birth and names Nick's immigrant parents."
     }
   ],
   "persons": [
@@ -657,14 +665,14 @@
       "name": "Nick Stanfa",
       "sex": "M",
       "living": false,
-      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found. Parents UNKNOWN — dead-end. Possible Stanfa-Stanfa endogamy with Filippa (Stanfa) Bova (both Caccamo); test via Caccamo civil registers (FS film 481396). Not present on the-pagorias.com.",
+      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found. Parents UNKNOWN — dead-end. Possible Stanfa-Stanfa endogamy with Filippa (Stanfa) Bova (both Caccamo); test via Caccamo civil registers (FS film 481396). Not present on the-pagorias.com. PROVEN b.19 Aug 1906 Pennsylvania (not 1907), d.26 Jul 1969 Chicago Heights, per Cook Co. death record; parents Joseph Stanfa + Gloria Bova.",
       "birth": {
         "date": "1906-08-19",
-        "place": "Italy (Sicily)"
+        "place": "Pennsylvania, USA"
       },
       "death": {
         "date": "1969-07-26",
-        "place": "Chicago Heights, Cook County, Illinois, USA"
+        "place": "Chicago Heights, Cook Co., Illinois, USA"
       },
       "sourceRefs": [
         "SRC-fs-caccamo-civil",
@@ -674,7 +682,8 @@
         "SRC-caccamo-series",
         "SRC-caccamo-indici",
         "SRC-stanfa-forum-caccamo",
-        "SRC-candeloro-chicago-heights"
+        "SRC-candeloro-chicago-heights",
+        "SRC-fs-cookco-death-nick-stanfa"
       ]
     },
     {
@@ -1793,6 +1802,30 @@
         "SRC-fs-cookco-deaths-rohn"
       ],
       "notes": "Wife of Gustav Adolph Rohn; named as mother on the Cook Co. death records of their children (Helen, Ada, Eva, Catherine, Joseph, Minnie)."
+    },
+    {
+      "id": "joseph-stanfa-sr",
+      "name": "Joseph Stanfa (Sr.)",
+      "sex": "M",
+      "birth": {
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-fs-cookco-death-nick-stanfa"
+      ],
+      "notes": "Father of Nick Stanfa (b.1906 PA), per Nick's Cook Co. death record. Caccamo (Sicily) Stanfa immigrant generation. DISTINCT from Joseph M. Stanfa (Nick's son). Endogamy test: is he related to Filippa (Stanfa) Bova's Caccamo Stanfa family? (Caccamo registers needed.)"
+    },
+    {
+      "id": "gloria-bova-stanfa",
+      "name": "Gloria (Bova) Stanfa",
+      "sex": "F",
+      "birth": {
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "sourceRefs": [
+        "SRC-fs-cookco-death-nick-stanfa"
+      ],
+      "notes": "Mother of Nick Stanfa (b.1906 PA), per Nick's Cook Co. death record. A BOVA — Nick's wife Jennie Pagoria's mother is also a Bova (Margaret Bova). Likely connects to the Caccamo Bova family (Ignazio Bova / filippa-stanfa-bova) — unproven; a documented Bova endogamy lead."
     }
   ],
   "relationships": [
@@ -2894,6 +2927,29 @@
       "type": "spouse",
       "a": "gustav-rohn",
       "b": "mary-zell-rohn"
+    },
+    {
+      "type": "parent-child",
+      "parent": "joseph-stanfa-sr",
+      "child": "nick-stanfa-sr",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fs-cookco-death-nick-stanfa"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "gloria-bova-stanfa",
+      "child": "nick-stanfa-sr",
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fs-cookco-death-nick-stanfa"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "joseph-stanfa-sr",
+      "b": "gloria-bova-stanfa"
     }
   ]
 }
