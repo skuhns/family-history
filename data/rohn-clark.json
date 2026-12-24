@@ -1,118 +1,1763 @@
 {
   "about": "Madeline Rose Rohn's family (Sam Kuhns's fiancee). Rohn + Stanfa (Chicago Heights) and Clark + Derhake (St. Louis -> Chicago) are sourced from public obituaries. Living people flagged living:true and kept private (never published).",
   "persons": [
-    {"id": "madeline-rohn", "name": "Madeline Rose Rohn", "sex": "F", "living": true, "notes": "Sam Kuhns's fiancee. Daughter of Nicholas & Karen (Clark) Rohn; of New Lenox, IL (formerly Chicago Heights). One of 7 siblings."},
-    {"id": "nick-rohn", "name": "Nicholas \"Nick\" Rohn", "sex": "M", "living": true, "notes": "Madeline's father. Son of David A. Rohn III & Rita (Stanfa) Rohn. m. Karen Clark."},
-    {"id": "karen-clark", "name": "Karen (Clark) Rohn", "sex": "F", "living": true, "notes": "Madeline's mother. Daughter of John C. Clark & Kathleen (Derhake) Clark of the St. Louis -> Chicago area."},
-
-    {"id": "gabriel-rohn", "name": "Gabriel Rohn", "sex": "M", "living": true, "notes": "Madeline's brother."},
-    {"id": "liam-rohn", "name": "Liam Rohn", "sex": "M", "living": true, "notes": "Madeline's brother."},
-    {"id": "helen-rohn", "name": "Helen Rohn", "sex": "F", "living": true, "notes": "Madeline's sister."},
-    {"id": "charlotte-rohn", "name": "Charlotte Rohn", "sex": "F", "living": true, "notes": "Madeline's sister."},
-    {"id": "evelyn-rohn", "name": "Evelyn Rohn", "sex": "F", "living": true, "notes": "Madeline's sister."},
-    {"id": "nathan-rohn", "name": "Nathan Rohn", "sex": "M", "living": true, "notes": "Madeline's brother."},
-
-    {"id": "jennie-cannek", "name": "Jennie (Rohn) Cannek", "sex": "F", "living": true, "notes": "Madeline's paternal aunt. m. Larry Cannek."},
-    {"id": "larry-cannek", "name": "Larry Cannek", "sex": "M", "living": true},
-    {"id": "thomas-rohn", "name": "Thomas Rohn", "sex": "M", "living": true, "notes": "Madeline's paternal uncle. m. Elizabeth."},
-    {"id": "elizabeth-rohn", "name": "Elizabeth Rohn", "sex": "F", "living": true},
-    {"id": "peter-rohn", "name": "Peter Rohn", "sex": "M", "living": true, "notes": "Madeline's paternal uncle."},
-
-    {"id": "david-rohn-iii", "name": "David A. Rohn III", "sex": "M", "living": false, "birth": {"date": "1948-04-21"}, "death": {"date": "2011-09-13", "place": "Chicago Heights, Cook Co., IL"}, "notes": "Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)"},
-    {"id": "rita-stanfa", "name": "Rita (Stanfa) Rohn", "sex": "F", "living": true, "notes": "Madeline's paternal grandmother. Daughter of Nick Stanfa & Jennie (Pagoria) Stanfa. m. David A. Rohn III ~1973."},
-    {"id": "bruce-rohn", "name": "Bruce Rohn", "sex": "M", "living": true, "notes": "Brother of David A. Rohn III (per David's 2011 obituary guest book). m. Toni."},
-    {"id": "toni-rohn", "name": "Toni Rohn", "sex": "F", "living": true},
-    {"id": "david-rohn-jr", "name": "David A. Rohn Jr.", "sex": "M", "living": false, "notes": "INFERRED parent of David A. Rohn III (the 'III' suffix) and Bruce Rohn; name and dates unconfirmed."},
-    {"id": "nick-stanfa-sr", "name": "Nick Stanfa", "sex": "M", "living": false, "notes": "Rita's father (Chicago Heights). m. Jennie Pagoria. Namesake of grandson Nick Rohn."},
-    {"id": "jennie-pagoria", "name": "Jennie (Pagoria) Stanfa", "sex": "F", "living": false, "notes": "Rita's mother (Chicago Heights, Italian family). Namesake of granddaughter Jennie Rohn Cannek."},
-    {"id": "joseph-stanfa", "name": "Joseph M. Stanfa", "sex": "M", "living": false, "birth": {"date": "abt 1933"}, "death": {"date": "2010-02-21", "place": "Chicago Heights, IL"}, "notes": "Rita's brother. (Chicago Sun-Times obituary, 2010.)"},
-    {"id": "nicholas-stanfa", "name": "Nicholas \"Nick\" P. Stanfa", "sex": "M", "living": false, "death": {"date": "2015"}, "notes": "Rita's brother. (Obituary, 2015.)"},
-
-    {"id": "john-clark", "name": "John C. Clark", "sex": "M", "living": false, "birth": {"date": "1948-03-12", "place": "St. Louis, MO"}, "death": {"date": "2015-07-12", "place": "Aurora, IL"}, "notes": "Madeline's maternal grandfather. Son of Charles & Lillian (Guinnane) Clark. In the Chicago area from 1980. (Friedrich-Jones obituary, 2015.)"},
-    {"id": "kathleen-derhake", "name": "Kathleen (Derhake) Clark", "sex": "F", "living": true, "notes": "Madeline's maternal grandmother (\"Kathy\"). m. John C. Clark ~1971 (44 years). Derhake family."},
-    {"id": "charles-clark", "name": "Charles Clark", "sex": "M", "living": false, "notes": "John C. Clark's father (St. Louis). Madeline's maternal great-grandfather."},
-    {"id": "lillian-guinnane", "name": "Lillian (Guinnane) Clark", "sex": "F", "living": false, "notes": "John C. Clark's mother (St. Louis). Guinnane family. Madeline's maternal great-grandmother."},
-    {"id": "mary-holthaus", "name": "Mary (Clark) Holthaus", "sex": "F", "living": true, "notes": "John C. Clark's sister. m. John Holthaus."},
-    {"id": "john-holthaus", "name": "John Holthaus", "sex": "M", "living": true},
-    {"id": "kathleen-patris", "name": "Sister Kathleen (Clark) Patris", "sex": "F", "living": true, "notes": "John C. Clark's sister; a religious sister (nun)."},
-
-    {"id": "david-clark", "name": "David Clark", "sex": "M", "living": true, "notes": "Madeline's maternal uncle. m. Carissa."},
-    {"id": "carissa-clark", "name": "Carissa Clark", "sex": "F", "living": true},
-    {"id": "katie-clark", "name": "Katie Clark", "sex": "F", "living": true, "notes": "Madeline's maternal aunt; her children are surnamed Brunkhorst."},
-    {"id": "laura-davis", "name": "Laura (Clark) Davis", "sex": "F", "living": true, "notes": "Madeline's maternal aunt. m. Chris Davis."},
-    {"id": "chris-davis", "name": "Chris Davis", "sex": "M", "living": true},
-
-    {"id": "alissa-brunkhorst", "name": "Alissa Brunkhorst", "sex": "F", "living": true, "notes": "Madeline's maternal first cousin (Katie's child)."},
-    {"id": "conrad-brunkhorst", "name": "Conrad Brunkhorst", "sex": "M", "living": true, "notes": "Madeline's maternal first cousin (Katie's child)."},
-    {"id": "owen-davis", "name": "Owen Davis", "sex": "M", "living": true, "notes": "Madeline's maternal first cousin (Laura & Chris's child)."},
-    {"id": "henry-davis", "name": "Henry Davis", "sex": "M", "living": true, "notes": "Madeline's maternal first cousin (Laura & Chris's child)."},
-    {"id": "bennett-davis", "name": "Bennett Davis", "sex": "M", "living": true, "notes": "Madeline's maternal first cousin (Laura & Chris's child)."}
+    {
+      "id": "madeline-rohn",
+      "name": "Madeline Rose Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Sam Kuhns's fiancee. Daughter of Nicholas & Karen (Clark) Rohn; of New Lenox, IL (formerly Chicago Heights). One of 7 siblings."
+    },
+    {
+      "id": "nick-rohn",
+      "name": "Nicholas \"Nick\" Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's father. Son of David A. Rohn III & Rita (Stanfa) Rohn. m. Karen Clark."
+    },
+    {
+      "id": "karen-clark",
+      "name": "Karen (Clark) Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's mother. Daughter of John C. Clark & Kathleen (Derhake) Clark of the St. Louis -> Chicago area."
+    },
+    {
+      "id": "gabriel-rohn",
+      "name": "Gabriel Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's brother."
+    },
+    {
+      "id": "liam-rohn",
+      "name": "Liam Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's brother."
+    },
+    {
+      "id": "helen-rohn",
+      "name": "Helen Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's sister."
+    },
+    {
+      "id": "charlotte-rohn",
+      "name": "Charlotte Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's sister."
+    },
+    {
+      "id": "evelyn-rohn",
+      "name": "Evelyn Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's sister."
+    },
+    {
+      "id": "nathan-rohn",
+      "name": "Nathan Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's brother."
+    },
+    {
+      "id": "jennie-cannek",
+      "name": "Jennie (Rohn) Cannek",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's paternal aunt. m. Larry Cannek."
+    },
+    {
+      "id": "larry-cannek",
+      "name": "Larry Cannek",
+      "sex": "M",
+      "living": true
+    },
+    {
+      "id": "thomas-rohn",
+      "name": "Thomas Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's paternal uncle. m. Elizabeth."
+    },
+    {
+      "id": "elizabeth-rohn",
+      "name": "Elizabeth Rohn",
+      "sex": "F",
+      "living": true
+    },
+    {
+      "id": "peter-rohn",
+      "name": "Peter Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's paternal uncle."
+    },
+    {
+      "id": "david-rohn-iii",
+      "name": "David A. Rohn III",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1948-04-21"
+      },
+      "death": {
+        "date": "2011-09-13",
+        "place": "Chicago Heights, Cook Co., IL"
+      },
+      "notes": "Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)"
+    },
+    {
+      "id": "rita-stanfa",
+      "name": "Rita (Stanfa) Rohn",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's paternal grandmother. Daughter of Nick Stanfa & Jennie (Pagoria) Stanfa. m. David A. Rohn III ~1973."
+    },
+    {
+      "id": "bruce-rohn",
+      "name": "Bruce Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Full brother of David A. Rohn III (son of David Rohn Jr. & Eileen Homuth). Confirmed by David III's 2011 obituary ('brother of ... Bruce (Toni) Rohn') and Bruce's own 2024 guestbook entry ('David was my brother and mentor'). m. Toni."
+    },
+    {
+      "id": "toni-rohn",
+      "name": "Toni Rohn",
+      "sex": "F",
+      "living": true
+    },
+    {
+      "id": "david-rohn-jr",
+      "name": "David Adolph Rohn Jr.",
+      "sex": "M",
+      "living": false,
+      "notes": "David A. Rohn III's father (CONFIRMED by David III's 2011 obituary: 'preceded by his parents David A. Rohn, Jr and Eileen (nee Homuth) Peacock'). Buried Evergreen Cemetery & Mausoleum, Evergreen Park, Cook Co., IL. Son of David A. Rohn Sr. & Grace (Apgar). m. (1) Eileen (Homuth) Fraiser, (2) Edna (Osenberg) Bendy, (3) Mary Leahy. (Find A Grave 224674289.)",
+      "birth": {
+        "date": "1916-06-20",
+        "place": "Illinois, USA"
+      },
+      "death": {
+        "date": "1988-01-22",
+        "place": "Oak Lawn, Cook Co., IL"
+      }
+    },
+    {
+      "id": "nick-stanfa-sr",
+      "name": "Nick Stanfa",
+      "sex": "M",
+      "living": false,
+      "notes": "Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). Paternal Stanfa line (his own parents) not yet found.",
+      "birth": {
+        "date": "1906-08-19",
+        "place": "Italy (Sicily)"
+      },
+      "death": {
+        "date": "1969-07-26",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      }
+    },
+    {
+      "id": "jennie-pagoria",
+      "name": "Jennie (Pagoria) Stanfa",
+      "sex": "F",
+      "living": false,
+      "notes": "Rita's mother. Maiden name Pagoria. Married Nick Stanfa. Named as parent ('Jennie nee Pagoria') in son Joseph M. Stanfa's 2010 obituary. Birth 11 Nov 1911 / death 2 Nov 2003 per the-pagorias.com family tree. Daughter of Peter (Pietro) Pagoria and Margaret (Margherita) Bova. No Find A Grave memorial located.",
+      "birth": {
+        "date": "1911-11-11",
+        "place": "Illinois, USA"
+      },
+      "death": {
+        "date": "2003-11-02",
+        "place": "Chicago Heights area, Cook County, Illinois, USA"
+      }
+    },
+    {
+      "id": "joseph-stanfa",
+      "name": "Joseph M. Stanfa",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1932-05-02",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      },
+      "death": {
+        "date": "2010-02-21",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      },
+      "notes": "Rita's brother; eldest in sibling list. Lifelong Chicago Heights resident, U.S. Army veteran, Cook County Jury Commissioner, Bloom Township Democratic committeeman, St. Agnes parishioner. Obituary (Chicago Sun-Times, Feb 2010) names parents 'late Nick and Jennie (nee Pagoria)', wife Janet (nee Buchmeier, d.2006) and nine siblings incl. Rita (David) Rohn. Birth 2 May 1932 (AncientFaces; obit age 77). Find A Grave #48830600 lists birth 1933 (no grave photo). Buried Assumption Catholic Cemetery & Mausoleum, Glenwood, IL. Source: legacy.suntimes.com obituary id=27809137."
+    },
+    {
+      "id": "nicholas-stanfa",
+      "name": "Nicholas P. Stanfa",
+      "sex": "M",
+      "living": false,
+      "death": {
+        "date": "2015-10-17",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      },
+      "notes": "Rita's brother ('Nick, Nicky'). U.S. Army Vietnam veteran, awarded Bronze Star. Obituary (SouthtownStar / Heartland Memorial Center, Oct 2015) lists siblings incl. Rita (late David) Rohn, and names predeceased brothers Joseph M. and Peter N. Stanfa; children Kim Denise Stanfa and Mark Nicholas Stanfa, grandson Jacob. Buried Assumption Cemetery, Glenwood. No Find A Grave memorial located. Source: legacy.com daily-southtown id=23033738.",
+      "birth": {
+        "date": "1946-06-11",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      }
+    },
+    {
+      "id": "john-clark",
+      "name": "John C. Clark",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1948-03-12",
+        "place": "St. Louis, MO"
+      },
+      "death": {
+        "date": "2015-07-12",
+        "place": "Aurora, IL"
+      },
+      "notes": "Unverified burial lead: Google AI-overview summary states interment at Assumption Cemetery, Winfield, DuPage County, IL after a 17 Jul 2015 funeral Mass (Friedrich-Jones Funeral Home). NOT confirmed by a primary source; no Find A Grave memorial for John C. Clark exists as of this research (searched 2026)."
+    },
+    {
+      "id": "kathleen-derhake",
+      "name": "Kathleen (Derhake) Clark",
+      "sex": "F",
+      "living": true,
+      "notes": "Maiden name Derhake confirmed. Daughter of John H. Derhake & Loretta F. (Kloppenburg) Derhake; siblings Allan Derhake, Linda (Derhake) Fey Smith, Larry Derhake. Source: Loretta F. Derhake obituary 2017 (Hutchens Funeral Homes / St. Louis Post-Dispatch), which lists 'dear mother of ... Kathleen (late John) Clark' and great-grandchild 'Madeline Rohn'."
+    },
+    {
+      "id": "charles-clark",
+      "name": "Charles Bennett Clark",
+      "sex": "M",
+      "living": false,
+      "notes": "John's father. Middle name 'Bennett' (from his mother's maiden name). Birth date & parents from SortedByName (SSA SS-5 / Death Master File data): son of Oscar Clark & Ida Bennett, b. 20 Feb 1917 St. Louis. Death date 7 Nov 1996 and burial from Find A Grave memorial 35632169 and the shared gravestone photo (Sacred Heart Cemetery, Florissant, MO). Birth/death dates PROVEN by the headstone ('DEAR FATHER CHARLES BENNETT FEB. 20, 1917 – NOV. 7, 1996'). Buried Sacred Heart Cemetery, Florissant, St. Louis County, MO, in a shared plot with wife Lillian. Death place recorded as burial locale (St. Louis County); exact death place not independently documented.",
+      "birth": {
+        "date": "1917-02-20",
+        "place": "St. Louis, Missouri, USA"
+      },
+      "death": {
+        "date": "1996-11-07",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/charles-clark-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lillian-guinnane",
+      "name": "M. Lillian (Guinnane) Clark",
+      "sex": "F",
+      "living": false,
+      "notes": "John's mother; legal name Mary Lillian Guinnane, went by Lillian. Birth/death dates PROVEN by the shared CLARK headstone ('DEAR MOTHER M. LILLIAN (NEE GUINNANE) JAN. 1, 1911 – NOV. 30, 1994') and Find A Grave memorial 35632124; corroborated by 1920 US census (IL), SSDI, and MyHeritage/Ancestry trees. Born in Illinois (Guinnane family of Co. Clare, Ireland extraction); died Florissant, MO. Buried Sacred Heart Cemetery, Florissant. Parents per trees: Patrick Guinnane Jr. ('Patsy') & Sarah (Dwyer) Guinnane.",
+      "birth": {
+        "date": "1911-01-01",
+        "place": "Illinois, USA"
+      },
+      "death": {
+        "date": "1994-11-30",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/lillian-guinnane-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mary-holthaus",
+      "name": "Mary (Clark) Holthaus",
+      "sex": "F",
+      "living": true,
+      "notes": "John C. Clark's sister. m. John Holthaus."
+    },
+    {
+      "id": "john-holthaus",
+      "name": "John Holthaus",
+      "sex": "M",
+      "living": true
+    },
+    {
+      "id": "kathleen-patris",
+      "name": "Sister Kathleen (Clark) Patris",
+      "sex": "F",
+      "living": true,
+      "notes": "John C. Clark's sister; a religious sister (nun)."
+    },
+    {
+      "id": "david-clark",
+      "name": "David Clark",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's maternal uncle. m. Carissa."
+    },
+    {
+      "id": "carissa-clark",
+      "name": "Carissa Clark",
+      "sex": "F",
+      "living": true
+    },
+    {
+      "id": "katie-clark",
+      "name": "Katie Clark",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's maternal aunt; her children are surnamed Brunkhorst."
+    },
+    {
+      "id": "laura-davis",
+      "name": "Laura (Clark) Davis",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's maternal aunt. m. Chris Davis."
+    },
+    {
+      "id": "chris-davis",
+      "name": "Chris Davis",
+      "sex": "M",
+      "living": true
+    },
+    {
+      "id": "alissa-brunkhorst",
+      "name": "Alissa Brunkhorst",
+      "sex": "F",
+      "living": true,
+      "notes": "Madeline's maternal first cousin (Katie's child)."
+    },
+    {
+      "id": "conrad-brunkhorst",
+      "name": "Conrad Brunkhorst",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's maternal first cousin (Katie's child)."
+    },
+    {
+      "id": "owen-davis",
+      "name": "Owen Davis",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's maternal first cousin (Laura & Chris's child)."
+    },
+    {
+      "id": "henry-davis",
+      "name": "Henry Davis",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's maternal first cousin (Laura & Chris's child)."
+    },
+    {
+      "id": "bennett-davis",
+      "name": "Bennett Davis",
+      "sex": "M",
+      "living": true,
+      "notes": "Madeline's maternal first cousin (Laura & Chris's child)."
+    },
+    {
+      "id": "eileen-homuth",
+      "name": "Eileen (Homuth) Rohn",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1919-10-16",
+        "place": "South Bend, St. Joseph Co., IN"
+      },
+      "death": {
+        "date": "2006-02-14",
+        "place": "South Bend, St. Joseph Co., IN"
+      },
+      "notes": "David A. Rohn III's mother. Maiden name Homuth. m. (1) John Joseph Fraiser (1937, Lake Co., IN) -> Fraiser children; (2) David A. Rohn Jr. -> Rohn children incl. David III; (3) Ronald Grant Peacock (1973). Body donated to medical science (no grave). Daughter of John Emil Homuth & Esther (Buck). (Find A Grave 264093209; obituary names her 'Eileen (nee Homuth) Peacock'.)"
+    },
+    {
+      "id": "van-rohn",
+      "name": "Van Rohn",
+      "sex": "M",
+      "living": true,
+      "notes": "Full brother of David A. Rohn III (son of David Rohn Jr. & Eileen). Named 'Van Rohn' in David III's 2011 obituary; very likely the same person as 'Dan L. Rohn' listed among Eileen's children on her Find A Grave memorial (264093209). Treated as living (no death record found)."
+    },
+    {
+      "id": "glennis-greening",
+      "name": "Glennis A. (Rohn) Greening",
+      "sex": "F",
+      "living": true,
+      "notes": "Full sister of David A. Rohn III (dau. of David Rohn Jr. & Eileen; listed 'Glennis A. Rohn' on Eileen's Find A Grave). m. Leslie Greening. (David III's 2011 obituary: 'Glennis (Leslie) Greening'.)"
+    },
+    {
+      "id": "leslie-greening",
+      "name": "Leslie Greening",
+      "sex": "M",
+      "living": true,
+      "notes": "Husband of Glennis (Rohn) Greening. (David III's 2011 obituary.)"
+    },
+    {
+      "id": "john-joseph-fraiser",
+      "name": "John Joseph Fraiser",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1914"
+      },
+      "death": {
+        "date": "1973"
+      },
+      "notes": "First husband of Eileen (Homuth) (m. 6 Oct 1937, Lake Co., IN); father of her Fraiser children, i.e. David A. Rohn III's maternal half-siblings. Not a direct Rohn ancestor. (Find A Grave, via Eileen 264093209.)"
+    },
+    {
+      "id": "tom-fraiser",
+      "name": "Thomas R. Fraiser",
+      "sex": "M",
+      "living": true,
+      "notes": "Maternal half-brother of David A. Rohn III (son of Eileen Homuth & John Joseph Fraiser). m. Pauline. (David III's 2011 obituary: 'Tom (Pauline) Fraiser'; Eileen's Find A Grave 264093209.)"
+    },
+    {
+      "id": "pauline-fraiser",
+      "name": "Pauline Fraiser",
+      "sex": "F",
+      "living": true,
+      "notes": "Wife of Thomas R. Fraiser. (David III's 2011 obituary.)"
+    },
+    {
+      "id": "priscilla-fraiser",
+      "name": "Priscilla Iva Fraiser",
+      "sex": "F",
+      "living": false,
+      "notes": "Maternal half-sister of David A. Rohn III (dau. of Eileen Homuth & John Joseph Fraiser); predeceased David III. (David III's 2011 obituary: 'preceded by ... his sister Priscilla Fraiser'; Eileen's Find A Grave 264093209.)"
+    },
+    {
+      "id": "candace-corley",
+      "name": "Candace D. (Fraiser) Corley",
+      "sex": "F",
+      "living": true,
+      "notes": "Maternal half-sister of David A. Rohn III (dau. of Eileen Homuth & John Joseph Fraiser; married name Corley). Signed David III's guestbook: 'Thank you for being a wonderful brother and friend. Candace Corley.' (2011 obituary; Eileen's Find A Grave 264093209.)"
+    },
+    {
+      "id": "john-lynn-fraiser",
+      "name": "John Lynn Fraiser",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1938"
+      },
+      "death": {
+        "date": "1938"
+      },
+      "notes": "Maternal half-brother of David A. Rohn III (son of Eileen & John Joseph Fraiser); died in infancy. Not in the 2011 obituary. (Eileen's Find A Grave 264093209.)"
+    },
+    {
+      "id": "david-rohn-sr",
+      "name": "David Adolph Rohn Sr.",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1884-10-17",
+        "place": "Blue Rapids, Marshall Co., KS"
+      },
+      "death": {
+        "date": "1971-02-21",
+        "place": "Hackensack, Bergen Co., NJ"
+      },
+      "notes": "David A. Rohn III's paternal grandfather (father of David Rohn Jr.). Field circulation sales manager for Newsweek (1934-1940) and the Wall Street Journal (1940-1954). Buried George Washington Memorial Park, Paramus, Bergen Co., NJ. Son of Gustav Adolph Rohn & Mary (Zell). m. (1) Grace (Apgar) 1906 Chicago (div.), (2) Elizabeth (Rinier) 1918. (Find A Grave 277136664; obituary in The Record, Teaneck NJ, Feb 1971.)",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/david-rohn-sr-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "grace-apgar",
+      "name": "Grace Evelyn (Apgar) Morin",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1887-05-16",
+        "place": "Chicago, Cook Co., IL"
+      },
+      "death": {
+        "date": "1941-04-08",
+        "place": "Chicago, Cook Co., IL"
+      },
+      "notes": "David A. Rohn III's paternal grandmother (mother of David Rohn Jr.). Daughter of Amos Apgar & Thirza (Green). m. (1) David A. Rohn Sr. 1906 (div.), (2) Elmer Herbert Morin 1925. Buried Evergreen Cemetery & Mausoleum, Evergreen Park, IL. (Find A Grave 224673433.)"
+    },
+    {
+      "id": "gustav-rohn",
+      "name": "Gustav Adolph Rohn",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1853-03-27",
+        "place": "Reichenberg, Austria (German Bohemia; now Liberec, Czech Rep.)"
+      },
+      "death": {
+        "date": "1937-01-02",
+        "place": "Chicago, Cook Co., IL"
+      },
+      "notes": "David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.)"
+    },
+    {
+      "id": "mary-zell",
+      "name": "Mary (Zell) Rohn",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1855"
+      },
+      "death": {
+        "date": "1940"
+      },
+      "notes": "David A. Rohn III's paternal great-grandmother. m. Gustav Adolph Rohn. (Find A Grave 277137786.)"
+    },
+    {
+      "id": "ferdinand-rohn",
+      "name": "Ferdinand Rohn",
+      "sex": "M",
+      "living": false,
+      "notes": "Father of Gustav Adolph Rohn; of Reichenberg, Austria (German Bohemia). Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandfather."
+    },
+    {
+      "id": "theresa-ressel",
+      "name": "Theresa (Ressel) Rohn",
+      "sex": "F",
+      "living": false,
+      "notes": "Mother of Gustav Adolph Rohn; b. Friedland, German Bohemia. Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandmother."
+    },
+    {
+      "id": "john-homuth",
+      "name": "John Emil Homuth",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1891"
+      },
+      "death": {
+        "date": "1962"
+      },
+      "notes": "David A. Rohn III's maternal grandfather (father of Eileen Homuth). (Find A Grave, via Eileen 264093209.)"
+    },
+    {
+      "id": "esther-buck",
+      "name": "Esther (Buck) Homuth",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1890"
+      },
+      "death": {
+        "date": "1970"
+      },
+      "notes": "David A. Rohn III's maternal grandmother (mother of Eileen Homuth). (Find A Grave, via Eileen 264093209.)"
+    },
+    {
+      "id": "peter-n-stanfa",
+      "name": "Peter N. Stanfa",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1944-09-12",
+        "place": ""
+      },
+      "death": {
+        "date": "",
+        "place": ""
+      },
+      "notes": "Rita's brother (deceased; predeceased Joseph before 2010). Wife Sharlene. Named as 'the late Peter (Sharlene) Stanfa' in Joseph's 2010 obit and 'Peter N. (Sharlene) Stanfa' in Nicholas's 2015 obit. Birth 12 Sep 1944 per the-pagorias.com (death date not confirmed)."
+    },
+    {
+      "id": "gloria-stanfa-bitz",
+      "name": "Gloria (Stanfa) Bitz",
+      "sex": "F",
+      "living": true,
+      "notes": "Rita's sister (possibly living). Husband Al Bitz. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "mary-stanfa-morton",
+      "name": "Mary (Stanfa) Morton",
+      "sex": "F",
+      "living": true,
+      "notes": "Rita's sister (possibly living). Husband Wayne Morton. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "patricia-stanfa-denton",
+      "name": "Patricia (Stanfa) Denton",
+      "sex": "F",
+      "living": true,
+      "notes": "Rita's sister (possibly living). Husband Ronald (Ron) Denton. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "jenni-sue-stanfa",
+      "name": "Jenni Sue Stanfa",
+      "sex": "F",
+      "living": true,
+      "notes": "Rita's sister (possibly living). Listed as surviving sibling ('Jenni Sue Stanfa' / 'Jenni Stanfa') in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "michael-stanfa",
+      "name": "Michael Stanfa",
+      "sex": "M",
+      "living": true,
+      "notes": "Rita's brother (possibly living). Wife Kathy. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "thomas-stanfa",
+      "name": "Thomas Stanfa",
+      "sex": "M",
+      "living": true,
+      "notes": "Rita's brother (possibly living). Styled 'Honorable Thomas (Anne) Stanfa' (a judge); wife Anne. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published."
+    },
+    {
+      "id": "janet-buchmeier-stanfa",
+      "name": "Janet (Buchmeier) Stanfa",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1934",
+        "place": ""
+      },
+      "death": {
+        "date": "2006",
+        "place": ""
+      },
+      "notes": "Wife of Joseph M. Stanfa. Maiden name Buchmeier; died 2006 per Joseph's obituary. Find A Grave #15903112 'Janet Vernett Buchmeier Stanfa' 1934-2006."
+    },
+    {
+      "id": "peter-pagoria",
+      "name": "Peter \"Pietro\" Pagoria",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1873-07-02",
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "death": {
+        "date": "1953-10-19",
+        "place": "Chicago Heights, Cook County, Illinois, USA"
+      },
+      "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com.",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/peter-pagoria-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "margaret-bova-pagoria",
+      "name": "Margaret \"Margherita\" (Bova) Pagoria",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1888-08-30",
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "death": {
+        "date": "1966-03-18",
+        "place": "Chicago, Cook County, Illinois, USA"
+      },
+      "notes": "Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com."
+    },
+    {
+      "id": "ignazio-bova",
+      "name": "Ignazio Bova",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1863",
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "death": {
+        "date": "1941",
+        "place": ""
+      },
+      "notes": "Father of Margaret (Bova) Pagoria; great-great-grandfather of the Stanfa siblings. Find A Grave #263524111. Parent link via FG family links and the-pagorias.com."
+    },
+    {
+      "id": "filippa-stanfa-bova",
+      "name": "Filippa (Stanfa) Bova",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1865",
+        "place": "Caccamo, Palermo, Sicily, Italy"
+      },
+      "death": {
+        "date": "1947",
+        "place": ""
+      },
+      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com."
+    },
+    {
+      "id": "oscar-clark",
+      "name": "Oscar Clark",
+      "sex": "M",
+      "living": false,
+      "birth": {},
+      "death": {},
+      "notes": "Father of Charles Bennett Clark; of St. Louis, MO (Charles b. there 1917). Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark ('son of OSCAR CLARK (father) and IDA BENNETT'). No vital-record dates located."
+    },
+    {
+      "id": "ida-bennett-clark",
+      "name": "Ida (Bennett) Clark",
+      "sex": "F",
+      "living": false,
+      "birth": {},
+      "death": {},
+      "notes": "Mother of Charles Bennett Clark (hence his middle name 'Bennett'); of St. Louis, MO. Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark. No vital-record dates located."
+    },
+    {
+      "id": "patrick-guinnane",
+      "name": "Patrick Guinnane Jr.",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "place": "County Clare, Ireland (per family trees)"
+      },
+      "death": {},
+      "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record)."
+    },
+    {
+      "id": "sarah-dwyer-guinnane",
+      "name": "Sarah (Dwyer) Guinnane",
+      "sex": "F",
+      "living": false,
+      "birth": {},
+      "death": {},
+      "notes": "Mother of M. Lillian (Guinnane) Clark. Source: MyHeritage/Ancestry user trees (not a primary vital record). Dwyer is also an Irish (Co. Clare area) surname."
+    },
+    {
+      "id": "john-h-derhake",
+      "name": "John H. Derhake",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1914-01-23",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "death": {
+        "date": "2003-09-20",
+        "place": "Missouri, USA"
+      },
+      "notes": "Kathleen (Derhake) Clark's father. WWII US Army PFC. Husband of Loretta F. (Kloppenburg) Derhake. Buried Sacred Heart Cemetery, Florissant, MO (Sec. OLD Lot 73). Source: Find A Grave memorial 52350335 (dates, burial, spouse & parent links); confirmed as Kathleen's father by Loretta's 2017 obituary ('Beloved wife of the late John H. Derhake'). Grave/portrait photos: graves/john-h-derhake-1..3.jpg.",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/john-h-derhake-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/john-h-derhake-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/john-h-derhake-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "loretta-derhake",
+      "name": "Loretta F. (Kloppenburg) Derhake",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1923-09-05"
+      },
+      "death": {
+        "date": "2017-03-01",
+        "place": "Florissant, St. Louis County, Missouri, USA"
+      },
+      "notes": "Kathleen (Derhake) Clark's mother. Nee Kloppenburg. Longtime parishioner of St. Ferdinand Church, Florissant. Buried Sacred Heart Cemetery (Section OLD Lot 73). Source: obituary, Hutchens Funeral Homes / St. Louis Post-Dispatch, Mar 2017 (file sources/rohn-clark/loretta-derhake-obituary-2017.txt); Find A Grave memorial 176937012. Grave photos: graves/loretta-derhake-1..3.jpg.",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/loretta-derhake-1.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/loretta-derhake-2.jpg"
+        },
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/loretta-derhake-3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "allan-derhake",
+      "name": "Allan Derhake",
+      "sex": "M",
+      "living": true,
+      "notes": "Kathleen (Derhake) Clark's brother. Married to Patty. Source: Loretta F. Derhake obituary 2017 ('dear mother of Allan (Patty) ...')."
+    },
+    {
+      "id": "linda-fey-smith",
+      "name": "Linda (Derhake) Fey Smith",
+      "sex": "F",
+      "living": true,
+      "notes": "Kathleen (Derhake) Clark's sister. Widow of Sid Fey; surname later Smith. Source: Loretta F. Derhake obituary 2017 ('Linda (late Sid) Fey Smith')."
+    },
+    {
+      "id": "larry-derhake",
+      "name": "Larry Derhake",
+      "sex": "M",
+      "living": true,
+      "notes": "Kathleen (Derhake) Clark's brother. Married to Sharon. Source: Loretta F. Derhake obituary 2017 ('Larry (Sharon)')."
+    },
+    {
+      "id": "patty-derhake",
+      "name": "Patty Derhake",
+      "sex": "F",
+      "living": true,
+      "notes": "Wife of Allan Derhake. Only given name published. Source: Loretta F. Derhake obituary 2017."
+    },
+    {
+      "id": "sharon-derhake",
+      "name": "Sharon Derhake",
+      "sex": "F",
+      "living": true,
+      "notes": "Wife of Larry Derhake. Only given name published. Source: Loretta F. Derhake obituary 2017."
+    },
+    {
+      "id": "sid-fey",
+      "name": "Sid Fey",
+      "sex": "M",
+      "living": false,
+      "notes": "Late husband of Linda (Derhake) Fey Smith; deceased before 2017 ('late Sid'). No dates located. Source: Loretta F. Derhake obituary 2017."
+    },
+    {
+      "id": "john-henry-derhake-sr",
+      "name": "John Henry Derhake Sr.",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1882-04-22"
+      },
+      "death": {
+        "date": "1965-07-15"
+      },
+      "notes": "Kathleen (Derhake) Clark's paternal grandfather (father of John H. Derhake). Buried Sacred Heart Cemetery, Florissant, MO; dates from shared headstone. Source: Find A Grave memorial 47912411 (parent link on John H. Derhake's memorial 52350335). Grave photo: graves/john-henry-derhake-sr-1.jpg (shared Derhake headstone).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/john-henry-derhake-sr-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "helen-kruessel-derhake",
+      "name": "Helen Elizabeth (Kruessel) Derhake",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1895-02-05"
+      },
+      "death": {
+        "date": "1982-11-27"
+      },
+      "notes": "Kathleen (Derhake) Clark's paternal grandmother (mother of John H. Derhake). Nee Kruessel. Buried Sacred Heart Cemetery, Florissant, MO; dates from shared headstone. Source: Find A Grave memorial 47912406. Grave photo: graves/helen-kruessel-derhake-1.jpg (shared Derhake headstone).",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/helen-kruessel-derhake-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "henry-kloppenburg",
+      "name": "Henry Kloppenburg",
+      "sex": "M",
+      "living": false,
+      "birth": {
+        "date": "1865"
+      },
+      "death": {
+        "date": "1934"
+      },
+      "notes": "Kathleen (Derhake) Clark's maternal grandfather (father of Loretta). Husband of Helen 'Lena' Korting. Source: Find A Grave memorial 47786074 (parent link on Loretta's memorial 176937012); confirmed deceased by Loretta's 2017 obituary ('late Henry and Helen Kloppenburg'). Grave photo: graves/henry-kloppenburg-1.jpg.",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/henry-kloppenburg-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "helen-korting-kloppenburg",
+      "name": "Helen \"Lena\" (Korting) Kloppenburg",
+      "sex": "F",
+      "living": false,
+      "birth": {
+        "date": "1881"
+      },
+      "death": {
+        "date": "1961"
+      },
+      "notes": "Kathleen (Derhake) Clark's maternal grandmother (mother of Loretta). Nee Korting. Source: Find A Grave memorial 47786073; confirmed deceased by Loretta's 2017 obituary. Grave photo: graves/helen-korting-kloppenburg-1.jpg.",
+      "media": [
+        {
+          "type": "grave",
+          "file": "sources/rohn-clark/graves/helen-korting-kloppenburg-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sidney-freitag-fey",
+      "name": "Sidney (Freitag) Fey",
+      "sex": "F",
+      "living": true,
+      "notes": "Grandchild of Loretta Derhake, listed as 'Sidney (Paul) Freitag-Fey'; married to Paul. Carries the Fey surname, so likely a child of Linda (Derhake) Fey Smith (who married Sid Fey) rather than of the Derhake sons. Parent link marked 'likely'. Source: Loretta F. Derhake obituary 2017; John C. Clark obituary 2015 ('Sid (Paul) Freitag-Fey')."
+    }
   ],
   "relationships": [
-    {"type": "engaged", "a": "madeline-rohn", "b": "sam-kuhns", "notes": "Sam Kuhns (main tree) and Madeline are engaged."},
-
-    {"type": "spouse", "a": "nick-rohn", "b": "karen-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "madeline-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "madeline-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "gabriel-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "gabriel-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "liam-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "liam-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "helen-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "helen-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "charlotte-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "charlotte-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "evelyn-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "evelyn-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-rohn", "child": "nathan-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "karen-clark", "child": "nathan-rohn", "evidence": "likely"},
-
-    {"type": "spouse", "a": "david-rohn-iii", "b": "rita-stanfa", "evidence": "proven"},
-    {"type": "parent-child", "parent": "david-rohn-iii", "child": "nick-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "rita-stanfa", "child": "nick-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "david-rohn-iii", "child": "jennie-cannek", "evidence": "proven"},
-    {"type": "parent-child", "parent": "rita-stanfa", "child": "jennie-cannek", "evidence": "proven"},
-    {"type": "parent-child", "parent": "david-rohn-iii", "child": "thomas-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "rita-stanfa", "child": "thomas-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "david-rohn-iii", "child": "peter-rohn", "evidence": "proven"},
-    {"type": "parent-child", "parent": "rita-stanfa", "child": "peter-rohn", "evidence": "proven"},
-    {"type": "spouse", "a": "jennie-cannek", "b": "larry-cannek", "evidence": "proven"},
-    {"type": "spouse", "a": "thomas-rohn", "b": "elizabeth-rohn", "evidence": "proven"},
-    {"type": "spouse", "a": "bruce-rohn", "b": "toni-rohn", "evidence": "likely"},
-    {"type": "parent-child", "parent": "david-rohn-jr", "child": "david-rohn-iii", "evidence": "weak"},
-    {"type": "parent-child", "parent": "david-rohn-jr", "child": "bruce-rohn", "evidence": "weak"},
-    {"type": "spouse", "a": "nick-stanfa-sr", "b": "jennie-pagoria", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-stanfa-sr", "child": "rita-stanfa", "evidence": "proven"},
-    {"type": "parent-child", "parent": "jennie-pagoria", "child": "rita-stanfa", "evidence": "proven"},
-    {"type": "parent-child", "parent": "nick-stanfa-sr", "child": "joseph-stanfa", "evidence": "likely"},
-    {"type": "parent-child", "parent": "nick-stanfa-sr", "child": "nicholas-stanfa", "evidence": "likely"},
-
-    {"type": "spouse", "a": "john-clark", "b": "kathleen-derhake", "evidence": "proven"},
-    {"type": "parent-child", "parent": "john-clark", "child": "karen-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "kathleen-derhake", "child": "karen-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "john-clark", "child": "david-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "kathleen-derhake", "child": "david-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "john-clark", "child": "katie-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "kathleen-derhake", "child": "katie-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "john-clark", "child": "laura-davis", "evidence": "proven"},
-    {"type": "parent-child", "parent": "kathleen-derhake", "child": "laura-davis", "evidence": "proven"},
-    {"type": "spouse", "a": "charles-clark", "b": "lillian-guinnane", "evidence": "likely"},
-    {"type": "parent-child", "parent": "charles-clark", "child": "john-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "lillian-guinnane", "child": "john-clark", "evidence": "proven"},
-    {"type": "parent-child", "parent": "charles-clark", "child": "mary-holthaus", "evidence": "likely"},
-    {"type": "parent-child", "parent": "lillian-guinnane", "child": "mary-holthaus", "evidence": "likely"},
-    {"type": "parent-child", "parent": "charles-clark", "child": "kathleen-patris", "evidence": "likely"},
-    {"type": "parent-child", "parent": "lillian-guinnane", "child": "kathleen-patris", "evidence": "likely"},
-    {"type": "spouse", "a": "mary-holthaus", "b": "john-holthaus", "evidence": "likely"},
-    {"type": "spouse", "a": "david-clark", "b": "carissa-clark", "evidence": "proven"},
-    {"type": "spouse", "a": "laura-davis", "b": "chris-davis", "evidence": "proven"},
-    {"type": "parent-child", "parent": "katie-clark", "child": "alissa-brunkhorst", "evidence": "likely"},
-    {"type": "parent-child", "parent": "katie-clark", "child": "conrad-brunkhorst", "evidence": "likely"},
-    {"type": "parent-child", "parent": "laura-davis", "child": "owen-davis", "evidence": "likely"},
-    {"type": "parent-child", "parent": "chris-davis", "child": "owen-davis", "evidence": "likely"},
-    {"type": "parent-child", "parent": "laura-davis", "child": "henry-davis", "evidence": "likely"},
-    {"type": "parent-child", "parent": "chris-davis", "child": "henry-davis", "evidence": "likely"},
-    {"type": "parent-child", "parent": "laura-davis", "child": "bennett-davis", "evidence": "likely"},
-    {"type": "parent-child", "parent": "chris-davis", "child": "bennett-davis", "evidence": "likely"}
+    {
+      "type": "engaged",
+      "a": "madeline-rohn",
+      "b": "sam-kuhns",
+      "notes": "Sam Kuhns (main tree) and Madeline are engaged."
+    },
+    {
+      "type": "spouse",
+      "a": "nick-rohn",
+      "b": "karen-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "madeline-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "madeline-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "gabriel-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "gabriel-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "liam-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "liam-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "helen-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "helen-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "charlotte-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "charlotte-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "evelyn-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "evelyn-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-rohn",
+      "child": "nathan-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "karen-clark",
+      "child": "nathan-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "david-rohn-iii",
+      "b": "rita-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-iii",
+      "child": "nick-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "rita-stanfa",
+      "child": "nick-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-iii",
+      "child": "jennie-cannek",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "rita-stanfa",
+      "child": "jennie-cannek",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-iii",
+      "child": "thomas-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "rita-stanfa",
+      "child": "thomas-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-iii",
+      "child": "peter-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "rita-stanfa",
+      "child": "peter-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "jennie-cannek",
+      "b": "larry-cannek",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "thomas-rohn",
+      "b": "elizabeth-rohn",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "bruce-rohn",
+      "b": "toni-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-jr",
+      "child": "david-rohn-iii",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-jr",
+      "child": "bruce-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "nick-stanfa-sr",
+      "b": "jennie-pagoria",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "rita-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "rita-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "joseph-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "nicholas-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "john-clark",
+      "b": "kathleen-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-clark",
+      "child": "karen-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "kathleen-derhake",
+      "child": "karen-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-clark",
+      "child": "david-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "kathleen-derhake",
+      "child": "david-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-clark",
+      "child": "katie-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "kathleen-derhake",
+      "child": "katie-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-clark",
+      "child": "laura-davis",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "kathleen-derhake",
+      "child": "laura-davis",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "charles-clark",
+      "b": "lillian-guinnane",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "charles-clark",
+      "child": "john-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "lillian-guinnane",
+      "child": "john-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "charles-clark",
+      "child": "mary-holthaus",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "lillian-guinnane",
+      "child": "mary-holthaus",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "charles-clark",
+      "child": "kathleen-patris",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "lillian-guinnane",
+      "child": "kathleen-patris",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "mary-holthaus",
+      "b": "john-holthaus",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "david-clark",
+      "b": "carissa-clark",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "laura-davis",
+      "b": "chris-davis",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "katie-clark",
+      "child": "alissa-brunkhorst",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "katie-clark",
+      "child": "conrad-brunkhorst",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "laura-davis",
+      "child": "owen-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "chris-davis",
+      "child": "owen-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "laura-davis",
+      "child": "henry-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "chris-davis",
+      "child": "henry-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "laura-davis",
+      "child": "bennett-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "chris-davis",
+      "child": "bennett-davis",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "david-rohn-iii",
+      "evidence": "proven",
+      "notes": "2011 obituary names 'his parents ... Eileen (nee Homuth)'."
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "bruce-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-jr",
+      "child": "van-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "van-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-jr",
+      "child": "glennis-greening",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "glennis-greening",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "tom-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-joseph-fraiser",
+      "child": "tom-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "priscilla-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-joseph-fraiser",
+      "child": "priscilla-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "candace-corley",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-joseph-fraiser",
+      "child": "candace-corley",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "eileen-homuth",
+      "child": "john-lynn-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-joseph-fraiser",
+      "child": "john-lynn-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "david-rohn-sr",
+      "child": "david-rohn-jr",
+      "evidence": "likely",
+      "notes": "David Jr's & Grace Apgar's FG memorials both narrate it; David Sr's 1971 newspaper obit lists son 'David A.'"
+    },
+    {
+      "type": "parent-child",
+      "parent": "grace-apgar",
+      "child": "david-rohn-jr",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "gustav-rohn",
+      "child": "david-rohn-sr",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "mary-zell",
+      "child": "david-rohn-sr",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "ferdinand-rohn",
+      "child": "gustav-rohn",
+      "evidence": "likely",
+      "notes": "From Gustav's 1937 Illinois death-record transcription."
+    },
+    {
+      "type": "parent-child",
+      "parent": "theresa-ressel",
+      "child": "gustav-rohn",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-homuth",
+      "child": "eileen-homuth",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "esther-buck",
+      "child": "eileen-homuth",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "david-rohn-jr",
+      "b": "eileen-homuth",
+      "evidence": "likely",
+      "notes": "Both FG memorials list each other as spouse; common Rohn children incl. David III."
+    },
+    {
+      "type": "spouse",
+      "a": "eileen-homuth",
+      "b": "john-joseph-fraiser",
+      "evidence": "likely",
+      "notes": "m. 6 Oct 1937, Lake Co., IN."
+    },
+    {
+      "type": "spouse",
+      "a": "david-rohn-sr",
+      "b": "grace-apgar",
+      "evidence": "likely",
+      "notes": "m. 10 Mar 1906, Chicago; later divorced."
+    },
+    {
+      "type": "spouse",
+      "a": "gustav-rohn",
+      "b": "mary-zell",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "ferdinand-rohn",
+      "b": "theresa-ressel",
+      "evidence": "likely",
+      "notes": "Parents of Gustav per his death record."
+    },
+    {
+      "type": "spouse",
+      "a": "john-homuth",
+      "b": "esther-buck",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "tom-fraiser",
+      "b": "pauline-fraiser",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "glennis-greening",
+      "b": "leslie-greening",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "joseph-stanfa",
+      "b": "janet-buchmeier-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "peter-pagoria",
+      "b": "margaret-bova-pagoria",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "ignazio-bova",
+      "b": "filippa-stanfa-bova",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "joseph-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "nicholas-stanfa",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "peter-n-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "peter-n-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "gloria-stanfa-bitz",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "gloria-stanfa-bitz",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "mary-stanfa-morton",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "mary-stanfa-morton",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "patricia-stanfa-denton",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "patricia-stanfa-denton",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "jenni-sue-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "jenni-sue-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "michael-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "michael-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "nick-stanfa-sr",
+      "child": "thomas-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "jennie-pagoria",
+      "child": "thomas-stanfa",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "peter-pagoria",
+      "child": "jennie-pagoria",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "margaret-bova-pagoria",
+      "child": "jennie-pagoria",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "ignazio-bova",
+      "child": "margaret-bova-pagoria",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "filippa-stanfa-bova",
+      "child": "margaret-bova-pagoria",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "oscar-clark",
+      "child": "charles-clark",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "ida-bennett-clark",
+      "child": "charles-clark",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "oscar-clark",
+      "b": "ida-bennett-clark",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "patrick-guinnane",
+      "child": "lillian-guinnane",
+      "evidence": "likely"
+    },
+    {
+      "type": "parent-child",
+      "parent": "sarah-dwyer-guinnane",
+      "child": "lillian-guinnane",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "patrick-guinnane",
+      "b": "sarah-dwyer-guinnane",
+      "evidence": "likely"
+    },
+    {
+      "type": "spouse",
+      "a": "john-h-derhake",
+      "b": "loretta-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-h-derhake",
+      "child": "kathleen-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "loretta-derhake",
+      "child": "kathleen-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-h-derhake",
+      "child": "allan-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "loretta-derhake",
+      "child": "allan-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-h-derhake",
+      "child": "linda-fey-smith",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "loretta-derhake",
+      "child": "linda-fey-smith",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-h-derhake",
+      "child": "larry-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "loretta-derhake",
+      "child": "larry-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "allan-derhake",
+      "b": "patty-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "larry-derhake",
+      "b": "sharon-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "linda-fey-smith",
+      "b": "sid-fey",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "john-henry-derhake-sr",
+      "b": "helen-kruessel-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-henry-derhake-sr",
+      "child": "john-h-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "helen-kruessel-derhake",
+      "child": "john-h-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "spouse",
+      "a": "henry-kloppenburg",
+      "b": "helen-korting-kloppenburg",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "henry-kloppenburg",
+      "child": "loretta-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "helen-korting-kloppenburg",
+      "child": "loretta-derhake",
+      "evidence": "proven"
+    },
+    {
+      "type": "parent-child",
+      "parent": "linda-fey-smith",
+      "child": "sidney-freitag-fey",
+      "evidence": "likely"
+    }
   ]
 }
