@@ -1,5 +1,14 @@
 # Source-audit changelog
 
+## 2026-12-24 — FamilySearch census/records round (parallel lines)
+- **Rohn immigrant generation (primary):** 1860 Cook Co. census gives Gustav Rohn's parents Ferdinand + Theresa (Ressel) Rohn, both b. Bohemia; children's birthplaces date the emigration to ~1854. Gustav Adolph Rohn pinned (b.27 Mar 1853, d.2 Jan 1937, Oak Woods; m. Mary Susan Zell). Parentage upgraded likely→proven; merged two duplicate nodes I'd briefly created.
+- **Caccamo endogamy documented (primary):** Nick Stanfa's Cook Co. death record names parents Joseph Stanfa + Gloria Bova and confirms b.19 Aug 1906 PA. Endogamy on two axes (Stanfa + Bova) with wife Jennie Pagoria's family.
+- **Clark parentage resolved:** Charles Bennett Clark's SSA application → father Oscar Clark + mother Ida Bennett (b.20 Feb 1917 St. Louis); sibling Paul Hall Clark added; wrong Oscar (#30099) ruled out by his death cert.
+- **Orwin Kuhns birth resolved:** 1891 marriage record + 1930 census → 28 Nov 1868, Siesholtzville, Berks Co. (not Montgomery's 1865).
+- **Derhake:** Herman Derhake's 1871 St. Louis naturalization (German/Prussian origin, primary); John Derhake 1930 census household (St. Ferdinand).
+- **Guinnane:** Clare home confirmed — Rahona East townland, Carrigaholt/Kilballyowen parish (Clare Library + NLI 02485).
+- Newspaper obituaries (Rohn 1937, Stanfa 1969, Pagoria 1953, the Kuhnses): all paywalled/blocked in free archives — logged as leads, nothing fabricated.
+
 ## 2026-12-23 — Deep-documents round: ships, militia, tax, German parishes, dad's Ancestry tree
 - **Immigration ships (Strassburger-Hinke via OliveTree):** Charming Nancy 1738 (Hans Jacob Kuntz 42 & 21 — Berks/Bernhard line, disambiguation only), Samuel 1737 (Jacob Kuntz), Samuel 1733 (Jacob Fegely + family). Cited on john-phillip-kuntz; no false links made.
 - **Revolutionary War + tax:** SAR patriot records Jacob Kuntz (Pvt) & George Kuntz (1st Lt), 4th Bn Northampton Co. militia, Lehigh Twp (cite PA Archives 5th Ser. Vol.8); Capt. Frederick Kuntz, 8th Co, 1783. Confirmed the 1782 & 1783 Lehigh Township supply-tax lists survive (Northampton Co. Archives). Elijah Mobley, Co. I, 84th Indiana Inf.
