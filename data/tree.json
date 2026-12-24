@@ -7348,6 +7348,39 @@
       "rights": "private"
     },
     {
+      "id": "SRC-facebook-2026-12-23",
+      "type": "facebook (private)",
+      "title": "Facebook photo & relationship provenance — Kuhns (paternal/immediate)",
+      "localFile": "sources/kuhns-paternal/facebook/sources.md",
+      "notes": "Living people; read-only pull from Sam's logged-in Facebook, Dec 2026, at Sam's request. Lead, not proof; permission to publish NOT granted — PRIVATE repo only.",
+      "rights": "private — not for publication"
+    },
+    {
+      "id": "SRC-george-leier-obit",
+      "type": "obituary",
+      "title": "George Leier Jr. obituary (Raleigh, NC, Feb 2016)",
+      "localFile": "research/facebook-relationships-and-photos.md",
+      "notes": "Confirms Timothy Kuhns m. Karen Ann (Leier); James & Jeffrey Kuhns as grandchildren; George & Dorothy Leier as Karen's parents.",
+      "rights": "public obituary"
+    },
+    {
+      "id": "SRC-urcf-kevin",
+      "type": "organization bio",
+      "title": "Upper Room Christian Fellowship leadership bio (urcfellowship.org)",
+      "url": "https://urcfellowship.org",
+      "localFile": "research/facebook-relationships-and-photos.md",
+      "notes": "States Kevin married Ramona in 1986; five children, one (Stephen) died 1991.",
+      "rights": "public web"
+    },
+    {
+      "id": "SRC-aggregators-2026-12-23",
+      "type": "people-search aggregator (weak)",
+      "title": "Public-record aggregator leads (unconfirmed)",
+      "localFile": "research/facebook-relationships-and-photos.md",
+      "notes": "WEAK leads only — possible Mobley cousins (Emily/Scott/Michael/Tamara). No addresses or phone numbers recorded. Verify before relying.",
+      "rights": "weak lead — not proof"
+    },
+    {
       "id": "SRC-tree",
       "type": "user family tree",
       "title": "Ancestry.com tree screenshot (Sam's)",
