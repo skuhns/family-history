@@ -18,5 +18,15 @@
 - tree.json (Kuhns/Mobley): **233/233 persons** and **353/353 parent-child links** sourced (quality skews derivative — only 2 primaries; verification pending).
 - rohn-clark.json: **19/89 persons**, 2/111 links explicitly sourced (spine done; 21 deceased collateral + the links need the browser pass).
 
+### Wave 2 — Sam's side (Kuhns + Mobley, 2 agents)
+**Mobley (maternal):** wired the Fairfield OGS "Mobley Family Line" (published; Frederick Co. MD wills, Mordecai & Lewis, MD→IN migration), Prof. Lewis Mobley & Jesse Ralph Mobley FindAGrave obituary memorials, and Martha Mobley's 2011 obituary. Flagged: Jesse Mobley county (Whitley→Bartholomew likely), Jacob Mobley birth-year conflict, and that **Milton Bottorff's "Sgt"/Civil War rank is unsourced**.
+
+**Kuhns (paternal) — the audit's most important findings:**
+- The spine **Jonathan → Elias (b.1829) → Orwin (b.1865) → Peter F. (d.1997)** is solidly published (Montgomery 1909 Berks Annals p.1183 + Jordan Lutheran cemetery index, same family plot Lot 44). Attached both to the spine.
+- **Shaub's "Kuhns Genealogy" (1910) is a DIFFERENT family** (Bernard Kuntz → Black). Annotated "do not cite"; it backed no claim.
+- **Downgraded John Phillip Kuntz → Jonathan Kuhns to `weak`** — undocumented; the immigrant "John Jacob Kuntz (1692)" is unsupported. The two records that would settle it (Jordan Lutheran baptism register ~1795; Kuntz's 1832 estate file) are now P1 in the backlog.
+- Flagged Jonathan's 1795–1881 dates as unsourced; Orwin's birth preferred to 1865.
+- **Merged a duplicate** ("Milton Orwin Kuhns" ×2) → tree.json now 232 persons.
+
 ### Method note / limitation found
 Web-research agents **cannot** open FindAGrave, legacy.com, or paywalled Ancestry (HTTP 403 to bots; not in search index). They succeed on compiled-genealogy sites (the-pagorias.com), archive.org books, FamilySearch catalogs, and free government portals. **Primary-record capture (census images, Missouri/Caccamo civil records, wills, deeds) and FindAGrave verification require the serial logged-in Chrome pass** — queued as Phase 3.

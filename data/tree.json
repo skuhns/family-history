@@ -96,7 +96,8 @@
       "sourceRefs": [
         "SRC-tree",
         "SRC-fag-orwin",
-        "SRC-fag-kuhns"
+        "SRC-fag-kuhns",
+        "SRC-jordanluth"
       ],
       "media": [
         {
@@ -146,7 +147,7 @@
       "death": {
         "date": "1940-12-01"
       },
-      "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.)",
+      "notes": "Bur. Jordan Lutheran Cem., Orefield. FG #173332391. m. Anna Wisser. (1865 in Montgomery 1909 is a minor conflict with the 1868 stone.) Birth year: prefer Nov 28, 1865 (Montgomery p.1183, specific date) over the ~1868 implied by cemetery 'Age 72' at 1940 death.",
       "sourceRefs": [
         "SRC-tree",
         "SRC-fag-orwin",
@@ -349,7 +350,7 @@
         "date": "1881-06-26",
         "place": "Upper Macungie Twp., Lehigh Co., PA"
       },
-      "notes": "Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. m. Judith Lichtenwalner; 14 children incl. Elias. Tree's middle name 'George' unsupported. Appears (income $46) in the 1863 tax list. FindAGrave lists father John Phillip Kuntz (likely); no mother listed.",
+      "notes": "Deepest well-proven ancestor. Upper Macungie farmer; bur. Jordan Lutheran. FG #79529399. m. Judith Lichtenwalner; 14 children incl. Elias. Tree's middle name 'George' unsupported. Appears (income $46) in the 1863 tax list. FindAGrave lists father John Phillip Kuntz (likely); no mother listed. Dates 1795-1881 are a tree claim, NOT in the published record: Montgomery (Berks Annals 1909, p.1183) gives Jonathan no birth/death date and the Jordan Lutheran index lists him (Sec. A, Lot 27) without dates; Montgomery names him as the earliest ancestor with no parents.",
       "sourceRefs": [
         "SRC-montgomery",
         "SRC-jordanluth",
@@ -408,7 +409,7 @@
       "death": {
         "date": "1832"
       },
-      "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA).",
+      "notes": "Find A Grave links him as Jonathan's father (#79529399), consistent with Fogelsville/Upper Macungie/Jordan Lutheran — so LIKELY, but still contributor-sourced; the Jordan Lutheran baptism register would settle it. The Ancestry tree's onward chain to the 1692 immigrant John Jacob Kuntz remains UNSUPPORTED (it conflated him with a different Philip, b.1747, who moved to western PA). LINK TO JONATHAN KUHNS IS UNPROVEN (downgraded to weak). No source states the father-son relationship; support is only circumstantial - Johan Philip KUNTZ (b.3 Jun 1762, d.3 Jan 1832, per his Jordan Lutheran stone) is buried in the same cemetery as Jonathan and is chronologically plausible, but the stones even spell it KUNTZ vs KUHNS. The claimed immigrant 'John Jacob Kuntz (1692)' is wholly unsupported. Settle via the Jordan Lutheran baptismal register (~1795) or Kuntz's 1832 Lehigh Co. estate file.",
       "sourceRefs": [
         "SRC-jordanluth",
         "SRC-tree",
@@ -1373,16 +1374,6 @@
       "death": {
         "date": "1962"
       },
-      "living": false
-    },
-    {
-      "id": "miltono-kuhns",
-      "name": "Milton Orwin Kuhns",
-      "sex": "M",
-      "collateral": true,
-      "sourceRefs": [
-        "SRC-fag-kuhns"
-      ],
       "living": false
     },
     {
@@ -3969,10 +3960,11 @@
       "type": "parent-child",
       "parent": "john-phillip-kuntz",
       "child": "jonathan-kuhns",
-      "evidence": "likely",
+      "evidence": "weak",
       "sourceRefs": [
         "SRC-fag-kuhns",
-        "SRC-tree"
+        "SRC-tree",
+        "SRC-jordanluth"
       ],
       "notes": "Find A Grave lists Kuntz as Jonathan's father; geography/churchyard consistent. Contributor-sourced — baptism register still needed to prove."
     },
@@ -4887,24 +4879,6 @@
       "type": "parent-child",
       "parent": "anna-wisser",
       "child": "oscar-kuhns",
-      "evidence": "likely",
-      "sourceRefs": [
-        "SRC-fag-kuhns"
-      ]
-    },
-    {
-      "type": "parent-child",
-      "parent": "orwin-kuhns",
-      "child": "miltono-kuhns",
-      "evidence": "likely",
-      "sourceRefs": [
-        "SRC-fag-kuhns"
-      ]
-    },
-    {
-      "type": "parent-child",
-      "parent": "anna-wisser",
-      "child": "miltono-kuhns",
       "evidence": "likely",
       "sourceRefs": [
         "SRC-fag-kuhns"
@@ -7445,7 +7419,7 @@
       "localFile": "sources/published-genealogies/kuhns-genealogy-shaub-1910.pdf",
       "url": "https://archive.org/details/kuhnsgenealogy00shau",
       "rights": "public domain",
-      "notes": "Western-PA Kuhns branch; search for any Upper Macungie tie."
+      "notes": "DOES NOT DOCUMENT THIS FAMILY. Verified 2026-12: Shaub's 'Kuhns Genealogy' (1910/1941) traces the Bernard Kuntz (Cherryville/Northampton Co.) -> Black line; it contains no Jonathan Kuhns, no Elias, no Upper Macungie. Retained on disk for reference only; do NOT cite it for this spine."
     },
     {
       "id": "SRC-tax1863",

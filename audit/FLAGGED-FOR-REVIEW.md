@@ -19,5 +19,11 @@
 - **Jacob A. Mobley**: birth year 1865 (data) vs 1862 (conflicting user trees). Needs a primary.
 - **Sgt Milton Smyser Bottorff**: the **"Sgt" / Civil War** attribution is an **unverified assumption**, not sourced. Confirm (NARA pension / SUVCW Indiana / 1926 obituary) or drop the rank.
 
+## Integrity corrections made this audit (Kuhns)
+- **Shaub "Kuhns Genealogy" (1910) was a MISATTRIBUTION** — it documents an unrelated family (Bernard Kuntz, Cherryville/Northampton → Black line), no Jonathan/Elias/Upper Macungie. It was cited by no person (so no claim fell), but its catalog entry is now annotated "do not cite for this spine." The PDF stays on disk for reference.
+- **John Phillip Kuntz → Jonathan Kuhns link downgraded `likely` → `weak`.** No source documents it; only circumstantial (same Jordan Lutheran cemetery; stones spell KUNTZ vs KUHNS). The claimed immigrant "John Jacob Kuntz (1692)" is unsupported and is not a node in the tree.
+- **Jonathan Kuhns's 1795–1881 dates are unsourced** (not in Montgomery or the cemetery index) — flagged on the node; need the headstone/church record.
+- **Duplicate resolved:** two "Milton Orwin Kuhns" nodes (`miltono-kuhns`, `milton-kuhns`, same parents) merged into one.
+
 ## Endogamy — open question (flagged aggressively)
 - **Stanfa × Stanfa**: Rita's father **Nick Stanfa** (b.1906, parents unknown) and her maternal-line ancestor **Filippa (Stanfa) Bova** (b.~1865, Caccamo) are both Stanfas from the same tiny comune. No source connects or separates them. Only the **Caccamo civil registers (film 481396)** can decide — find Filippa's birth act + parents, and any Stanfa birth matching Nick's father. Until then: possible but unproven cousin marriage; the automated kinship check misses it because Nick Stanfa has no recorded parents.
