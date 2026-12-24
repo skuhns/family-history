@@ -290,6 +290,42 @@
       "url": "https://www.familysearch.org/en/search/catalog/1989014",
       "rights": "catalog (scans sign-in gated)",
       "notes": "RC baptisms/marriages/burials for a parish of the Reichenberg/Liberec district (North Bohemia) covering Gustav Rohn's ~1853 birth era. Originals held by SOA Litoměřice (NOT Porta fontium, which is West Bohemia only). The register to search for Gustav Rohn's baptism. German Kurrent script."
+    },
+    {
+      "id": "SRC-fg-peter-pagoria",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Peter \"Pietro\" Pagoria — Find A Grave #263541467 (Assumption Catholic Cemetery, Glenwood, Cook Co., IL)",
+      "url": "https://www.findagrave.com/memorial/263541467",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Bova/Pagoria family cluster (Margaret #263486350)."
+    },
+    {
+      "id": "SRC-fg-margaret-bova-pagoria",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Margaret \"Margherita\" (Bova) Pagoria — Find A Grave #263486350 (Assumption Catholic Cemetery, Glenwood, Cook Co., IL)",
+      "url": "https://www.findagrave.com/memorial/263486350",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Bova/Pagoria family cluster (Margaret #263486350)."
+    },
+    {
+      "id": "SRC-fg-ignazio-bova",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Ignazio Bova — Find A Grave #263524111 (Assumption Catholic Cemetery, Glenwood, Cook Co., IL)",
+      "url": "https://www.findagrave.com/memorial/263524111",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Bova/Pagoria family cluster (Margaret #263486350)."
+    },
+    {
+      "id": "SRC-fg-filippa-stanfa-bova",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Filippa (Stanfa) Bova — Find A Grave #233474246 (Assumption Catholic Cemetery, Glenwood, Cook Co., IL)",
+      "url": "https://www.findagrave.com/memorial/233474246",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser from the Bova/Pagoria family cluster (Margaret #263486350)."
     }
   ],
   "persons": [
@@ -955,11 +991,11 @@
       "sex": "M",
       "living": false,
       "birth": {
-        "date": "1873-07-02",
+        "date": "1873",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "death": {
-        "date": "1953-10-19",
+        "date": "1953",
         "place": "Chicago Heights, Cook County, Illinois, USA"
       },
       "notes": "Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com. the-pagorias.com: b.2 Jul 1873 Caccamo, d.19 Oct 1953; parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo.",
@@ -972,7 +1008,8 @@
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-pagorias-home",
-        "SRC-fs-caccamo-civil"
+        "SRC-fs-caccamo-civil",
+        "SRC-fg-peter-pagoria"
       ]
     },
     {
@@ -988,11 +1025,12 @@
         "date": "1966-03-18",
         "place": "Chicago, Cook County, Illinois, USA"
       },
-      "notes": "Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com. Birth-date conflict: 1888-08-30 (data) vs 1 Sep 1888 (the-pagorias.com) — reconcile vs Caccamo birth act.",
+      "notes": "Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com. Birth-date conflict: 1888-08-30 (data) vs 1 Sep 1888 (the-pagorias.com) — reconcile vs Caccamo birth act. RESOLVED birth date: headstone (Find A Grave #263486350) gives 30 Aug 1888 (confirms 1888-08-30 over the-pagorias.com '1 Sep').",
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
         "SRC-fs-caccamo-civil",
-        "SRC-assumption-cem"
+        "SRC-assumption-cem",
+        "SRC-fg-margaret-bova-pagoria"
       ]
     },
     {
@@ -1011,7 +1049,8 @@
       "notes": "Father of Margaret (Bova) Pagoria; great-great-grandfather of the Stanfa siblings. Find A Grave #263524111. Parent link via FG family links and the-pagorias.com.",
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
-        "SRC-fs-caccamo-civil"
+        "SRC-fs-caccamo-civil",
+        "SRC-fg-ignazio-bova"
       ]
     },
     {
@@ -1020,17 +1059,18 @@
       "sex": "F",
       "living": false,
       "birth": {
-        "date": "1865",
+        "date": "1865-09-11",
         "place": "Caccamo, Palermo, Sicily, Italy"
       },
       "death": {
-        "date": "1947",
+        "date": "1947-03-31",
         "place": ""
       },
-      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com.",
+      "notes": "Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa (the Bova and Stanfa surnames both appear in this Caccamo, Sicily community; no proven link established to Nick Stanfa Sr's line). Find A Grave #233474246. Parent link via FG family links and the-pagorias.com. Grave (#233474246): b.11 Sep 1865, d.31 Mar 1947; the eldest of 8 Stanfa siblings incl. Giuseppe (1867), NICASIO (1870), Maria Antonia (1872), Filippo (1877), Salvatore (1880), Vincenzo (1884). ENDOGAMY LEAD: whether our Nick Stanfa (b.~1906) descends from this Caccamo Stanfa family (e.g. via Nicasio b.1870) is the open question — chase Nicasio Stanfa in the Caccamo registers.",
       "sourceRefs": [
         "SRC-pagorias-oldtimers",
-        "SRC-fs-caccamo-civil"
+        "SRC-fs-caccamo-civil",
+        "SRC-fg-filippa-stanfa-bova"
       ]
     },
     {

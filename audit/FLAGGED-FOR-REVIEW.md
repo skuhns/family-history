@@ -11,7 +11,7 @@
 
 ## Conflicts to resolve with a primary
 - **Orwin Elias Kuhns birth year**: Montgomery 1909 says **1865**; FindAGrave says **1868**. (Also appears as 1868 in board.) Resolve with baptism/census.
-- **Margaret "Margherita" (Bova) Pagoria birth**: data **1888-08-30** vs the-pagorias.com **1888-09-01**. Reconcile against the Caccamo birth act.
+- ~~**Margaret "Margherita" (Bova) Pagoria birth**: 1888-08-30 vs 1888-09-01~~ **RESOLVED** → 30 Aug 1888 (headstone, FG #263486350).
 - **David Adolph Rohn** — two FindAGrave memorials (224674289, 277136664) for the same name; risk of Sr/Jr conflation. Confirm which is which.
 - **John C. Clark burial**: data/notes implied Sacred Heart (Florissant); his 2015 Friedrich-Jones obituary says **Assumption Cemetery, Winfield IL**, St. Thomas the Apostle Parish, Naperville. → corrected.
 - **Nick Stanfa**: FindAGrave gives 1907 birth; family tree gives 1906-08-19. ID "strong but not certain" (no family links on FG).
@@ -29,4 +29,4 @@ MO death-cert portal returns **many** "Oscar Clark" matches. St. Louis-area cand
 - **Duplicate resolved:** two "Milton Orwin Kuhns" nodes (`miltono-kuhns`, `milton-kuhns`, same parents) merged into one.
 
 ## Endogamy — open question (flagged aggressively)
-- **Stanfa × Stanfa**: Rita's father **Nick Stanfa** (b.1906, parents unknown) and her maternal-line ancestor **Filippa (Stanfa) Bova** (b.~1865, Caccamo) are both Stanfas from the same tiny comune. No source connects or separates them. Only the **Caccamo civil registers (film 481396)** can decide — find Filippa's birth act + parents, and any Stanfa birth matching Nick's father. Until then: possible but unproven cousin marriage; the automated kinship check misses it because Nick Stanfa has no recorded parents.
+- **Stanfa × Stanfa**: Rita's father **Nick Stanfa** (b.1906, parents unknown) and her maternal-line ancestor **Filippa (Stanfa) Bova** (b.~1865, Caccamo) are both Stanfas from the same tiny comune. No source connects or separates them. Only the **Caccamo civil registers (film 481396)** can decide — find Filippa's birth act + parents, and any Stanfa birth matching Nick's father. Until then: possible but unproven cousin marriage; the automated kinship check misses it because Nick Stanfa has no recorded parents. **NEW LEAD (2026-12-23):** Filippa (Stanfa) Bova's grave (#233474246) names her siblings — including **Nicasio Stanfa (b.1870)**. Test whether Nick Stanfa (b.~1906) descends from this family (e.g. as Nicasio's son/grandson) via the Caccamo registers.
