@@ -1,8 +1,10 @@
 # Rohn / Clark (Madeline's family) — findings
 
-Madeline Rose Rohn is Sam Kuhns's fiancee. Her father's side (Rohn + Stanfa, Chicago Heights, IL)
-is well-sourced from public obituaries. Her mother's side (Clark, around St. Louis) is not yet
-traced. All living people are flagged `living` and kept private.
+Madeline Rose Rohn is Sam Kuhns's fiancee. Both sides are sourced from public obituaries: her
+father's (Rohn + Stanfa, Chicago Heights, IL) and her mother's (Clark + Derhake, St. Louis ->
+Chicago). All living people are flagged `living` and kept private.
+
+Madeline is one of **seven** Rohn children: Gabriel, Madeline, Liam, Helen, Charlotte, Evelyn, Nathan.
 
 ## Confirmed tree (paternal + paternal-grandmother's Stanfa line)
 
@@ -23,7 +25,24 @@ Naming pattern confirms the lines: grandson **Nick** Rohn ← grandfather **Nick
 **Jennie** Rohn Cannek ← grandmother **Jennie** Pagoria Stanfa; son **David** A. Rohn (IV) ← grandfather
 David III. Pagoria is an Italian Chicago Heights name — the large family the user mentioned.
 
+## Confirmed tree (maternal — Clark + Derhake)
+
+```
+Madeline Rose Rohn (+ siblings Gabriel, Liam, Helen, Charlotte, Evelyn, Nathan)
+  └─ mother: Karen (Clark) Rohn
+       ├─ Karen's siblings: David (Carissa) Clark · Katie Clark [kids: Brunkhorst] · Laura (Chris) Davis
+       │    maternal first cousins: Alissa & Conrad Brunkhorst; Owen, Henry & Bennett Davis
+       └─ Karen's parents:
+            John C. Clark (1948 St. Louis – 2015 Aurora, IL)  ×  Kathleen (Derhake) Clark ["Kathy", living]
+              ├─ John's sisters: Mary (John) Holthaus · Sister Kathleen Patris (nun)
+              └─ John's parents: Charles Clark × Lillian (Guinnane) Clark  [St. Louis]
+```
+
 ## Sources (public)
+- **John C. Clark obituary (2015)** — Friedrich-Jones Funeral Home, Naperville, IL:
+  https://www.friedrichjones.com/obituaries/John-C-Clark?obId=2803723 (full text saved at
+  `sources/rohn-clark/john-clark-obituary-2015.txt`). Names his parents, wife (Kathleen nee Derhake),
+  4 children, 12 grandchildren (incl. the 7 Rohn kids), 2 sisters.
 - **David A. Rohn III obituary (2011)** — Legacy.com / Legacy Remembers:
   https://www.legacy.com/us/obituaries/legacyremembers/david-rohn-obituary?id=2611849
   "David A. Rohn III, 63 yrs of Chicago Hts. ... Husband of Rita (nee Stanfa) for 38 years; father of
@@ -38,9 +57,7 @@ David III. Pagoria is an Italian Chicago Heights name — the large family the u
   David III's obituary.
 
 ## Open leads / to confirm
-1. **Clark / St. Louis (maternal) side** — need Karen (Clark) Rohn's parents' names to crack it
-   (Clark is too common to search cold). Ask Sam.
-2. **David A. Rohn Jr. / Sr.** — confirm David III's parents (the "III" implies two Davids before him);
+1. **David A. Rohn Jr. / Sr.** — confirm David III's parents (the "III" implies two Davids before him);
    check Find A Grave + census for the Chicago Heights Rohn line. (Note: an unrelated Cook Co. Rohn
    family — Eugene Albert Rohn & Myrtle Spellman — also exists; do not conflate.)
 3. Madeline's siblings and the Stanfa/Cannek cousins — confirm full lists.
