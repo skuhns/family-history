@@ -1065,21 +1065,38 @@
       "death": {
         "date": "1940"
       },
-      "notes": "David A. Rohn III's paternal great-grandmother. m. Gustav Adolph Rohn. (Find A Grave 277137786.)"
+      "notes": "David A. Rohn III's paternal great-grandmother. m. Gustav Adolph Rohn. (Find A Grave 277137786.)",
+      "sourceRefs": [
+        "SRC-fs-cookco-deaths-rohn"
+      ]
     },
     {
       "id": "ferdinand-rohn",
       "name": "Ferdinand Rohn",
       "sex": "M",
       "living": false,
-      "notes": "Father of Gustav Adolph Rohn; of Reichenberg, Austria (German Bohemia). Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandfather."
+      "notes": "Father of Gustav Adolph Rohn; of Reichenberg, Austria (German Bohemia). Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandfather. 1860 census (Lake, Cook Co., IL) confirms him b.~1828 Bohemia with children Mary & Gustav b. Bohemia, Anna/John/Julius b. Illinois -> family emigrated ~1854.",
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ],
+      "birth": {
+        "date": "1828",
+        "place": "Bohemia (Austria-Hungary)"
+      }
     },
     {
       "id": "theresa-ressel",
       "name": "Theresa (Ressel) Rohn",
       "sex": "F",
       "living": false,
-      "notes": "Mother of Gustav Adolph Rohn; b. Friedland, German Bohemia. Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandmother."
+      "notes": "Mother of Gustav Adolph Rohn; b. Friedland, German Bohemia. Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandmother. 1860 census lists her as Theresa Rohn, 35, b. Bohemia (maiden name Ressel per other records).",
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ],
+      "birth": {
+        "date": "1825",
+        "place": "Bohemia (Austria-Hungary)"
+      }
     },
     {
       "id": "john-homuth",
@@ -1782,28 +1799,6 @@
       "notes": "Mother of Henry Kloppenburg (b.1865), born in Germany, per his Find A Grave memorial. Maiden name Timme (an Oldenburg/Münsterland name)."
     },
     {
-      "id": "theresa-rohn",
-      "name": "Theresa Rohn",
-      "sex": "F",
-      "birth": {
-        "date": "1825",
-        "place": "Bohemia (Austria-Hungary)"
-      },
-      "sourceRefs": [
-        "SRC-fs-1860-rohn"
-      ],
-      "notes": "Gustav Rohn's mother; b.~1825 Bohemia. Emigrated ~1854 with husband Ferdinand Rohn."
-    },
-    {
-      "id": "mary-zell-rohn",
-      "name": "Mary Susan (Zell) Rohn",
-      "sex": "F",
-      "sourceRefs": [
-        "SRC-fs-cookco-deaths-rohn"
-      ],
-      "notes": "Wife of Gustav Adolph Rohn; named as mother on the Cook Co. death records of their children (Helen, Ada, Eva, Catherine, Joseph, Minnie)."
-    },
-    {
       "id": "joseph-stanfa-sr",
       "name": "Joseph Stanfa (Sr.)",
       "sex": "M",
@@ -2315,14 +2310,20 @@
       "type": "parent-child",
       "parent": "ferdinand-rohn",
       "child": "gustav-rohn",
-      "evidence": "likely",
-      "notes": "From Gustav's 1937 Illinois death-record transcription."
+      "evidence": "proven",
+      "notes": "From Gustav's 1937 Illinois death-record transcription.",
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ]
     },
     {
       "type": "parent-child",
       "parent": "theresa-ressel",
       "child": "gustav-rohn",
-      "evidence": "likely"
+      "evidence": "proven",
+      "sourceRefs": [
+        "SRC-fs-1860-rohn"
+      ]
     },
     {
       "type": "parent-child",
@@ -2908,25 +2909,6 @@
       "type": "spouse",
       "a": "henry-kloppenburg-sr",
       "b": "catherine-timme-kloppenburg"
-    },
-    {
-      "type": "parent-child",
-      "parent": "theresa-rohn",
-      "child": "gustav-rohn",
-      "evidence": "proven",
-      "sourceRefs": [
-        "SRC-fs-1860-rohn"
-      ]
-    },
-    {
-      "type": "spouse",
-      "a": "ferdinand-rohn",
-      "b": "theresa-rohn"
-    },
-    {
-      "type": "spouse",
-      "a": "gustav-rohn",
-      "b": "mary-zell-rohn"
     },
     {
       "type": "parent-child",
