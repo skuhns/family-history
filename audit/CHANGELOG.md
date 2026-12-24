@@ -28,5 +28,13 @@
 - Flagged Jonathan's 1795–1881 dates as unsourced; Orwin's birth preferred to 1865.
 - **Merged a duplicate** ("Milton Orwin Kuhns" ×2) → tree.json now 232 persons.
 
+### Phase 3 begun — primary records captured via the logged-in browser
+Drove the Missouri State Archives death-certificate portal (free government images) and recovered **three actual primary death certificates**, each linked on its person node:
+- **Henry Kloppenburg** — cert. #37154, d. Oct 1934, St. Francois Co.
+- **Helen Mary (Korting) Kloppenburg** — cert. #18688, d. 28 May 1961, St. Charles Co.; **names her father, William Korting**.
+- **John Henry Derhake (Sr.)** — cert. #29309, d. 15 Jul 1965, St. Louis City; **names his parents, Herman Derhake & Elizabeth Hollander**.
+
+**New ancestors added from these primaries** (evidence: likely): William Korting; Herman Derhake; Elizabeth (Hollander) Derhake. Death dates for Henry, Helen & John Sr. set from the certificates. (Direct PDF download is bot-blocked, so the citation is the stable image URL — clickable in a human browser.)
+
 ### Method note / limitation found
 Web-research agents **cannot** open FindAGrave, legacy.com, or paywalled Ancestry (HTTP 403 to bots; not in search index). They succeed on compiled-genealogy sites (the-pagorias.com), archive.org books, FamilySearch catalogs, and free government portals. **Primary-record capture (census images, Missouri/Caccamo civil records, wills, deeds) and FindAGrave verification require the serial logged-in Chrome pass** — queued as Phase 3.

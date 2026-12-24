@@ -119,6 +119,33 @@
       "url": "https://s1.sos.mo.gov/records/archives/archivesmvc/deathcertificates/",
       "rights": "public record (free)",
       "notes": "PRIMARY. Holds original death certs for Henry Kloppenburg (d.1934), Helen Korting Kloppenburg (d.1961), John Henry Derhake Sr (d.1965). Live AJAX search needed to get each cert number/image."
+    },
+    {
+      "id": "SRC-mo-dc-henry-kloppenburg",
+      "type": "death certificate",
+      "class": "primary",
+      "title": "Henry Kloppenburg — Missouri death certificate, cert. #37154 (d. Oct 1934, St. Francois Co.)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1934/1934_00038354.PDF",
+      "rights": "public record (free image)",
+      "notes": "Missouri State Archives, Death Certificates 1910-1975. Certificate no. 37154, St. Francois County, death October 1934."
+    },
+    {
+      "id": "SRC-mo-dc-helen-kloppenburg",
+      "type": "death certificate",
+      "class": "primary",
+      "title": "Helen Mary (Korting) Kloppenburg — Missouri death certificate, cert. #18688 (d. 28 May 1961, St. Charles Co.)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1961/1961_00018688.PDF",
+      "rights": "public record (free image)",
+      "notes": "Missouri State Archives. Cert. no. 18688, St. Charles County; d. 28 May 1961, age 79 (b. ~1881/82); FATHER named as William Korting."
+    },
+    {
+      "id": "SRC-mo-dc-john-derhake-sr",
+      "type": "death certificate",
+      "class": "primary",
+      "title": "John Henry Derhake (Sr.) — Missouri death certificate, cert. #29309 (d. 15 Jul 1965, St. Louis City)",
+      "url": "https://www.sos.mo.gov/images/archives/deathcerts/1965/1965_00029309.PDF",
+      "rights": "public record (free image)",
+      "notes": "Missouri State Archives. Cert. no. 29309, St. Louis City; d. 15 Jul 1965, age 83 (b. ~1882); spouse Helen Derhake; PARENTS named as Herman Derhake & Elizabeth Hollander."
     }
   ],
   "persons": [
@@ -1020,7 +1047,8 @@
         }
       ],
       "sourceRefs": [
-        "SRC-mo-deathcerts"
+        "SRC-mo-deathcerts",
+        "SRC-mo-dc-john-derhake-sr"
       ]
     },
     {
@@ -1063,7 +1091,8 @@
       "sourceRefs": [
         "SRC-myheritage-kloppenburg",
         "SRC-mo-deathcerts",
-        "SRC-sacred-heart-cem"
+        "SRC-sacred-heart-cem",
+        "SRC-mo-dc-henry-kloppenburg"
       ]
     },
     {
@@ -1087,7 +1116,8 @@
       "sourceRefs": [
         "SRC-knobbe-fg",
         "SRC-myheritage-kloppenburg",
-        "SRC-mo-deathcerts"
+        "SRC-mo-deathcerts",
+        "SRC-mo-dc-helen-kloppenburg"
       ]
     },
     {
@@ -1123,6 +1153,33 @@
         "SRC-fs-caccamo-civil"
       ],
       "notes": "Mother of Pietro Pagoria, per the-pagorias.com. Maiden name Guzzo. Dates unknown; confirm via Caccamo stato civile."
+    },
+    {
+      "id": "william-korting",
+      "name": "William Korting",
+      "sex": "M",
+      "sourceRefs": [
+        "SRC-mo-dc-helen-kloppenburg"
+      ],
+      "notes": "Father of Helen Mary (Korting) Kloppenburg, per her 1961 Missouri death certificate (cert. #18688). Dates unknown."
+    },
+    {
+      "id": "herman-derhake",
+      "name": "Herman Derhake",
+      "sex": "M",
+      "sourceRefs": [
+        "SRC-mo-dc-john-derhake-sr"
+      ],
+      "notes": "Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown."
+    },
+    {
+      "id": "elizabeth-hollander-derhake",
+      "name": "Elizabeth (Hollander) Derhake",
+      "sex": "F",
+      "sourceRefs": [
+        "SRC-mo-dc-john-derhake-sr"
+      ],
+      "notes": "Mother of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Maiden name Hollander. Dates unknown."
     }
   ],
   "relationships": [
@@ -1995,6 +2052,38 @@
       "type": "spouse",
       "a": "giovanni-pagoria",
       "b": "giovanna-guzzo"
+    },
+    {
+      "type": "parent-child",
+      "parent": "william-korting",
+      "child": "helen-korting-kloppenburg",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-mo-dc-helen-kloppenburg"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "herman-derhake",
+      "child": "john-henry-derhake-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-mo-dc-john-derhake-sr"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "elizabeth-hollander-derhake",
+      "child": "john-henry-derhake-sr",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-mo-dc-john-derhake-sr"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "herman-derhake",
+      "b": "elizabeth-hollander-derhake"
     }
   ]
 }
