@@ -1926,7 +1926,8 @@
       "living": false,
       "sourceRefs": [
         "SRC-fg-mobley",
-        "SRC-fairfield-mobley"
+        "SRC-fairfield-mobley",
+        "SRC-frederick-md-wills"
       ],
       "notes": "Find A Grave #221016691. Added from FG family links (likely)."
     },
@@ -3773,6 +3774,33 @@
       "sourceRefs": [
         "SRC-george-leier-obit"
       ]
+    },
+    {
+      "id": "john-mobley-d1795",
+      "name": "John Mobley",
+      "sex": "M",
+      "birth": {
+        "date": "abt 1729",
+        "place": "Maryland"
+      },
+      "death": {
+        "date": "1795",
+        "place": "Frederick County, Maryland"
+      },
+      "sourceRefs": [
+        "SRC-fairfield-mobley",
+        "SRC-frederick-md-wills"
+      ],
+      "notes": "Will dated 18 Aug 1790, probated 6 Jun 1795, Frederick Co. MD (Will Book GM-3), naming sons Lewis, James, Edward, Mordecai (Lewis & James executors). Of Linganore; son of Thomas Mobberley Sr. (will prob. 10 Aug 1769, Anne Arundel Co.); m. Chloe Crouch. Per Fairfield OGS 'Mobley Family Line' (published; original will not yet retrieved). The elder John Moberly made a Maryland will 30 Dec 1683."
+    },
+    {
+      "id": "chloe-crouch-mobley",
+      "name": "Chloe (Crouch) Mobley",
+      "sex": "F",
+      "sourceRefs": [
+        "SRC-fairfield-mobley"
+      ],
+      "notes": "Wife of John Mobley (d.1795); daughter of James Crouch of Linganore (gift of 122 acres, 20 Oct 1752). Per Fairfield OGS 'Mobley Family Line'."
     }
   ],
   "relationships": [
@@ -7316,6 +7344,29 @@
       "sourceRefs": [
         "SRC-george-leier-obit"
       ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "john-mobley-d1795",
+      "child": "mordecai-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fairfield-mobley"
+      ]
+    },
+    {
+      "type": "parent-child",
+      "parent": "chloe-crouch-mobley",
+      "child": "mordecai-mobley",
+      "evidence": "likely",
+      "sourceRefs": [
+        "SRC-fairfield-mobley"
+      ]
+    },
+    {
+      "type": "spouse",
+      "a": "john-mobley-d1795",
+      "b": "chloe-crouch-mobley"
     }
   ],
   "sources": [
@@ -7492,6 +7543,15 @@
       "url": "https://www.legacy.com/us/obituaries/indystar/name/martha-mobley-obituary?id=22399313",
       "localFile": "sources/mobley-maternal/martha-mobley-obituary-2011.txt",
       "rights": "public obituary"
+    },
+    {
+      "id": "SRC-frederick-md-wills",
+      "type": "will index",
+      "class": "derivative",
+      "title": "Frederick County, Maryland — Wills & Court Records finding aid (Frederick MDGenWeb); Will Book GM-3 (1794-1803)",
+      "url": "https://usgenwebsites.org/MDFrederick/county/frederick/wills/index.htm",
+      "rights": "public web",
+      "notes": "Identifies Frederick Co. Will Book GM-3 (1794-1803) as the volume holding John Mobley's will (dated 18 Aug 1790, probated 6 Jun 1795). Name-searchable indexes: FamilySearch Will Index 1747-1930; Maryland State Archives Will Index 1748-1946 (msa.maryland.gov). Original image not yet pulled."
     }
   ]
 }

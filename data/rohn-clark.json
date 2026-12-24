@@ -245,6 +245,51 @@
       "url": "https://www.findagrave.com/memorial/47786071",
       "rights": "public web",
       "notes": "Verified via logged-in browser from the Korting/Roettger/Kloppenburg family cluster (hub memorials #47786073 & #47786101). Family-linked with dates."
+    },
+    {
+      "id": "SRC-fg-charles-clark",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "Charles Clark (1917-1996) — Find A Grave #35632169 (Sacred Heart Cemetery, Florissant MO)",
+      "url": "https://www.findagrave.com/memorial/35632169/charles-clark",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser: b.20 Feb 1917, d.7 Nov 1996, Sacred Heart Cemetery. No relatives family-linked on the memorial."
+    },
+    {
+      "id": "SRC-fg-lillian-guinnane",
+      "type": "gravestone index",
+      "class": "derivative",
+      "title": "M. Lillian (Guinnane) Clark (1911-1994) — Find A Grave #35632124 (Sacred Heart Cemetery, Florissant MO)",
+      "url": "https://www.findagrave.com/memorial/35632124",
+      "rights": "public web",
+      "notes": "Verified via logged-in browser: b.1 Jan 1911, d.30 Nov 1994, Sacred Heart Cemetery."
+    },
+    {
+      "id": "SRC-nli-carrigaholt",
+      "type": "Catholic parish register (scans)",
+      "class": "primary",
+      "title": "NLI Catholic Parish Registers — Carrigaholt (Kilballyowen/Moyarta), Co. Clare, microfilm 02485 (free scans)",
+      "url": "https://registers.nli.ie/registers/vtls000634671",
+      "rights": "public (free scans)",
+      "notes": "RC baptisms from 8 Feb 1853 & marriages from 12 Jan 1852 (02485/01, vtls000634671); continuation baptisms/marriages 1878-1881 (02485/02, vtls000634672). The parish for the Ginnane/Guinnane surname of Rahona East townland. The register to search for Patrick 'Patsy' Guinnane + Sarah Dwyer. Priest's hand, Latin formulae."
+    },
+    {
+      "id": "SRC-clare-ginnane",
+      "type": "published transcription",
+      "class": "derivative",
+      "title": "Clare County Library — Carrigaholt marriage register transcription & Griffith's Valuation surname index (Ginnane, Rahona East)",
+      "url": "https://www.clarelibrary.ie/eolas/coclare/genealogy/don_tran/bmd/marriage_records_carrigaholt_notes.htm",
+      "rights": "public web",
+      "notes": "Places the Ginnane/Guinnane surname in Rahona East, Carrigaholt/Moyarta parish, Co. Clare; free transcription of the 1852-1878 marriage register (donated by Murray Ginnane). Site mid-migration to clarelibraries.ie."
+    },
+    {
+      "id": "SRC-fs-liberec-rohn",
+      "type": "church register (microfilm catalog)",
+      "class": "derivative",
+      "title": "FamilySearch Catalog — Liberec XIV-Ruprechtice (Reichenberg) RC church records 1784-1924; originals at SOA Litoměřice",
+      "url": "https://www.familysearch.org/en/search/catalog/1989014",
+      "rights": "catalog (scans sign-in gated)",
+      "notes": "RC baptisms/marriages/burials for a parish of the Reichenberg/Liberec district (North Bohemia) covering Gustav Rohn's ~1853 birth era. Originals held by SOA Litoměřice (NOT Porta fontium, which is West Bohemia only). The register to search for Gustav Rohn's baptism. German Kurrent script."
     }
   ],
   "persons": [
@@ -517,7 +562,8 @@
         }
       ],
       "sourceRefs": [
-        "SRC-sacred-heart-cem"
+        "SRC-sacred-heart-cem",
+        "SRC-fg-charles-clark"
       ]
     },
     {
@@ -541,7 +587,9 @@
         }
       ],
       "sourceRefs": [
-        "SRC-sacred-heart-cem"
+        "SRC-sacred-heart-cem",
+        "SRC-fg-lillian-guinnane",
+        "SRC-nli-carrigaholt"
       ]
     },
     {
@@ -771,7 +819,10 @@
         "date": "1937-01-02",
         "place": "Chicago, Cook Co., IL"
       },
-      "notes": "David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.)"
+      "notes": "David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.) Reichenberg/Liberec is North Bohemia; original RC registers held by SOA Litoměřice (matriky.soalitomerice.cz), NOT Porta fontium.",
+      "sourceRefs": [
+        "SRC-fs-liberec-rohn"
+      ]
     },
     {
       "id": "mary-zell",
@@ -1009,7 +1060,11 @@
         "place": "County Clare, Ireland (per family trees)"
       },
       "death": {},
-      "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record)."
+      "notes": "Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record). Surname Ginnane/Guinnane documented in Rahona East townland, Carrigaholt/Moyarta parish, Co. Clare — the parish register (NLI 02485) is the lead to search.",
+      "sourceRefs": [
+        "SRC-nli-carrigaholt",
+        "SRC-clare-ginnane"
+      ]
     },
     {
       "id": "sarah-dwyer-guinnane",
@@ -1018,7 +1073,10 @@
       "living": false,
       "birth": {},
       "death": {},
-      "notes": "Mother of M. Lillian (Guinnane) Clark. Source: MyHeritage/Ancestry user trees (not a primary vital record). Dwyer is also an Irish (Co. Clare area) surname."
+      "notes": "Mother of M. Lillian (Guinnane) Clark. Source: MyHeritage/Ancestry user trees (not a primary vital record). Dwyer is also an Irish (Co. Clare area) surname.",
+      "sourceRefs": [
+        "SRC-nli-carrigaholt"
+      ]
     },
     {
       "id": "john-h-derhake",
