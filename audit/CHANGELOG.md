@@ -1,4 +1,47 @@
+## 2026-12-25 — Miller/Wagner line: originals pulled, Elvina resolved
+
+Identified the "Elovina" of the 1880 census as Elvina Wagner, the woman recorded as
+Ellen from 1900 on: she is "Elvina" in her father Daniel Wagner's household in both
+the 1860 and 1870 censuses at Upper Milford, with the mother and brother her 1919
+obituary names. No third wife; Charles Miller married twice, Eliza Wieder (Oct 1859,
+to her death 3 Oct 1873) and Elvina/Ellen Wagner (about 1873-74).
+
+Archived 14 original scans from FamilySearch at full resolution — the 1860 and 1870
+Wagner sheets, the 1870, 1880 and 1900 Miller sheets, the 1950 Kuhns sheet, and seven
+marriage registers (1859, 1895, 1898, 1902, 1909, 1914, 1915) — plus 11 gravestone
+photographs from Find a Grave. All wired to their sources and shown on their people.
+
+Added seven documented spouses (Wickert, Hunsberger, Snyder, Race, Schneck,
+Knappenberger, Lorish), Ellen's brothers William G. and Thomas G. Wagner, and three
+children of Eliza from the 1870 household. Charles's death fixed at 25 April 1900.
+
+Tree: 369 people, 614 relationships, 263 sources, 42 with a local file. 33 tests pass.
+
 # Source-audit changelog
+
+## 2026-12-24 (later) — Jean Fay Miller's line, and the Miller loop
+- **Sam's paternal grandparents are second cousins.** Robert Frank Kuhns and Jean Fay Miller are both
+  great-grandchildren of Charles G. Miller (1832-1900) and Ellen Susanna (Wagner) Miller (1853-1919):
+  Robert through their daughter Helen May (Miller) Walter, Jean through their son Elmer J. Miller.
+  Proven by the 1909 and 1898 Lehigh Co. marriage records naming the same parents, and by the Fairview
+  Cemetery memorials (#150859195, #131891452) listing Helen and Elmer as siblings.
+- Jean's parents identified: Russell Charles Miller (b.1901) x Caroline E. (Kiess) Miller (b.5 Sep 1898),
+  m. 26 Jun 1920 Lehigh Co.; Jean is the youngest of nine, aged 1 in the 1940 census at Emmaus.
+- Added her eight siblings, her Schrader grandmother and the Kiess grandparents with their eight other
+  children; dated Elmer and Helen from their stones. tree.json 334 -> 357 persons, 243 sources.
+- Name spelled Kiess in every record, not Keiss. Russell's and Caroline's deaths still unfound.
+
+## 2026-12-24 — Jean Fay Miller round (FamilySearch, logged-in browser)
+- **Proven:** Robert F. Kuhns is the son of Peter Frank Kuhns and Grace Walter — 1950 census, Milford
+  Twp., Lehigh Co., PA (ark 1:1:6X1Q-6QKT). Was likely/oral. Added his siblings Carlton W. (b. abt 1932),
+  Thomas (b. abt 1934) and Joan M. (b. abt 1947).
+- **Proven:** Robert F. Kuhns + Jean F. Miller as parents of Timothy (N.C. marriage 1993, ark 1:1:QP92-211Z)
+  and of Douglas (N.C. marriage 1990, ark 1:1:QP9V-36KK). Both were likely/oral.
+- **New in-laws recorded:** Allison's maiden name Yeargan, parents Thomas R. Yeargan and Frances D. Poole;
+  Karen Leier's parents named as George Leier and Dorothy Grill in the register.
+- **Conflict flagged:** Robert b. 1935 (family) vs age 14 in May 1950; Jean b. 26 vs 27 Jul 1938;
+  Douglas's marriage 24 Mar 1990 (register) vs 16 Jun 1990 (Facebook).
+- **Not found:** Jean's parents. Full negative log in `research/findings-jean-miller.md`.
 
 ## 2026-12-24 — Kuntz line settled
 - **Proven:** John Philip Kuntz → Jonathan (1832 estate file); Theobald → John Philip (1766 baptism); Catharina Steininger → her parents George and Anna Barbara (1799 heirs' agreement).

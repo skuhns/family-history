@@ -3,7 +3,7 @@
 Read this first each session. Newest entry on top.
 
 ## Current state
-- **TWO families, two data files**, both published **private** at github.com/skuhns/family-history
+- **TWO families, two data files**, both published **publicly** at github.com/skuhns/family-history
   (main only — muse branch absorbed + deleted 2026-12-23):
   - `data/tree.json` = **Sam's family** (Kuhns paternal + Mobley maternal) + his living immediate
     family.
@@ -34,6 +34,7 @@ Read this first each session. Newest entry on top.
   `living`, rated likely/oral, Facebook = lead not proof. 5 family photos pulled with provenance
   (`sources/kuhns-paternal/facebook/sources.md`). See `research/facebook-relationships-and-photos.md`.
 - **Atlas** (`atlas/index.html`): Map, Lifelines, Graves, Tree. Living people show a name and family links only.
+- **Loop:** Robert Kuhns and Jean Miller are second cousins (Charles G. Miller + Ellen Wagner); Sam descends from that couple on both his father's sides.
 - **Lines back** (deepest person; the weakest link on the way there):
   - Lichtenwalner → Jacob Liechtenwaller, dead by 1733, Colmberg near Ansbach. Proven from Peter Frank Kuhns up; the three links below Peter are likely, no record on file.
   - Kuhns → Theobald Kuntz, in Macungie by 1762. Proven. Ship not settled.
@@ -55,6 +56,25 @@ Read this first each session. Newest entry on top.
   people stay private, never friend/message/post.
 
 ## Log
+- **2026-12-25** — Resolved the 1880 "Elovina" as Elvina Wagner = Ellen (1860/1870 censuses in her father's house). Pulled 14 original FamilySearch scans and 11 Find a Grave photographs into `sources/kuhns-paternal/`, attached to sources and people. Added 7 spouses, 2 Wagner brothers. Still open: the Charles–Elvina marriage, about 1873-74, church register only.
+### 2026-12-24 (later) — the two sides of Sam's father's family are one family
+- Robert and Jean are second cousins, both descended from Charles G. Miller and Ellen Susanna Wagner
+  of Upper Milford. The tree now has its first proven loop; Sam descends from that couple twice.
+- Jean's line built three generations down from Elmer J. Miller, who was already on the board as
+  Helen May (Miller) Walter's brother. See `research/findings-jean-miller.md`.
+- Still open: Russell's and Caroline's death dates, and whether Rick Miller is Richard T. Miller's son.
+
+### 2026-12-24 — Jean Fay Miller: parents not found, Kuhns spine documented
+- Jean's own parents remain unidentified; every free index searched is logged in
+  `research/findings-jean-miller.md`, with the three ways to settle it (ask the family, the Lehigh Co.
+  marriage licence docket, Ancestry's SSACI).
+- Documented instead: Robert F. Kuhns in his father's 1950 census household (+3 siblings), and both
+  sons' N.C. marriage registers naming Robert and Jean as parents. Six parent-child links upgraded to
+  proven. tree.json 331 -> 334 persons.
+- Repo is PUBLIC and holds living people's details (94 flagged living, Facebook links, some birth
+  dates). Raised with Sam; on 25 Dec 2026 he confirmed public is intended, and this and the earlier
+  pending rounds were committed.
+
 ### 2026-12-23 — Madeline's family + combined board + Facebook living-family intake
 - Built `data/rohn-clark.json` for fiancée Madeline Rohn; cracked all four grandparent lines from
   obituaries + Find A Grave via 4 parallel subagent sweeps (87 persons). 5 obituaries + 14 photos.

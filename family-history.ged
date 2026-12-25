@@ -5,7 +5,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 24 DEC 2026
+1 DATE 25 DEC 2026
 0 @I1@ INDI
 1 NAME Samuel /Kuhns/
 1 SEX M
@@ -27,16 +27,21 @@
 1 NAME Robert Frank /Kuhns/
 1 SEX M
 1 BIRT
-2 DATE 1935
+2 DATE abt 1936
 2 PLAC Pennsylvania
-1 NOTE Sam's paternal grandfather.
+1 NOTE Sam's paternal grandfather. Aged 14 in the 1950 census, Milford Twp., Lehigh Co., PA, in the household of Peter F. Kuhns (repairman, typewriter corp.) and Grace S.; brothers Carlton W. and Thomas, sister Joan M. Living in Rocky Mount, N.C. by the 1970s. Birth year: 1935 (family) vs 1936 from the census age — unresolved. Second cousin of his wife Jean: both are great-grandchildren of Charles G. Miller (1832-1900) and Ellen Susanna (Wagner) Miller (1853-1919), he through their daughter Helen May, she through their son Elmer J.
 1 FAMC @F3@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 1 FAMS @F2@
 0 @I4@ INDI
 1 NAME Jean Fay /Miller/
 1 SEX F
-1 NOTE Sam's paternal grandmother (maiden: Miller).
+1 BIRT
+2 DATE 26 JUL 1938
+2 PLAC Emmaus, Lehigh County, Pennsylvania, USA
+1 NOTE Sam's paternal grandmother. Youngest of the nine children of Russell Charles Miller and Caroline E. (Kiess) Miller of Emmaus; aged 1 in the 1940 census there, and named as surviving sister 'Jean Kuhns' in her brother Roy's 2022 obituary. Through her grandfather Elmer J. Miller she is a great-granddaughter of Charles G. Miller and Ellen Susanna (Wagner) Miller — as is her husband Robert, through Elmer's sister Helen May (Miller) Walter. They are second cousins. Born July 1938 (26 Jul per an aggregator, 27 Jul in public-record databases — unresolved). Living: details kept out of published views.
+1 FAMC @F97@
+2 NOTE evidence: proven
 1 FAMS @F2@
 0 @I5@ INDI
 1 NAME Peter Frank /Kuhns/
@@ -128,14 +133,14 @@
 1 NAME Helen May Walter /Miller/
 1 SEX F
 1 BIRT
-2 DATE 1888
+2 DATE 25 NOV 1888
 2 PLAC Lehigh County, Pennsylvania, USA
 1 DEAT
-2 DATE 1918
+2 DATE 24 OCT 1918
 2 PLAC Emmaus, Lehigh County, Pennsylvania, USA
-1 NOTE Grace's mother; maiden Miller. Died 1918 when Grace was 3.
+1 NOTE Grace's mother. Married Thomas S. Walter 20 March 1909 at Macungie, aged 20. Died 24 Oct 1918, in the influenza pandemic, when Grace was 3. Bur. Fairview Cemetery, Macungie, Find A Grave #150859195. Her brother Elmer J. Miller is the grandfather of Jean Fay Miller, Grace's grandson's wife.
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 1 FAMS @F6@
 0 @I13@ INDI
 1 NAME Elias /Kuhns/
@@ -388,7 +393,7 @@
 1 NOTE  Aggregator lead: Benjamin G. Mobley, b. 1960, Indianapolis/Bargersville, IN, associated with Tamara Lynn Mobley.
 1 FAMC @F10@
 2 NOTE evidence: likely
-1 FAMS @F144@
+1 FAMS @F148@
 0 @I36@ INDI
 1 NAME Joey /Prosser/
 1 SEX M
@@ -1153,8 +1158,9 @@
 1 BIRT
 2 DATE 1832
 1 DEAT
-2 DATE 1900
-1 NOTE Find A Grave #151050487. Added from FG family links (likely).
+2 DATE 25 APR 1900
+2 PLAC Lehigh County, Pennsylvania, USA
+1 NOTE Find A Grave #151050487. Added from FG family links (likely). Farmer at Upper Milford Township; aged 48 in the 1880 census, dead by the 1900 census, when Ellen is a widow. Find a Grave calls him Charles G.; the FamilySearch tree attaches the 1880 census to a Charles C. Miller, 1832-1900 — the middle initial is unsettled. The 1880 household holds more children of his first marriage (Mary, Frank, Annie) than Find a Grave lists, so that half-sibling set is incomplete. Five of his children's marriage registers name him and Ellen as their parents: Elmer 1898, Ellsworth 1902, Helen 1909, Harry, and Howard 1914. Two of those (Ellsworth's, and the FamilySearch tree's reading of the 1880 census) give the initial C, against Find a Grave's G. Two wives, not three: Eliza, with him and seven children in the 1870 census, and Ellen Susanna Wagner from about 1873. His children's own marriage registers split cleanly at Eliza's death: those born to 1872 name Wieder as mother, those born from 1874 name Ellen. Died 25 April 1900, five weeks before the 1900 census recorded Ellen as a widow; buried Fairview Cemetery, Macungie (Find a Grave #151050487).
 1 FAMC @F36@
 2 NOTE evidence: weak
 1 FAMS @F27@
@@ -1163,10 +1169,12 @@
 1 NAME Ellen Susanna Miller /Wagner/
 1 SEX F
 1 BIRT
-2 DATE 1853
+2 DATE 19 NOV 1853
+2 PLAC Sigmund, Upper Milford Township, Lehigh County, Pennsylvania, USA
 1 DEAT
-2 DATE 1919
-1 NOTE Find A Grave #130266319. Added from FG family links (likely).
+2 DATE 17 JUL 1919
+2 PLAC Allentown, Lehigh County, Pennsylvania, USA
+1 NOTE Born Elvina Wagner, daughter of Daniel Wagner and Judith Garman, near Sigmund in Upper Milford Township. She is 'Elvina' in her father's household in both the 1860 census (aged 6) and the 1870 census (aged 16), 'Elovina' as Charles Miller's wife in 1880 (aged 27), and 'Ellen' from 1900 onward, on her gravestone and in her children's marriage registers. Elvina was her name; Ellen is the English form she used later. Married Charles Miller about 1873-74, after the death of his first wife Eliza on 3 Oct 1873; no marriage record has been found, and Pennsylvania county licences only begin in 1885. In the 1900 census she is a widow at Upper Milford, household 195, aged 46, reporting twelve children born and twelve living - a count that can only be reached by including the five born 1874-79 who sit beside her in the 1880 household. Died 17 July 1919 at the Allentown Hospital; buried Fairview Cemetery, Macungie.
 1 FAMC @F37@
 2 NOTE evidence: proven
 1 FAMS @F27@
@@ -1520,77 +1528,87 @@
 2 DATE abt 1874
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: likely, proven
+1 FAMS @F149@
 0 @I170@ INDI
 1 NAME Agnes S. Miller /Hunsberger/
 1 BIRT
 2 DATE abt 1876
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F150@
 0 @I171@ INDI
 1 NAME Elmer J. /Miller/
 1 BIRT
-2 DATE abt 1877
-1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
+2 DATE 8 MAR 1877
+2 PLAC Upper Milford Township, Lehigh County, Pennsylvania, USA
+1 DEAT
+2 DATE 23 FEB 1925
+2 PLAC Upper Milford Township, Lehigh County, Pennsylvania, USA
+1 NOTE Brother of Helen May (Miller) Walter and grandfather of Jean Fay Miller — the person where Sam's paternal grandfather's line and his paternal grandmother's line meet. Married Sallie Schrader 18 June 1898. Bur. Fairview Cemetery, Macungie. Find A Grave #131891452, whose text cites his Pennsylvania death certificate. In the 1900 census he heads household 190 in Upper Milford, aged 23, married two years, with Sarah J., 26 — five dwellings and sixteen lines from his widowed mother Ellen at household 195, on the same enumerator's sheet.
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F95@
 0 @I172@ INDI
 1 NAME Elanora Katie Miller /Bixler/
 1 BIRT
 2 DATE abt 1878
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: likely, proven
 0 @I173@ INDI
 1 NAME Meda M. Miller /Snyder/
 1 BIRT
 2 DATE abt 1879
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F151@
 0 @I174@ INDI
 1 NAME Ellsworth C. /Miller/
 1 BIRT
 2 DATE abt 1880
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 0 @I175@ INDI
 1 NAME Lulu S. Miller /Knappenberger/
 1 BIRT
 2 DATE abt 1882
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F154@
 0 @I176@ INDI
 1 NAME Harvey M. /Miller/
 1 BIRT
 2 DATE abt 1883
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: likely, proven
 0 @I177@ INDI
 1 NAME Noble F. /Miller/
 1 BIRT
 2 DATE abt 1892
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: likely, proven
 0 @I178@ INDI
 1 NAME Harry L. /Miller/
 1 BIRT
 2 DATE abt 1894
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 0 @I179@ INDI
 1 NAME Howard Daniel /Miller/
 1 BIRT
 2 DATE abt 1894
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F27@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F152@
 0 @I180@ INDI
 1 NAME Augustus Oliver /Miller/
 1 BIRT
@@ -1605,6 +1623,7 @@
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F28@
 2 NOTE evidence: likely
+1 FAMS @F155@
 0 @I182@ INDI
 1 NAME Victor W. /Miller/
 1 BIRT
@@ -1625,7 +1644,8 @@
 2 DATE abt 1870
 1 NOTE Sibling of helen-miller-walter (Find A Grave family list).
 1 FAMC @F28@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
+1 FAMS @F153@
 0 @I185@ INDI
 1 NAME George S. /Miller/
 1 BIRT
@@ -1826,7 +1846,7 @@
 1 NOTE Sam's sister. Listed as Sister on Sam's Facebook profile and Daughter on Kevin Kuhns's; her profile lists Kevin as father, Sam and Philip as brothers, Meg Freistedt as cousin. Birthday April 5 (year not shown). Indianapolis per Facebook. Mother not yet confirmed in records — do not assume Ramona without Sam/record confirmation. Spouse (Matchett) not yet identified. Mother Ramona (Mobley) Kuhns confirmed by Sam 2026-12-23.
 1 FAMC @F1@
 2 NOTE evidence: likely
-1 FAMS @F141@
+1 FAMS @F145@
 0 @I204@ INDI
 1 NAME Philip /Kuhns/
 1 SEX M
@@ -1835,19 +1855,19 @@
 1 NOTE Sam's brother. Listed as Son on Kevin Kuhns's Facebook profile and Brother on Elizabeth Matchett's. Indianapolis per Facebook. Mother not yet confirmed in records — do not assume Ramona without Sam/record confirmation. Mother Ramona (Mobley) Kuhns confirmed by Sam 2026-12-23.
 1 FAMC @F1@
 2 NOTE evidence: likely
-1 FAMS @F140@
+1 FAMS @F144@
 0 @I205@ INDI
 1 NAME Carol /Kuhns/
 1 SEX F
 1 NOTE Sam's sister-in-law; wife of Philip Kuhns per his Facebook profile (married 2021-10-12). Maiden name not yet known.
-1 FAMS @F140@
+1 FAMS @F144@
 0 @I206@ INDI
 1 NAME Meg Freistedt /Mobley/
 1 SEX F
 1 NOTE Sam's cousin; maiden name Mobley (Sam confirmed 2026-12-23). Listed as cousin on Elizabeth Matchett's Facebook family list. Degree and parents unconfirmed — no parent link added yet. Oklahoma City, from Tulsa, OK; University of Tulsa. Married to Zachary Freistedt since June 2019. Aunts listed: Anna Chambers and Mary Mobley Chambers. Parents not listed. Parents David and Jan Mobley (Sam confirmed 2026-12-23); first cousin of Sam via Ramona/David sibling link.
 1 FAMC @F41@
 2 NOTE evidence: likely
-1 FAMS @F143@
+1 FAMS @F147@
 0 @I207@ INDI
 1 NAME David /Kuhns/
 1 SEX M
@@ -1861,20 +1881,20 @@
 1 NAME Brian /Matchett/
 1 SEX M
 1 NOTE Sam's brother-in-law; husband of Elizabeth (Sam confirmed 2026-12-23). No Facebook profile found; may not be on Facebook. Elizabeth's Matchett friends Mary Ann, Jay, Sue, Nancy are likely in-laws (inference).
-1 FAMS @F141@
+1 FAMS @F145@
 0 @I209@ INDI
 1 NAME Timothy Edwin /Kuhns/
 1 SEX M
-1 NOTE Sam's paternal uncle (Kevin's brother, per family tree); father of Jeffrey and James Kuhns (Sam confirmed 2026-12-23). Candidate Facebook profile tim.kuhns.736694 (Lizton, IN, married to Cindy Berger since 1984, children Justin and Barbara) is UNCONFIRMED as this Tim — may be remarried or a different Tim. Do not merge yet.
+1 NOTE Sam's paternal uncle (Kevin's brother, per family tree); father of Jeffrey and James Kuhns (Sam confirmed 2026-12-23). Candidate Facebook profile tim.kuhns.736694 (Lizton, IN, married to Cindy Berger since 1984, children Justin and Barbara) is UNCONFIRMED as this Tim — may be remarried or a different Tim. Do not merge yet. Married Karen Ann Leier 6 Nov 1993 at Raleigh, Wake Co., N.C. (he 32, she 30); the register names his parents Robert F Kuhns and Jean F Miller, and hers George Leier and Dorothy Grill.
 1 FAMC @F2@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 1 FAMS @F38@
 0 @I210@ INDI
 1 NAME Douglas Allen /Kuhns/
 1 SEX M
-1 NOTE Sam's paternal uncle (Kevin's brother, per family tree). Facebook identity as Douglas Kuhns is likely but not yet confirmed by listed family. Garner, NC, from Rocky Mount, NC. Husband of Allison, father of Max and Nick (listed).
+1 NOTE Sam's paternal uncle (Kevin's brother, per family tree). Facebook identity as Douglas Kuhns is likely but not yet confirmed by listed family. Garner, NC, from Rocky Mount, NC. Husband of Allison, father of Max and Nick (listed). Recorded as Douglas Alan Kuhns, aged 27, married Allison Yeargan, 24, on 24 Mar 1990 at Garner, Wake Co., N.C.; the register names his parents Robert F Kuhns and Jean F Miller, and hers Thomas R Yeargan and Frances D Poole.
 1 FAMC @F2@
-2 NOTE evidence: likely
+2 NOTE evidence: proven
 1 FAMS @F39@
 0 @I211@ INDI
 1 NAME Jeffrey /Kuhns/
@@ -1895,7 +1915,7 @@
 1 SEX F
 1 BIRT
 2 DATE 13 MAY 1965
-1 NOTE Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Garner, NC. Wife of Douglas Kuhns (m. 1990-06-16, listed), mother of Max and Nick (listed). Sam's aunt by marriage.
+1 NOTE Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. Garner, NC. Wife of Douglas Kuhns (m. 1990-06-16, listed), mother of Max and Nick (listed). Sam's aunt by marriage. Maiden name Yeargan; daughter of Thomas R Yeargan and Frances D Poole per the 1990 marriage register. Married Douglas 24 Mar 1990 (register) — the 1990-06-16 date from Facebook disagrees.
 1 FAMS @F39@
 0 @I214@ INDI
 1 NAME Max /Kuhns/
@@ -1911,7 +1931,7 @@
 1 NOTE Kuhns relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. A second Nick Kuhns account exists among Kevin's friends. Raleigh/Garner, NC. Son of Douglas and Allison, brother of Max (listed). Also facebook.com/nick.kuhns.1 (Nick Ballislife Kuhns). Married to Leila.
 1 FAMC @F39@
 2 NOTE evidence: likely
-1 FAMS @F142@
+1 FAMS @F146@
 0 @I216@ INDI
 1 NAME Karen Ann Kuhns /Leier/
 1 SEX F
@@ -1923,7 +1943,7 @@
 1 NAME Tamara Lynn Mobley /Pitman/
 1 SEX F
 1 NOTE Mobley relative (Sam confirmed family 2026-12-23); exact placement unconfirmed. University of Indianapolis class of 1989. Placement unknown; possibly Ramona's sister or sister-in-law (inference). Aggregator leads: Tamara Lynn Pitman Mobley, b. June 1960, Indianapolis/Bargersville, IN, associated with Benjamin G. Mobley at same addresses — likely wife of Ben Mobley (Sam's aunt by marriage), weak evidence, verify.
-1 FAMS @F144@
+1 FAMS @F148@
 0 @I218@ INDI
 1 NAME Jan /Mobley/
 1 SEX F
@@ -1934,7 +1954,7 @@
 0 @I219@ INDI
 1 NAME Richard /Miller/
 1 SEX M
-1 NOTE Miller relative (Sam confirmed family 2026-12-23); relationship to Jean Fay Miller Kuhns unconfirmed. Lincoln, NE; Emmaus HS 1965 (Emmaus, PA). Father of Eleanor (listed). Inference: brother of Jean Fay Miller Kuhns (Sam's great-uncle) — unconfirmed.
+1 NOTE Miller relative (Sam confirmed family 2026-12-23); relationship to Jean Fay Miller Kuhns unconfirmed. Lincoln, NE; Emmaus HS 1965 (Emmaus, PA). Father of Eleanor (listed). Inference: brother of Jean Fay Miller Kuhns (Sam's great-uncle) — unconfirmed. Jean's eldest brother was Richard T. Miller (b. abt 1922, dead before 2022); 'Rick' of Emmaus High School 1965 is too young to be him and is more likely his son. Not linked until a record says so.
 1 FAMS @F40@
 0 @I220@ INDI
 1 NAME Eleanor /Miller/
@@ -1946,12 +1966,12 @@
 1 NAME Leila /Kuhns/
 1 SEX F
 1 NOTE Wife of Nick Kuhns (Facebook). Maiden name unknown; a joint 'Nick and Leila G Kuhns' account exists.
-1 FAMS @F142@
+1 FAMS @F146@
 0 @I222@ INDI
 1 NAME Zachary /Freistedt/
 1 SEX M
 1 NOTE Husband of Meg (Mobley) Freistedt since June 2019 (Facebook).
-1 FAMS @F143@
+1 FAMS @F147@
 0 @I223@ INDI
 1 NAME Mike /Kuhns/
 1 SEX M
@@ -2023,10 +2043,11 @@
 1 NAME Eliza Miller /Wieder/
 1 SEX F
 1 BIRT
-2 DATE 1837
+2 DATE 18 NOV 1837
 1 DEAT
-2 DATE 1873
-1 NOTE First wife of Charles G. Miller. Find A Grave #80252946. The six Miller children born 1860–1872 are listed under Charles but not under Ellen Wagner (b. 1853), whose own children begin in 1874.
+2 DATE 3 OCT 1873
+2 PLAC Lehigh County, Pennsylvania, USA
+1 NOTE Charles Miller's first wife, married October 1859 at Allentown. Aged 30 in the 1870 census at Upper Milford with seven children. Died 3 Oct 1873, bur. Old Zionsville United Church of Christ Cemetery; Find A Grave #80252946. Her daughter Hannah's 1915 marriage register names the mother 'Elizabeth Wieder'. The first marriage ended by death, not divorce, and Charles's next child was born in 1874.
 1 FAMS @F28@
 0 @I236@ INDI
 1 NAME Johannes /Lichtenwallner/
@@ -2861,90 +2882,397 @@
 1 FAMC @F9@
 2 NOTE evidence: proven
 0 @I332@ INDI
+1 NAME Carlton W. /Kuhns/
+1 SEX M
+1 BIRT
+2 DATE abt 1932
+2 PLAC Pennsylvania
+1 NOTE Son of Peter Frank Kuhns and Grace Walter; aged 18 in the 1950 census. Sam's great-uncle.
+1 FAMC @F3@
+2 NOTE evidence: proven
+0 @I333@ INDI
+1 NAME Thomas /Kuhns/
+1 SEX M
+1 BIRT
+2 DATE abt 1934
+2 PLAC Pennsylvania
+1 NOTE Son of Peter Frank Kuhns and Grace Walter; aged 16 in the 1950 census. Sam's great-uncle.
+1 FAMC @F3@
+2 NOTE evidence: proven
+0 @I334@ INDI
+1 NAME Joan M. /Kuhns/
+1 SEX F
+1 BIRT
+2 DATE abt 1947
+2 PLAC Pennsylvania
+1 NOTE Daughter of Peter Frank Kuhns and Grace Walter; aged 3 in the 1950 census. Sam's great-aunt.
+1 FAMC @F3@
+2 NOTE evidence: proven
+0 @I335@ INDI
+1 NAME Sarah J. Miller /Schrader/
+1 SEX F
+1 BIRT
+2 DATE 29 APR 1874
+2 PLAC Breinigsville, Lehigh County, Pennsylvania, USA
+1 DEAT
+2 DATE 27 NOV 1940
+1 NOTE Married Elmer J. Miller 18 June 1898. Bur. Fairview Cemetery, Macungie. Find A Grave #131890443. Sam's great-great-grandmother on Jean's side.
+1 FAMC @F94@
+2 NOTE evidence: proven
+1 FAMS @F95@
+0 @I336@ INDI
+1 NAME Benjamin /Schrader/
+1 SEX M
+1 NOTE Father of Sarah J. Schrader, per her 1898 marriage record.
+1 FAMS @F94@
+0 @I337@ INDI
+1 NAME Eliza /Schrader/
+1 SEX F
+1 NOTE Mother of Sarah J. Schrader, per her 1898 marriage record.
+1 FAMS @F94@
+0 @I338@ INDI
+1 NAME Russell Charles /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1901
+2 PLAC Pennsylvania
+1 NOTE Sam's great-grandfather on Jean's side. Aged 19 at his marriage, 26 June 1920; head of household at Emmaus in 1940 with eight children. Dead by 2022 (son Roy's obituary). Death date not yet found.
+1 FAMC @F95@
+2 NOTE evidence: proven
+1 FAMS @F97@
+0 @I339@ INDI
+1 NAME Caroline E. Miller /Kiess/
+1 SEX F
+1 BIRT
+2 DATE 5 SEP 1898
+2 PLAC Lehigh County, Pennsylvania, USA
+1 NOTE Sam's great-grandmother on Jean's side. Daughter of Thomas H. Kiess and Emma I. Mill. Of Emmaus. Dead by 2022 (son Roy's obituary). Death date not yet found. The family spells the name Keiss; every record seen spells it Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+1 FAMS @F97@
+0 @I340@ INDI
+1 NAME Thomas H. /Kiess/
+1 SEX M
+1 BIRT
+2 DATE 8 NOV 1859
+1 DEAT
+2 DATE 26 FEB 1935
+1 NOTE Bur. Chestnut Hill Church Cemetery, Coopersburg. Find A Grave #134271159.
+1 FAMS @F96@
+0 @I341@ INDI
+1 NAME Emma I. Kiess /Mill/
+1 SEX F
+1 BIRT
+2 DATE 23 MAY 1866
+1 DEAT
+2 DATE 19 DEC 1949
+1 NOTE Bur. Chestnut Hill Church Cemetery, Coopersburg. Find A Grave #134271188. Surname recorded as Mill and as Mell.
+1 FAMS @F96@
+0 @I342@ INDI
+1 NAME Robert F. /Kiess/
+1 SEX M
+1 BIRT
+2 DATE abt 1887
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I343@ INDI
+1 NAME Charles H. /Kiess/
+1 SEX M
+1 BIRT
+2 DATE abt 1888
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I344@ INDI
+1 NAME John A. /Kiess/
+1 SEX M
+1 BIRT
+2 DATE abt 1891
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I345@ INDI
+1 NAME Cora M. Ruch /Kiess/
+1 SEX F
+1 BIRT
+2 DATE abt 1895
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I346@ INDI
+1 NAME Annie A. Laubach /Kiess/
+1 SEX F
+1 BIRT
+2 DATE abt 1897
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I347@ INDI
+1 NAME Eddie E. /Kiess/
+1 SEX M
+1 BIRT
+2 DATE abt 1903
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I348@ INDI
+1 NAME Laura J. Stephen /Kiess/
+1 SEX F
+1 BIRT
+2 DATE abt 1905
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I349@ INDI
+1 NAME Amanda A. M. Folk /Kiess/
+1 SEX F
+1 BIRT
+2 DATE abt 1908
+1 NOTE Sibling of Caroline (Kiess) Miller, from the 1910 census household of Thomas H. Kiess.
+1 FAMC @F96@
+2 NOTE evidence: proven
+0 @I350@ INDI
+1 NAME Richard T. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1922
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I351@ INDI
+1 NAME Roy P. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 4 JUN 1923
+1 DEAT
+2 DATE 19 DEC 2022
+2 PLAC Allentown, Lehigh County, Pennsylvania, USA
+1 NOTE Sibling of Jean Fay Miller. Machinist at Mack Trucks for 44 years; U.S. Navy in the Second World War; lifetime member of St. John's Lutheran Church, Emmaus. Died 19 Dec 2022, bur. St. Paul's Lutheran Cemetery, Red Hill. His obituary is the record that ties Jean to this family.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I352@ INDI
+1 NAME Thomas E. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1925
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I353@ INDI
+1 NAME Robert L. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1926
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I354@ INDI
+1 NAME Cora Mae Hunsicker /Miller/
+1 SEX F
+1 BIRT
+2 DATE 1932
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I355@ INDI
+1 NAME Raymond C. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 1933
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I356@ INDI
+1 NAME Ronald E. /Miller/
+1 SEX M
+1 BIRT
+2 DATE 24 OCT 1936
+1 NOTE Sibling of Jean Fay Miller.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I357@ INDI
+1 NAME Donald /Miller/
+1 SEX M
+1 NOTE Sibling of Jean Fay Miller. Died in infancy; named in his brother Roy's 2022 obituary.
+1 FAMC @F97@
+2 NOTE evidence: proven
+0 @I358@ INDI
+1 NAME Margaretta /Miller/
+1 SEX F
+1 BIRT
+2 DATE abt 1862
+1 NOTE Child of Charles Miller and his first wife Eliza, from the 1870 census household at Upper Milford. Not on the Find a Grave sibling list. Margaretta (b. 1862) and the 'Mary' aged 17 in the 1880 household may be one person.
+1 FAMC @F28@
+2 NOTE evidence: proven
+0 @I359@ INDI
+1 NAME Franklin /Miller/
+1 SEX M
+1 BIRT
+2 DATE abt 1865
+1 NOTE Child of Charles Miller and his first wife Eliza, from the 1870 census household at Upper Milford. Not on the Find a Grave sibling list. Margaretta (b. 1862) and the 'Mary' aged 17 in the 1880 household may be one person.
+1 FAMC @F28@
+2 NOTE evidence: proven
+0 @I360@ INDI
+1 NAME Anna /Miller/
+1 SEX F
+1 BIRT
+2 DATE abt 1869
+1 NOTE Child of Charles Miller and his first wife Eliza, from the 1870 census household at Upper Milford. Not on the Find a Grave sibling list. Margaretta (b. 1862) and the 'Mary' aged 17 in the 1880 household may be one person.
+1 FAMC @F28@
+2 NOTE evidence: proven
+0 @I361@ INDI
+1 NAME Marcus E. /Wickert/
+1 SEX M
+1 BIRT
+2 DATE abt 1878
+1 NOTE Married Minnie C. Miller; his father is given as W.C.M. Wickert. Farmer at Upper Milford in 1900, next door to his widowed mother-in-law Ellen.
+1 FAMS @F149@
+0 @I362@ INDI
+1 NAME Charles /Hunsberger/
+1 SEX M
+1 BIRT
+2 DATE abt 1875
+1 NOTE Of Macungie; married Agnes Miller, 19, of Upper Milford, 14 Feb 1895. Son of James Hunsberger and Louisa.
+1 FAMS @F150@
+0 @I363@ INDI
+1 NAME George A. /Snyder/
+1 SEX M
+1 BIRT
+2 DATE abt 1882
+1 NOTE Married Meda Miller of Upper Milford. Son of George W. Snyder and Eliza.
+1 FAMS @F151@
+0 @I364@ INDI
+1 NAME Anna B. Miller /Race/
+1 SEX F
+1 BIRT
+2 DATE abt 1888
+1 NOTE Married Howard D. Miller, 1914. Daughter of John Race and Hannah Bauns.
+1 FAMS @F152@
+0 @I365@ INDI
+1 NAME Morris C. /Schneck/
+1 SEX M
+1 BIRT
+2 DATE abt 1872
+1 NOTE Widower of Lehigh Co.; married Hannah J. Gingery, 43, of Macungie, 21 Aug 1915 at Allentown. Son of Peter Schneck and Flora N. Handwerk.
+1 FAMS @F153@
+0 @I366@ INDI
+1 NAME H. U. /Knappenberger/
+1 SEX M
+1 BIRT
+2 DATE abt 1881
+1 NOTE Married Lulu S. Miller. Son of Francis and Sarah Knappenberger.
+1 FAMS @F154@
+0 @I367@ INDI
+1 NAME Thomas F. /Lorish/
+1 SEX M
+1 NOTE Husband of Mantana E. Miller, named with her as a parent on their daughter Mabel Jane Lorish's Social Security application.
+1 FAMS @F155@
+0 @I368@ INDI
+1 NAME William G. /Wagner/
+1 SEX M
+1 BIRT
+2 DATE abt 1844
+1 DEAT
+2 DATE 1919
+1 NOTE Brother of Elvina/Ellen (Wagner) Miller. William is the William aged 16 in Daniel Wagner's 1860 household.
+1 FAMC @F37@
+2 NOTE evidence: likely
+0 @I369@ INDI
+1 NAME Thomas G. /Wagner/
+1 SEX M
+1 BIRT
+2 DATE abt 1842
+1 DEAT
+2 DATE 1885
+1 NOTE Brother of Elvina/Ellen (Wagner) Miller. William is the William aged 16 in Daniel Wagner's 1860 household.
+1 FAMC @F37@
+2 NOTE evidence: likely
+0 @I370@ INDI
 1 NAME Madeline Rose /Rohn/
 1 SEX F
 1 NOTE Sam Kuhns's fiancee. Daughter of Nicholas & Karen (Clark) Rohn; of New Lenox, IL (formerly Chicago Heights). One of 7 siblings.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: proven
-0 @I333@ INDI
+0 @I371@ INDI
 1 NAME Nicholas /Rohn/
 1 SEX M
 1 NOTE Madeline's father. Son of David A. Rohn III & Rita (Stanfa) Rohn. m. Karen Clark.
-1 FAMC @F95@
+1 FAMC @F99@
 2 NOTE evidence: proven
-1 FAMS @F94@
-0 @I334@ INDI
+1 FAMS @F98@
+0 @I372@ INDI
 1 NAME Karen Rohn /Clark/
 1 SEX F
 1 NOTE Madeline's mother. Daughter of John C. Clark & Kathleen (Derhake) Clark of the St. Louis -> Chicago area.
-1 FAMC @F98@
+1 FAMC @F102@
 2 NOTE evidence: proven
-1 FAMS @F94@
-0 @I335@ INDI
+1 FAMS @F98@
+0 @I373@ INDI
 1 NAME Gabriel /Rohn/
 1 SEX M
 1 NOTE Madeline's brother.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I336@ INDI
+0 @I374@ INDI
 1 NAME Liam /Rohn/
 1 SEX M
 1 NOTE Madeline's brother.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I337@ INDI
+0 @I375@ INDI
 1 NAME Helen /Rohn/
 1 SEX F
 1 NOTE Madeline's sister.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I338@ INDI
+0 @I376@ INDI
 1 NAME Charlotte /Rohn/
 1 SEX F
 1 NOTE Madeline's sister.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I339@ INDI
+0 @I377@ INDI
 1 NAME Evelyn /Rohn/
 1 SEX F
 1 NOTE Madeline's sister.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I340@ INDI
+0 @I378@ INDI
 1 NAME Nathan /Rohn/
 1 SEX M
 1 NOTE Madeline's brother.
-1 FAMC @F94@
+1 FAMC @F98@
 2 NOTE evidence: likely
-0 @I341@ INDI
+0 @I379@ INDI
 1 NAME Jennie Cannek /Rohn/
 1 SEX F
 1 NOTE Madeline's paternal aunt. m. Larry Cannek.
-1 FAMC @F95@
+1 FAMC @F99@
 2 NOTE evidence: proven
-1 FAMS @F145@
-0 @I342@ INDI
+1 FAMS @F156@
+0 @I380@ INDI
 1 NAME Larry /Cannek/
 1 SEX M
-1 FAMS @F145@
-0 @I343@ INDI
+1 FAMS @F156@
+0 @I381@ INDI
 1 NAME Thomas /Rohn/
 1 SEX M
 1 NOTE Madeline's paternal uncle. m. Elizabeth.
-1 FAMC @F95@
+1 FAMC @F99@
 2 NOTE evidence: proven
-1 FAMS @F146@
-0 @I344@ INDI
+1 FAMS @F157@
+0 @I382@ INDI
 1 NAME Elizabeth /Rohn/
 1 SEX F
-1 FAMS @F146@
-0 @I345@ INDI
+1 FAMS @F157@
+0 @I383@ INDI
 1 NAME Peter /Rohn/
 1 SEX M
 1 NOTE Madeline's paternal uncle.
-1 FAMC @F95@
+1 FAMC @F99@
 2 NOTE evidence: proven
-0 @I346@ INDI
+0 @I384@ INDI
 1 NAME David A. Rohn /III/
 1 SEX M
 1 BIRT
@@ -2953,28 +3281,28 @@
 2 DATE 13 SEP 2011
 2 PLAC Chicago Heights, Cook Co., IL
 1 NOTE Madeline's paternal grandfather. Vietnam-era U.S. Army veteran. m. Rita (Stanfa) for 38 years. (Legacy.com obituary, 2011.)
-1 FAMC @F96@
+1 FAMC @F100@
 2 NOTE evidence: proven
-1 FAMS @F95@
-0 @I347@ INDI
+1 FAMS @F99@
+0 @I385@ INDI
 1 NAME Rita Rohn /Stanfa/
 1 SEX F
 1 NOTE Madeline's paternal grandmother. Daughter of Nick Stanfa & Jennie (Pagoria) Stanfa. m. David A. Rohn III ~1973.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: proven
-1 FAMS @F95@
-0 @I348@ INDI
+1 FAMS @F99@
+0 @I386@ INDI
 1 NAME Bruce /Rohn/
 1 SEX M
 1 NOTE Full brother of David A. Rohn III (son of David Rohn Jr. & Eileen Homuth). Confirmed by David III's 2011 obituary ('brother of ... Bruce (Toni) Rohn') and Bruce's own 2024 guestbook entry ('David was my brother and mentor'). m. Toni.
-1 FAMC @F96@
+1 FAMC @F100@
 2 NOTE evidence: likely
-1 FAMS @F147@
-0 @I349@ INDI
+1 FAMS @F158@
+0 @I387@ INDI
 1 NAME Toni /Rohn/
 1 SEX F
-1 FAMS @F147@
-0 @I350@ INDI
+1 FAMS @F158@
+0 @I388@ INDI
 1 NAME David Adolph Rohn /Jr./
 1 SEX M
 1 BIRT
@@ -2984,10 +3312,10 @@
 2 DATE 22 JAN 1988
 2 PLAC Oak Lawn, Cook Co., IL
 1 NOTE David A. Rohn III's father (CONFIRMED by David III's 2011 obituary: 'preceded by his parents David A. Rohn, Jr and Eileen (nee Homuth) Peacock'). Buried Evergreen Cemetery & Mausoleum, Evergreen Park, Cook Co., IL. Son of David A. Rohn Sr. & Grace (Apgar). m. (1) Eileen (Homuth) Fraiser, (2) Edna (Osenberg) Bendy, (3) Mary Leahy. (Find A Grave 224674289.)
-1 FAMC @F103@
+1 FAMC @F107@
 2 NOTE evidence: likely
-1 FAMS @F96@
-0 @I351@ INDI
+1 FAMS @F100@
+0 @I389@ INDI
 1 NAME Nick /Stanfa/
 1 SEX M
 1 BIRT
@@ -2997,10 +3325,10 @@
 2 DATE 26 JUL 1969
 2 PLAC Chicago Heights, Cook Co., Illinois, USA
 1 NOTE Rita's father. Married Jennie (nee Pagoria). Named as parent in obituaries of sons Joseph M. (2010) and (as 'Nick') via cross-reference. Birth 19 Aug 1906 / death 26 Jul 1969 per the-pagorias.com family tree (corroborated by AncientFaces). Find A Grave #199207704 'Nicholas Stanfa' 1907-1969, buried Assumption Catholic Cemetery & Mausoleum, Glenwood, Cook Co., IL (same cemetery as his sons) — FG birth year 1907 conflicts with 1906; identification as Rita's father is strong but not certain (no family links on the FG memorial). If his parents are the couple married at Caccamo in 1897, he was a double first cousin of his wife Jennie’s mother.
-1 FAMC @F121@
+1 FAMC @F125@
 2 NOTE evidence: proven
-1 FAMS @F97@
-0 @I352@ INDI
+1 FAMS @F101@
+0 @I390@ INDI
 1 NAME Jennie Stanfa /Pagoria/
 1 SEX F
 1 BIRT
@@ -3010,10 +3338,10 @@
 2 DATE 2 NOV 2003
 2 PLAC Chicago Heights area, Cook County, Illinois, USA
 1 NOTE Rita's mother. Maiden name Pagoria. Married Nick Stanfa. Named as parent ('Jennie nee Pagoria') in son Joseph M. Stanfa's 2010 obituary. Birth 11 Nov 1911 / death 2 Nov 2003 per the-pagorias.com family tree. Daughter of Peter (Pietro) Pagoria and Margaret (Margherita) Bova. No Find A Grave memorial located.
-1 FAMC @F107@
+1 FAMC @F111@
 2 NOTE evidence: likely
-1 FAMS @F97@
-0 @I353@ INDI
+1 FAMS @F101@
+0 @I391@ INDI
 1 NAME Joseph M. /Stanfa/
 1 SEX M
 1 BIRT
@@ -3023,10 +3351,10 @@
 2 DATE 21 FEB 2010
 2 PLAC Chicago Heights, Cook County, Illinois, USA
 1 NOTE Rita's brother; eldest in sibling list. Lifelong Chicago Heights resident, U.S. Army veteran, Cook County Jury Commissioner, Bloom Township Democratic committeeman, St. Agnes parishioner. Obituary (Chicago Sun-Times, Feb 2010) names parents 'late Nick and Jennie (nee Pagoria)', wife Janet (nee Buchmeier, d.2006) and nine siblings incl. Rita (David) Rohn. Birth 2 May 1932 (AncientFaces; obit age 77). Find A Grave #48830600 lists birth 1933 (no grave photo). Buried Assumption Catholic Cemetery & Mausoleum, Glenwood, IL. Source: legacy.suntimes.com obituary id=27809137.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: proven
-1 FAMS @F152@
-0 @I354@ INDI
+1 FAMS @F163@
+0 @I392@ INDI
 1 NAME Nicholas P. /Stanfa/
 1 SEX M
 1 BIRT
@@ -3036,9 +3364,9 @@
 2 DATE 17 OCT 2015
 2 PLAC Chicago Heights, Cook County, Illinois, USA
 1 NOTE Rita's brother ('Nick, Nicky'). U.S. Army Vietnam veteran, awarded Bronze Star. Obituary (SouthtownStar / Heartland Memorial Center, Oct 2015) lists siblings incl. Rita (late David) Rohn, and names predeceased brothers Joseph M. and Peter N. Stanfa; children Kim Denise Stanfa and Mark Nicholas Stanfa, grandson Jacob. Buried Assumption Cemetery, Glenwood. No Find A Grave memorial located. Source: legacy.com daily-southtown id=23033738.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: proven
-0 @I355@ INDI
+0 @I393@ INDI
 1 NAME John C. /Clark/
 1 SEX M
 1 BIRT
@@ -3048,17 +3376,17 @@
 2 DATE 12 JUL 2015
 2 PLAC Aurora, IL
 1 NOTE Unverified burial lead: Google AI-overview summary states interment at Assumption Cemetery, Winfield, DuPage County, IL after a 17 Jul 2015 funeral Mass (Friedrich-Jones Funeral Home). NOT confirmed by a primary source; no Find A Grave memorial for John C. Clark exists as of this research (searched 2026). Per 2015 Friedrich-Jones obituary: member of St. Thomas the Apostle Parish, Naperville IL; buried Assumption Cemetery, Winfield IL (not Sacred Heart).
-1 FAMC @F99@
+1 FAMC @F103@
 2 NOTE evidence: proven
-1 FAMS @F98@
-0 @I356@ INDI
+1 FAMS @F102@
+0 @I394@ INDI
 1 NAME Kathleen Clark /Derhake/
 1 SEX F
 1 NOTE Maiden name Derhake confirmed. Daughter of John H. Derhake & Loretta F. (Kloppenburg) Derhake; siblings Allan Derhake, Linda (Derhake) Fey Smith, Larry Derhake. Source: Loretta F. Derhake obituary 2017 (Hutchens Funeral Homes / St. Louis Post-Dispatch), which lists 'dear mother of ... Kathleen (late John) Clark' and great-grandchild 'Madeline Rohn'.
-1 FAMC @F111@
+1 FAMC @F115@
 2 NOTE evidence: proven
-1 FAMS @F98@
-0 @I357@ INDI
+1 FAMS @F102@
+0 @I395@ INDI
 1 NAME Charles Bennett /Clark/
 1 SEX M
 1 BIRT
@@ -3068,10 +3396,10 @@
 2 DATE 7 NOV 1996
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE John's father. Middle name 'Bennett' (from his mother's maiden name). Birth date & parents from SortedByName (SSA SS-5 / Death Master File data): son of Oscar Clark & Ida Bennett, b. 20 Feb 1917 St. Louis. Death date 7 Nov 1996 and burial from Find A Grave memorial 35632169 and the shared gravestone photo (Sacred Heart Cemetery, Florissant, MO). Birth/death dates PROVEN by the headstone ('DEAR FATHER CHARLES BENNETT FEB. 20, 1917 – NOV. 7, 1996'). Buried Sacred Heart Cemetery, Florissant, St. Louis County, MO, in a shared plot with wife Lillian. Death place recorded as burial locale (St. Louis County); exact death place not independently documented. b.20 Feb 1917 St. Louis; parents Oscar Clark + Ida Bennett PROVEN via his SSA application. Full brother: Paul Hall Clark (b.26 Jul 1919).
-1 FAMC @F109@
+1 FAMC @F113@
 2 NOTE evidence: proven
-1 FAMS @F99@
-0 @I358@ INDI
+1 FAMS @F103@
+0 @I396@ INDI
 1 NAME M. Lillian Clark /Guinnane/
 1 SEX F
 1 BIRT
@@ -3081,86 +3409,86 @@
 2 DATE 30 NOV 1994
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE John's mother; legal name Mary Lillian Guinnane, went by Lillian. Birth/death dates PROVEN by the shared CLARK headstone ('DEAR MOTHER M. LILLIAN (NEE GUINNANE) JAN. 1, 1911 – NOV. 30, 1994') and Find A Grave memorial 35632124; corroborated by 1920 US census (IL), SSDI, and MyHeritage/Ancestry trees. Born in Illinois (Guinnane family of Co. Clare, Ireland extraction); died Florissant, MO. Buried Sacred Heart Cemetery, Florissant. Parents per trees: Patrick Guinnane Jr. ('Patsy') & Sarah (Dwyer) Guinnane.
-1 FAMC @F110@
+1 FAMC @F114@
 2 NOTE evidence: likely
-1 FAMS @F99@
-0 @I359@ INDI
+1 FAMS @F103@
+0 @I397@ INDI
 1 NAME Mary Holthaus /Clark/
 1 SEX F
 1 NOTE John C. Clark's sister. m. John Holthaus.
-1 FAMC @F99@
+1 FAMC @F103@
 2 NOTE evidence: likely
-1 FAMS @F148@
-0 @I360@ INDI
+1 FAMS @F159@
+0 @I398@ INDI
 1 NAME John /Holthaus/
 1 SEX M
-1 FAMS @F148@
-0 @I361@ INDI
+1 FAMS @F159@
+0 @I399@ INDI
 1 NAME Sister Kathleen Patris /Clark/
 1 SEX F
 1 NOTE John C. Clark's sister; a religious sister (nun).
-1 FAMC @F99@
+1 FAMC @F103@
 2 NOTE evidence: likely
-0 @I362@ INDI
+0 @I400@ INDI
 1 NAME David /Clark/
 1 SEX M
 1 NOTE Madeline's maternal uncle. m. Carissa.
-1 FAMC @F98@
+1 FAMC @F102@
 2 NOTE evidence: proven
-1 FAMS @F149@
-0 @I363@ INDI
+1 FAMS @F160@
+0 @I401@ INDI
 1 NAME Carissa /Clark/
 1 SEX F
-1 FAMS @F149@
-0 @I364@ INDI
+1 FAMS @F160@
+0 @I402@ INDI
 1 NAME Katie /Clark/
 1 SEX F
 1 NOTE Madeline's maternal aunt; her children are surnamed Brunkhorst.
-1 FAMC @F98@
+1 FAMC @F102@
 2 NOTE evidence: proven
-1 FAMS @F100@
-0 @I365@ INDI
+1 FAMS @F104@
+0 @I403@ INDI
 1 NAME Laura Davis /Clark/
 1 SEX F
 1 NOTE Madeline's maternal aunt. m. Chris Davis.
-1 FAMC @F98@
+1 FAMC @F102@
 2 NOTE evidence: proven
-1 FAMS @F101@
-0 @I366@ INDI
+1 FAMS @F105@
+0 @I404@ INDI
 1 NAME Chris /Davis/
 1 SEX M
-1 FAMS @F101@
-0 @I367@ INDI
+1 FAMS @F105@
+0 @I405@ INDI
 1 NAME Alissa /Brunkhorst/
 1 SEX F
 1 NOTE Madeline's maternal first cousin (Katie's child).
-1 FAMC @F100@
+1 FAMC @F104@
 2 NOTE evidence: likely
-0 @I368@ INDI
+0 @I406@ INDI
 1 NAME Conrad /Brunkhorst/
 1 SEX M
 1 NOTE Madeline's maternal first cousin (Katie's child).
-1 FAMC @F100@
+1 FAMC @F104@
 2 NOTE evidence: likely
-0 @I369@ INDI
+0 @I407@ INDI
 1 NAME Owen /Davis/
 1 SEX M
 1 NOTE Madeline's maternal first cousin (Laura & Chris's child).
-1 FAMC @F101@
+1 FAMC @F105@
 2 NOTE evidence: likely
-0 @I370@ INDI
+0 @I408@ INDI
 1 NAME Henry /Davis/
 1 SEX M
 1 NOTE Madeline's maternal first cousin (Laura & Chris's child).
-1 FAMC @F101@
+1 FAMC @F105@
 2 NOTE evidence: likely
-0 @I371@ INDI
+0 @I409@ INDI
 1 NAME Bennett /Davis/
 1 SEX M
 1 NOTE Madeline's maternal first cousin (Laura & Chris's child).
-1 FAMC @F101@
+1 FAMC @F105@
 2 NOTE evidence: likely
-0 @I372@ INDI
+0 @I410@ INDI
 1 NAME Eileen Rohn /Homuth/
 1 SEX F
 1 BIRT
@@ -3170,29 +3498,29 @@
 2 DATE 14 FEB 2006
 2 PLAC South Bend, St. Joseph Co., IN
 1 NOTE David A. Rohn III's mother. Maiden name Homuth. m. (1) John Joseph Fraiser (1937, Lake Co., IN) -> Fraiser children; (2) David A. Rohn Jr. -> Rohn children incl. David III; (3) Ronald Grant Peacock (1973). Body donated to medical science (no grave). Daughter of John Emil Homuth & Esther (Buck). (Find A Grave 264093209; obituary names her 'Eileen (nee Homuth) Peacock'.)
-1 FAMC @F106@
+1 FAMC @F110@
 2 NOTE evidence: likely
-1 FAMS @F102@
-1 FAMS @F96@
-0 @I373@ INDI
+1 FAMS @F100@
+1 FAMS @F106@
+0 @I411@ INDI
 1 NAME Van /Rohn/
 1 SEX M
 1 NOTE Full brother of David A. Rohn III (son of David Rohn Jr. & Eileen). Named 'Van Rohn' in David III's 2011 obituary; very likely the same person as 'Dan L. Rohn' listed among Eileen's children on her Find A Grave memorial (264093209). Treated as living (no death record found).
-1 FAMC @F96@
+1 FAMC @F100@
 2 NOTE evidence: likely
-0 @I374@ INDI
+0 @I412@ INDI
 1 NAME Glennis A. Greening /Rohn/
 1 SEX F
 1 NOTE Full sister of David A. Rohn III (dau. of David Rohn Jr. & Eileen; listed 'Glennis A. Rohn' on Eileen's Find A Grave). m. Leslie Greening. (David III's 2011 obituary: 'Glennis (Leslie) Greening'.)
-1 FAMC @F96@
+1 FAMC @F100@
 2 NOTE evidence: likely
-1 FAMS @F151@
-0 @I375@ INDI
+1 FAMS @F162@
+0 @I413@ INDI
 1 NAME Leslie /Greening/
 1 SEX M
 1 NOTE Husband of Glennis (Rohn) Greening. (David III's 2011 obituary.)
-1 FAMS @F151@
-0 @I376@ INDI
+1 FAMS @F162@
+0 @I414@ INDI
 1 NAME John Joseph /Fraiser/
 1 SEX M
 1 BIRT
@@ -3200,32 +3528,32 @@
 1 DEAT
 2 DATE 1973
 1 NOTE First husband of Eileen (Homuth) (m. 6 Oct 1937, Lake Co., IN); father of her Fraiser children, i.e. David A. Rohn III's maternal half-siblings. Not a direct Rohn ancestor. (Find A Grave, via Eileen 264093209.)
-1 FAMS @F102@
-0 @I377@ INDI
+1 FAMS @F106@
+0 @I415@ INDI
 1 NAME Thomas R. /Fraiser/
 1 SEX M
 1 NOTE Maternal half-brother of David A. Rohn III (son of Eileen Homuth & John Joseph Fraiser). m. Pauline. (David III's 2011 obituary: 'Tom (Pauline) Fraiser'; Eileen's Find A Grave 264093209.)
-1 FAMC @F102@
+1 FAMC @F106@
 2 NOTE evidence: likely
-1 FAMS @F150@
-0 @I378@ INDI
+1 FAMS @F161@
+0 @I416@ INDI
 1 NAME Pauline /Fraiser/
 1 SEX F
 1 NOTE Wife of Thomas R. Fraiser. (David III's 2011 obituary.)
-1 FAMS @F150@
-0 @I379@ INDI
+1 FAMS @F161@
+0 @I417@ INDI
 1 NAME Priscilla Iva /Fraiser/
 1 SEX F
 1 NOTE Maternal half-sister of David A. Rohn III (dau. of Eileen Homuth & John Joseph Fraiser); predeceased David III. (David III's 2011 obituary: 'preceded by ... his sister Priscilla Fraiser'; Eileen's Find A Grave 264093209.)
-1 FAMC @F102@
+1 FAMC @F106@
 2 NOTE evidence: likely
-0 @I380@ INDI
+0 @I418@ INDI
 1 NAME Candace D. Corley /Fraiser/
 1 SEX F
 1 NOTE Maternal half-sister of David A. Rohn III (dau. of Eileen Homuth & John Joseph Fraiser; married name Corley). Signed David III's guestbook: 'Thank you for being a wonderful brother and friend. Candace Corley.' (2011 obituary; Eileen's Find A Grave 264093209.)
-1 FAMC @F102@
+1 FAMC @F106@
 2 NOTE evidence: likely
-0 @I381@ INDI
+0 @I419@ INDI
 1 NAME John Lynn /Fraiser/
 1 SEX M
 1 BIRT
@@ -3233,9 +3561,9 @@
 1 DEAT
 2 DATE 1938
 1 NOTE Maternal half-brother of David A. Rohn III (son of Eileen & John Joseph Fraiser); died in infancy. Not in the 2011 obituary. (Eileen's Find A Grave 264093209.)
-1 FAMC @F102@
+1 FAMC @F106@
 2 NOTE evidence: likely
-0 @I382@ INDI
+0 @I420@ INDI
 1 NAME David Adolph Rohn /Sr./
 1 SEX M
 1 BIRT
@@ -3245,10 +3573,10 @@
 2 DATE 21 FEB 1971
 2 PLAC Hackensack, Bergen Co., NJ
 1 NOTE David A. Rohn III's paternal grandfather (father of David Rohn Jr.). Field circulation sales manager for Newsweek (1934-1940) and the Wall Street Journal (1940-1954). Buried George Washington Memorial Park, Paramus, Bergen Co., NJ. Son of Gustav Adolph Rohn & Mary (Zell). m. (1) Grace (Apgar) 1906 Chicago (div.), (2) Elizabeth (Rinier) 1918. (Find A Grave 277136664; obituary in The Record, Teaneck NJ, Feb 1971.)
-1 FAMC @F104@
+1 FAMC @F108@
 2 NOTE evidence: likely
-1 FAMS @F103@
-0 @I383@ INDI
+1 FAMS @F107@
+0 @I421@ INDI
 1 NAME Grace Evelyn Morin /Apgar/
 1 SEX F
 1 BIRT
@@ -3258,10 +3586,10 @@
 2 DATE 8 APR 1941
 2 PLAC Chicago, Cook Co., IL
 1 NOTE David A. Rohn III's paternal grandmother (mother of David Rohn Jr.). Daughter of Amos Apgar & Thirza (Green). m. (1) David A. Rohn Sr. 1906 (div.), (2) Elmer Herbert Morin 1925. Buried Evergreen Cemetery & Mausoleum, Evergreen Park, IL. (Find A Grave 224673433.)
-1 FAMC @F131@
+1 FAMC @F135@
 2 NOTE evidence: likely
-1 FAMS @F103@
-0 @I384@ INDI
+1 FAMS @F107@
+0 @I422@ INDI
 1 NAME Gustav Adolph /Rohn/
 1 SEX M
 1 BIRT
@@ -3271,10 +3599,10 @@
 2 DATE 2 JAN 1937
 2 PLAC Chicago, Cook Co., Illinois, USA
 1 NOTE David A. Rohn III's paternal great-grandfather (father of David Rohn Sr.). German-Bohemian immigrant; retired gardener. Buried Oak Woods Cemetery, Chicago. His 1937 Illinois death record names his parents Ferdinand Rohn & Theresa (Ressel). m. Mary (Zell). (Find A Grave 141638477.) Reichenberg/Liberec is North Bohemia; original RC registers held by SOA Litoměřice (matriky.soalitomerice.cz), NOT Porta fontium. Born Bohemia; emigrated as a child ~1854 (in Cook Co., IL by the 1860 census). Parents Ferdinand & Theresa Rohn (both b. Bohemia). Married Mary Susan Zell. Buried Oak Woods Cemetery, Chicago. Siblings: Mary, Anna, John, Julius.
-1 FAMC @F105@
+1 FAMC @F109@
 2 NOTE evidence: proven
-1 FAMS @F104@
-0 @I385@ INDI
+1 FAMS @F108@
+0 @I423@ INDI
 1 NAME Mary Rohn /Zell/
 1 SEX F
 1 BIRT
@@ -3284,26 +3612,26 @@
 2 DATE 28 MAY 1940
 2 PLAC Chicago, Cook County, Illinois, USA
 1 NOTE David A. Rohn III's paternal great-grandmother. m. Gustav Adolph Rohn. (Find A Grave 277137786.)
-1 FAMC @F130@
+1 FAMC @F134@
 2 NOTE evidence: likely
-1 FAMS @F104@
-0 @I386@ INDI
+1 FAMS @F108@
+0 @I424@ INDI
 1 NAME Ferdinand /Rohn/
 1 SEX M
 1 BIRT
 2 DATE 1828
 2 PLAC Bohemia (Austria-Hungary)
 1 NOTE Father of Gustav Adolph Rohn; of Reichenberg, Austria (German Bohemia). Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandfather. 1860 census (Lake, Cook Co., IL) confirms him b.~1828 Bohemia with children Mary & Gustav b. Bohemia, Anna/John/Julius b. Illinois -> family emigrated ~1854.
-1 FAMS @F105@
-0 @I387@ INDI
+1 FAMS @F109@
+0 @I425@ INDI
 1 NAME Theresa Rohn /Ressel/
 1 SEX F
 1 BIRT
 2 DATE 1825
 2 PLAC Bohemia (Austria-Hungary)
 1 NOTE Mother of Gustav Adolph Rohn; b. Friedland, German Bohemia. Named only in Gustav's 1937 Illinois death-record transcription (no dates). David A. Rohn III's paternal great-great-grandmother. 1860 census lists her as Theresa Rohn, 35, b. Bohemia (maiden name Ressel per other records).
-1 FAMS @F105@
-0 @I388@ INDI
+1 FAMS @F109@
+0 @I426@ INDI
 1 NAME John Emil /Homuth/
 1 SEX M
 1 BIRT
@@ -3313,8 +3641,8 @@
 2 DATE 22 OCT 1962
 2 PLAC Knox, Starke County, Indiana, USA
 1 NOTE David A. Rohn III's maternal grandfather (father of Eileen Homuth). (Find A Grave, via Eileen 264093209.)
-1 FAMS @F106@
-0 @I389@ INDI
+1 FAMS @F110@
+0 @I427@ INDI
 1 NAME Esther Homuth /Buck/
 1 SEX F
 1 BIRT
@@ -3322,10 +3650,10 @@
 1 DEAT
 2 DATE 1970-11
 1 NOTE David A. Rohn III's maternal grandmother (mother of Eileen Homuth). (Find A Grave, via Eileen 264093209.)
-1 FAMC @F133@
+1 FAMC @F137@
 2 NOTE evidence: tree-claim
-1 FAMS @F106@
-0 @I390@ INDI
+1 FAMS @F110@
+0 @I428@ INDI
 1 NAME Peter N. /Stanfa/
 1 SEX M
 1 BIRT
@@ -3333,45 +3661,45 @@
 1 DEAT
 2 DATE 1 DEC 2009
 1 NOTE Rita's brother (deceased; predeceased Joseph before 2010). Wife Sharlene. Named as 'the late Peter (Sharlene) Stanfa' in Joseph's 2010 obit and 'Peter N. (Sharlene) Stanfa' in Nicholas's 2015 obit. Birth and death dates per the-pagorias.com.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I391@ INDI
+0 @I429@ INDI
 1 NAME Gloria Bitz /Stanfa/
 1 SEX F
 1 NOTE Rita's sister (possibly living). Husband Al Bitz. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I392@ INDI
+0 @I430@ INDI
 1 NAME Mary Morton /Stanfa/
 1 SEX F
 1 NOTE Rita's sister (possibly living). Husband Wayne Morton. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I393@ INDI
+0 @I431@ INDI
 1 NAME Patricia Denton /Stanfa/
 1 SEX F
 1 NOTE Rita's sister (possibly living). Husband Ronald (Ron) Denton. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I394@ INDI
+0 @I432@ INDI
 1 NAME Jenni Sue /Stanfa/
 1 SEX F
 1 NOTE Rita's sister (possibly living). Listed as surviving sibling ('Jenni Sue Stanfa' / 'Jenni Stanfa') in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I395@ INDI
+0 @I433@ INDI
 1 NAME Michael /Stanfa/
 1 SEX M
 1 NOTE Rita's brother (possibly living). Wife Kathy. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I396@ INDI
+0 @I434@ INDI
 1 NAME Thomas /Stanfa/
 1 SEX M
 1 NOTE Rita's brother (possibly living). Styled 'Honorable Thomas (Anne) Stanfa' (a judge); wife Anne. Listed as surviving sibling in obituaries of brothers Joseph (2010) and Nicholas (2015). No dates published.
-1 FAMC @F97@
+1 FAMC @F101@
 2 NOTE evidence: likely
-0 @I397@ INDI
+0 @I435@ INDI
 1 NAME Janet Stanfa /Buchmeier/
 1 SEX F
 1 BIRT
@@ -3379,8 +3707,8 @@
 1 DEAT
 2 DATE 2006
 1 NOTE Wife of Joseph M. Stanfa. Maiden name Buchmeier; died 2006 per Joseph's obituary. Find A Grave #15903112 'Janet Vernett Buchmeier Stanfa' 1934-2006.
-1 FAMS @F152@
-0 @I398@ INDI
+1 FAMS @F163@
+0 @I436@ INDI
 1 NAME Peter /Pagoria/
 1 SEX M
 1 BIRT
@@ -3390,10 +3718,10 @@
 2 DATE 1953
 2 PLAC Chicago Heights, Cook County, Illinois, USA
 1 NOTE Maternal grandfather of the Stanfa siblings (father of Jennie Pagoria). Italian immigrant from Caccamo, Sicily. Find A Grave #263541467, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (section 7, block 3, lot N6'75, grave 1); gravestone photo saved. Also per the-pagorias.com family tree. Parent link to Jennie from the-pagorias.com. the-pagorias.com: b.2 Jul 1873 Caccamo, d.19 Oct 1953; parents Giovanni Pagoria (b.1824) & Giovanna Guzzo; m. Margherita Bova 29 Apr 1909 Caccamo. Birth act 175 of 1873 gives 1 July (registered 2 July, the date the family site uses).
-1 FAMC @F115@
+1 FAMC @F119@
 2 NOTE evidence: proven
-1 FAMS @F107@
-0 @I399@ INDI
+1 FAMS @F111@
+0 @I437@ INDI
 1 NAME Margaret Pagoria /Bova/
 1 SEX F
 1 BIRT
@@ -3403,10 +3731,10 @@
 2 DATE 18 MAR 1966
 2 PLAC Chicago, Cook County, Illinois, USA
 1 NOTE Maternal grandmother of the Stanfa siblings (mother of Jennie Pagoria). Maiden name Bova. Italian immigrant from Caccamo, Sicily. Find A Grave #263486350, buried Assumption Catholic Cemetery & Mausoleum, Glenwood (same plot as husband Peter, grave 2). Daughter of Ignazio Bova and Filippa Stanfa (FG family links + the-pagorias.com). Parent link to Jennie from the-pagorias.com. Birth-date conflict: 1888-08-30 (data) vs 1 Sep 1888 (the-pagorias.com) — reconcile vs Caccamo birth act. RESOLVED birth date: headstone (Find A Grave #263486350) gives 30 Aug 1888 (confirms 1888-08-30 over the-pagorias.com '1 Sep').
-1 FAMC @F108@
+1 FAMC @F112@
 2 NOTE evidence: proven
-1 FAMS @F107@
-0 @I400@ INDI
+1 FAMS @F111@
+0 @I438@ INDI
 1 NAME Ignazio /Bova/
 1 SEX M
 1 BIRT
@@ -3415,10 +3743,10 @@
 1 DEAT
 2 DATE 1941
 1 NOTE Father of Margaret (Bova) Pagoria. Villico. Born in Termini, per his 1887 marriage act. Find A Grave #263524111.
-1 FAMC @F123@
+1 FAMC @F127@
 2 NOTE evidence: proven
-1 FAMS @F108@
-0 @I401@ INDI
+1 FAMS @F112@
+0 @I439@ INDI
 1 NAME Filippa Bova /Stanfa/
 1 SEX F
 1 BIRT
@@ -3427,32 +3755,32 @@
 1 DEAT
 2 DATE 31 MAR 1947
 1 NOTE Mother of Margaret (Bova) Pagoria; great-great-grandmother of the Stanfa siblings. Maiden name Stanfa . Find A Grave #233474246. Parent link via FG family links and the-pagorias.com. Grave (#233474246): b.11 Sep 1865, d.31 Mar 1947; the eldest of 8 Stanfa siblings incl. Giuseppe (1867), NICASIO (1870), Maria Antonia (1872), Filippo (1877), Salvatore (1880), Vincenzo (1884). ENDOGAMY LEAD: whether our Nick Stanfa (b.~1906) descends from this Caccamo Stanfa family (e.g. via Nicasio b.1870) is the open question — chase Nicasio Stanfa in the Caccamo registers. Her birth act gives 12 Sep; the stone says 11 Sep.
-1 FAMC @F124@
+1 FAMC @F128@
 2 NOTE evidence: proven
-1 FAMS @F108@
-0 @I402@ INDI
+1 FAMS @F112@
+0 @I440@ INDI
 1 NAME Oscar /Clark/
 1 SEX M
 1 NOTE Father of Charles Bennett Clark; of St. Louis, MO (Charles b. there 1917). Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark ('son of OSCAR CLARK (father) and IDA BENNETT'). No vital-record dates located.
-1 FAMS @F109@
-0 @I403@ INDI
+1 FAMS @F113@
+0 @I441@ INDI
 1 NAME Ida Clark /Bennett/
 1 SEX F
 1 NOTE Mother of Charles Bennett Clark (hence his middle name 'Bennett'); of St. Louis, MO. Source: SortedByName.com SSA SS-5 parent data for Charles Bennett Clark. No vital-record dates located.
-1 FAMS @F109@
-0 @I404@ INDI
+1 FAMS @F113@
+0 @I442@ INDI
 1 NAME Patrick Guinnane /Jr./
 1 SEX M
 1 BIRT
 2 PLAC County Clare, Ireland (per family trees)
 1 NOTE Father of M. Lillian (Guinnane) Clark; known as 'Patsy'. Guinnane/Guinane/Ginnane family of Co. Clare, Ireland (Irish-Catholic immigrant line); Lillian born in Illinois 1911. The suffix 'Jr.' (from trees) implies a Patrick Guinnane Sr. in Ireland, not independently documented here. Source: MyHeritage & Ancestry user trees (not a primary vital record). The surname occurs at Rahona East, Carrigaholt parish, but nothing ties this family to that townland.
-1 FAMS @F110@
-0 @I405@ INDI
+1 FAMS @F114@
+0 @I443@ INDI
 1 NAME Sarah Guinnane /Dwyer/
 1 SEX F
 1 NOTE Mother of M. Lillian (Guinnane) Clark. Source: MyHeritage/Ancestry user trees (not a primary vital record). Dwyer is also an Irish (Co. Clare area) surname.
-1 FAMS @F110@
-0 @I406@ INDI
+1 FAMS @F114@
+0 @I444@ INDI
 1 NAME John H. /Derhake/
 1 SEX M
 1 BIRT
@@ -3462,10 +3790,10 @@
 2 DATE 20 SEP 2003
 2 PLAC Missouri, USA
 1 NOTE Kathleen (Derhake) Clark's father. WWII US Army PFC. Husband of Loretta F. (Kloppenburg) Derhake. Buried Sacred Heart Cemetery, Florissant, MO (Sec. OLD Lot 73). Source: Find A Grave memorial 52350335 (dates, burial, spouse & parent links); confirmed as Kathleen's father by Loretta's 2017 obituary ('Beloved wife of the late John H. Derhake'). Grave/portrait photos: graves/john-h-derhake-1..3.jpg.
-1 FAMC @F112@
+1 FAMC @F116@
 2 NOTE evidence: proven
-1 FAMS @F111@
-0 @I407@ INDI
+1 FAMS @F115@
+0 @I445@ INDI
 1 NAME Loretta F. Derhake /Kloppenburg/
 1 SEX F
 1 BIRT
@@ -3474,47 +3802,47 @@
 2 DATE 1 MAR 2017
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Kathleen (Derhake) Clark's mother. Nee Kloppenburg. Longtime parishioner of St. Ferdinand Church, Florissant. Buried Sacred Heart Cemetery (Section OLD Lot 73). Source: obituary, Hutchens Funeral Homes / St. Louis Post-Dispatch, Mar 2017 (file sources/rohn-clark/loretta-derhake-obituary-2017.txt); Find A Grave memorial 176937012. Grave photos: graves/loretta-derhake-1..3.jpg.
-1 FAMC @F113@
+1 FAMC @F117@
 2 NOTE evidence: proven
-1 FAMS @F111@
-0 @I408@ INDI
+1 FAMS @F115@
+0 @I446@ INDI
 1 NAME Allan /Derhake/
 1 SEX M
 1 NOTE Kathleen (Derhake) Clark's brother. Married to Patty. Source: Loretta F. Derhake obituary 2017 ('dear mother of Allan (Patty) ...').
-1 FAMC @F111@
+1 FAMC @F115@
 2 NOTE evidence: proven
-1 FAMS @F153@
-0 @I409@ INDI
+1 FAMS @F164@
+0 @I447@ INDI
 1 NAME Linda Fey Smith /Derhake/
 1 SEX F
 1 NOTE Kathleen (Derhake) Clark's sister. Widow of Sid Fey; surname later Smith. Source: Loretta F. Derhake obituary 2017 ('Linda (late Sid) Fey Smith').
-1 FAMC @F111@
+1 FAMC @F115@
 2 NOTE evidence: proven
-1 FAMS @F114@
-1 FAMS @F155@
-0 @I410@ INDI
+1 FAMS @F118@
+1 FAMS @F166@
+0 @I448@ INDI
 1 NAME Larry /Derhake/
 1 SEX M
 1 NOTE Kathleen (Derhake) Clark's brother. Married to Sharon. Source: Loretta F. Derhake obituary 2017 ('Larry (Sharon)').
-1 FAMC @F111@
+1 FAMC @F115@
 2 NOTE evidence: proven
-1 FAMS @F154@
-0 @I411@ INDI
+1 FAMS @F165@
+0 @I449@ INDI
 1 NAME Patty /Derhake/
 1 SEX F
 1 NOTE Wife of Allan Derhake. Only given name published. Source: Loretta F. Derhake obituary 2017.
-1 FAMS @F153@
-0 @I412@ INDI
+1 FAMS @F164@
+0 @I450@ INDI
 1 NAME Sharon /Derhake/
 1 SEX F
 1 NOTE Wife of Larry Derhake. Only given name published. Source: Loretta F. Derhake obituary 2017.
-1 FAMS @F154@
-0 @I413@ INDI
+1 FAMS @F165@
+0 @I451@ INDI
 1 NAME Sid /Fey/
 1 SEX M
 1 NOTE Late husband of Linda (Derhake) Fey Smith; deceased before 2017 ('late Sid'). No dates located. Source: Loretta F. Derhake obituary 2017.
-1 FAMS @F155@
-0 @I414@ INDI
+1 FAMS @F166@
+0 @I452@ INDI
 1 NAME John Henry Derhake /Sr./
 1 SEX M
 1 BIRT
@@ -3522,10 +3850,10 @@
 1 DEAT
 2 DATE 15 JUL 1965
 1 NOTE Kathleen (Derhake) Clark's paternal grandfather (father of John H. Derhake). Buried Sacred Heart Cemetery, Florissant, MO; dates from shared headstone. Source: Find A Grave memorial 47912411 (parent link on John H. Derhake's memorial 52350335). Grave photo: graves/john-henry-derhake-sr-1.jpg (shared Derhake headstone).
-1 FAMC @F117@
+1 FAMC @F121@
 2 NOTE evidence: likely
-1 FAMS @F112@
-0 @I415@ INDI
+1 FAMS @F116@
+0 @I453@ INDI
 1 NAME Helen Elizabeth Derhake /Kruessel/
 1 SEX F
 1 BIRT
@@ -3533,10 +3861,10 @@
 1 DEAT
 2 DATE 27 NOV 1982
 1 NOTE Kathleen (Derhake) Clark's paternal grandmother (mother of John H. Derhake). Nee Kruessel. Buried Sacred Heart Cemetery, Florissant, MO; dates from shared headstone. Source: Find A Grave memorial 47912406. Grave photo: graves/helen-kruessel-derhake-1.jpg (shared Derhake headstone).
-1 FAMC @F129@
+1 FAMC @F133@
 2 NOTE evidence: likely
-1 FAMS @F112@
-0 @I416@ INDI
+1 FAMS @F116@
+0 @I454@ INDI
 1 NAME Henry /Kloppenburg/
 1 SEX M
 1 BIRT
@@ -3546,10 +3874,10 @@
 2 DATE 1 OCT 1934
 2 PLAC St. Francois County, Missouri, USA
 1 NOTE Farmer of Florissant. Baptised Johann Henrich Cloppenburg at Markhausen on 26 June 1865. Landed at New York on 9 Aug 1877, aged 12, on the steamer Neckar from Bremen with his mother and brothers. Husband of Helen 'Lena' Korting. Find A Grave #47786074 gives his birth as 7 May 1865; the baptism record is preferred. Kathleen (Derhake) Clark's maternal grandfather.
-1 FAMC @F120@
+1 FAMC @F124@
 2 NOTE evidence: proven
-1 FAMS @F113@
-0 @I417@ INDI
+1 FAMS @F117@
+0 @I455@ INDI
 1 NAME Helen Kloppenburg /Korting/
 1 SEX F
 1 BIRT
@@ -3558,42 +3886,42 @@
 1 DEAT
 2 DATE 28 MAY 1961
 1 NOTE Kathleen (Derhake) Clark's maternal grandmother (mother of Loretta). Nee Korting. Source: Find A Grave memorial 47786073; confirmed deceased by Loretta's 2017 obituary. Grave photo: graves/helen-korting-kloppenburg-1.jpg.
-1 FAMC @F116@
+1 FAMC @F120@
 2 NOTE evidence: likely
-1 FAMS @F113@
-1 FAMS @F118@
-0 @I418@ INDI
+1 FAMS @F117@
+1 FAMS @F122@
+0 @I456@ INDI
 1 NAME Sidney Fey /Freitag/
 1 SEX F
 1 NOTE Grandchild of Loretta Derhake, listed as 'Sidney (Paul) Freitag-Fey'; married to Paul. Carries the Fey surname, so likely a child of Linda (Derhake) Fey Smith (who married Sid Fey) rather than of the Derhake sons. Parent link marked 'likely'. Source: Loretta F. Derhake obituary 2017; John C. Clark obituary 2015 ('Sid (Paul) Freitag-Fey').
-1 FAMC @F114@
+1 FAMC @F118@
 2 NOTE evidence: likely
-0 @I419@ INDI
+0 @I457@ INDI
 1 NAME Giovanni /Pagoria/
 1 SEX M
 1 BIRT
 2 DATE abt 1838
 2 PLAC Caccamo, Palermo, Sicily, Italy
 1 NOTE Father of Pietro Pagoria. Villico (farm worker), aged 35 in July 1873 per his son's birth act, so born about 1838; son of the late Filippo Pagoria and the late Giuseppa Sireci. CONFLICT: the-pagorias.com gives 28 Mar 1824. The family website gives his death as 23 Jan 1896, Caccamo; that act would test his age.
-1 FAMC @F119@
+1 FAMC @F123@
 2 NOTE evidence: proven
-1 FAMS @F115@
-0 @I420@ INDI
+1 FAMS @F119@
+0 @I458@ INDI
 1 NAME Giovanna Pagoria /Guzzo/
 1 SEX F
 1 BIRT
 2 DATE abt 1843
 2 PLAC Caccamo, Palermo, Sicily, Italy
 1 NOTE Mother of Pietro Pagoria. Aged 30 in July 1873, born in Caccamo, daughter of the late Domenico Guzzo and the late Santa Prinzi, per Pietro's birth act. CONFLICT: the family website gives 22 Sep 1832, and death on 7 Mar 1902.
-1 FAMC @F122@
+1 FAMC @F126@
 2 NOTE evidence: proven
-1 FAMS @F115@
-0 @I421@ INDI
+1 FAMS @F119@
+0 @I459@ INDI
 1 NAME Bernard Korting /or William/
 1 SEX M
 1 NOTE Father of Helen Korting, of Lincoln Co., Missouri. The 1900 marriage index names him Bern.; Helen's 1961 death certificate names him William. The original register at Flint Hill would settle it.
-1 FAMS @F116@
-0 @I422@ INDI
+1 FAMS @F120@
+0 @I460@ INDI
 1 NAME Herman /Derhake/
 1 SEX M
 1 BIRT
@@ -3603,10 +3931,10 @@
 2 DATE 2 AUG 1910
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Father of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Dates unknown. A Hermann Derhake was naturalized in St. Louis (declaration as 'Prussia'; second papers 25 Sep 1871 as 'Germany'); same name, but not shown to be this man. The surname clusters at Ostbevern, Westphalia, then in Prussia; no link to Herman has been found.
-1 FAMC @F127@
+1 FAMC @F131@
 2 NOTE evidence: likely
-1 FAMS @F117@
-0 @I423@ INDI
+1 FAMS @F121@
+0 @I461@ INDI
 1 NAME Elizabeth Derhake /Hollander/
 1 SEX F
 1 BIRT
@@ -3616,10 +3944,10 @@
 2 DATE 17 JAN 1914
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Mother of John Henry Derhake (Sr.), per his 1965 Missouri death certificate (cert. #29309). Maiden name Hollander. Dates unknown.
-1 FAMC @F128@
+1 FAMC @F132@
 2 NOTE evidence: likely
-1 FAMS @F117@
-0 @I424@ INDI
+1 FAMS @F121@
+0 @I462@ INDI
 1 NAME Joseph Gerard /Roettger/
 1 SEX M
 1 BIRT
@@ -3627,8 +3955,8 @@
 1 DEAT
 2 DATE 1911
 1 NOTE Of Florissant. Find A Grave #199476939. Parents Hen. Roettger and Ch. Moehlenkamp, per the 1900 marriage index.
-1 FAMS @F118@
-0 @I425@ INDI
+1 FAMS @F122@
+0 @I463@ INDI
 1 NAME Alexander Henry /Roettger/
 1 SEX M
 1 BIRT
@@ -3636,9 +3964,9 @@
 1 DEAT
 2 DATE 1977
 1 NOTE Find A Grave #81370543, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F118@
+1 FAMC @F122@
 2 NOTE evidence: likely
-0 @I426@ INDI
+0 @I464@ INDI
 1 NAME Christine Knobbe /Roettger/
 1 SEX F
 1 BIRT
@@ -3646,9 +3974,9 @@
 1 DEAT
 2 DATE 2 MAR 1993
 1 NOTE Find A Grave #47786101, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F118@
+1 FAMC @F122@
 2 NOTE evidence: likely
-0 @I427@ INDI
+0 @I465@ INDI
 1 NAME Leo F. /Roettger/
 1 SEX M
 1 BIRT
@@ -3656,9 +3984,9 @@
 1 DEAT
 2 DATE 1985
 1 NOTE Find A Grave #47783381, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F118@
+1 FAMC @F122@
 2 NOTE evidence: likely
-0 @I428@ INDI
+0 @I466@ INDI
 1 NAME Catherine Mary Henke /Kloppenburg/
 1 SEX F
 1 BIRT
@@ -3666,9 +3994,9 @@
 1 DEAT
 2 DATE 1998
 1 NOTE Find A Grave #47787469, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F113@
+1 FAMC @F117@
 2 NOTE evidence: likely
-0 @I429@ INDI
+0 @I467@ INDI
 1 NAME Helen Elizabeth Kramer /Kloppenburg/
 1 SEX F
 1 BIRT
@@ -3676,9 +4004,9 @@
 1 DEAT
 2 DATE 2002
 1 NOTE Find A Grave #47786265, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F113@
+1 FAMC @F117@
 2 NOTE evidence: likely
-0 @I430@ INDI
+0 @I468@ INDI
 1 NAME Herman George /Kloppenburg/
 1 SEX M
 1 BIRT
@@ -3687,9 +4015,9 @@
 1 DEAT
 2 DATE 7 OCT 1988
 1 NOTE Find A Grave #47786075, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F113@
+1 FAMC @F117@
 2 NOTE evidence: likely
-0 @I431@ INDI
+0 @I469@ INDI
 1 NAME George Henry /Kloppenburg/
 1 SEX M
 1 BIRT
@@ -3697,19 +4025,19 @@
 1 DEAT
 2 DATE 1999
 1 NOTE Find A Grave #47786071, Sacred Heart Cemetery, Florissant MO. Verified via the Korting/Roettger/Kloppenburg family cluster.
-1 FAMC @F113@
+1 FAMC @F117@
 2 NOTE evidence: likely
-0 @I432@ INDI
+0 @I470@ INDI
 1 NAME Filippo /Pagoria/
 1 SEX M
 1 NOTE Father of Giovanni Pagoria; dead by July 1873, per his grandson Pietro's birth act.
-1 FAMS @F119@
-0 @I433@ INDI
+1 FAMS @F123@
+0 @I471@ INDI
 1 NAME Giuseppa Pagoria /Sireci/
 1 SEX F
 1 NOTE Mother of Giovanni Pagoria; dead by July 1873, per her grandson Pietro's birth act.
-1 FAMS @F119@
-0 @I434@ INDI
+1 FAMS @F123@
+0 @I472@ INDI
 1 NAME Johann Lucas Heinrich /Cloppenburg/
 1 SEX M
 1 BIRT
@@ -3719,10 +4047,10 @@
 2 DATE 1898
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Smallholder (Anbauer) at Heetberg. Baptised 20 Dec 1824 at Altenoythe. Emigrated to Missouri about 1876, a year ahead of his wife and sons. Buried at Sacred Heart, Florissant.
-1 FAMC @F125@
+1 FAMC @F129@
 2 NOTE evidence: likely
-1 FAMS @F120@
-0 @I435@ INDI
+1 FAMS @F124@
+0 @I473@ INDI
 1 NAME Maria Catharina Kloppenburg /Timme/
 1 SEX F
 1 BIRT
@@ -3732,55 +4060,55 @@
 2 DATE 26 SEP 1916
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Also written Timmen. Crossed on the Neckar in the summer of 1877 with three sons. Two children had died at Heetberg within three weeks of each other in January 1873, and a son was stillborn that March.
-1 FAMC @F126@
+1 FAMC @F130@
 2 NOTE evidence: likely
-1 FAMS @F120@
-0 @I436@ INDI
+1 FAMS @F124@
+0 @I474@ INDI
 1 NAME Joseph Stanfa /Sr./
 1 SEX M
 1 NOTE Father of Nick Stanfa, named in Nick’s Cook Co. death index entry. Probably the Giuseppe Stanfa, aged 30, who married Calogera Bova at Caccamo on 2 Oct 1897; if so, he was a brother of Filippa (Stanfa) Bova.
-1 FAMC @F124@
+1 FAMC @F128@
 2 NOTE evidence: likely
-1 FAMS @F121@
-0 @I437@ INDI
+1 FAMS @F125@
+0 @I475@ INDI
 1 NAME Gloria Stanfa /Bova/
 1 SEX F
 1 NOTE Mother of Nick Stanfa, named Gloria in his Cook Co. death index entry. Probably the Calogera Bova, aged 26 and born in Termini, who married Giuseppe Stanfa at Caccamo on 2 Oct 1897; if so, she was a sister of Ignazio Bova.
-1 FAMC @F123@
+1 FAMC @F127@
 2 NOTE evidence: likely
-1 FAMS @F121@
-0 @I438@ INDI
+1 FAMS @F125@
+0 @I476@ INDI
 1 NAME Paul Hall /Clark/
 1 SEX M
 1 BIRT
 2 DATE 26 JUL 1919
 2 PLAC St. Louis, Missouri, USA
 1 NOTE Son of Oscar Clark + Ida Bennett; full brother of Charles Bennett Clark. Per the SSA Applications & Claims Index.
-1 FAMC @F109@
+1 FAMC @F113@
 2 NOTE evidence: proven
-0 @I439@ INDI
+0 @I477@ INDI
 1 NAME Domenico /Guzzo/
 1 SEX M
 1 NOTE Father of Giovanna Guzzo; dead by July 1873, per Pietro Pagoria's birth act. The family website dates his marriage to Santa Prinzi 8 Apr 1812.
-1 FAMS @F122@
-0 @I440@ INDI
+1 FAMS @F126@
+0 @I478@ INDI
 1 NAME Santa Guzzo /Prinzi/
 1 SEX F
 1 NOTE Mother of Giovanna Guzzo; dead by July 1873, per Pietro Pagoria's birth act.
-1 FAMS @F122@
-0 @I441@ INDI
+1 FAMS @F126@
+0 @I479@ INDI
 1 NAME Salvatore /Bova/
 1 SEX M
 1 NOTE Living in Caccamo in 1887 and 1897. His children Ignazio and Calogera were born in Termini.
-1 FAMS @F123@
-0 @I442@ INDI
+1 FAMS @F127@
+0 @I480@ INDI
 1 NAME Giuseppe /Stanfa/
 1 SEX M
 1 BIRT
 2 DATE abt 1839
 1 NOTE Villico (farm worker), aged 26 in September 1865. Living in Caccamo in October 1897.
-1 FAMS @F124@
-0 @I443@ INDI
+1 FAMS @F128@
+0 @I481@ INDI
 1 NAME Johann Lucas /Cloppenburg/
 1 SEX M
 1 BIRT
@@ -3790,8 +4118,8 @@
 2 DATE 27 FEB 1837
 2 PLAC Altenoythe, Friesoythe, Oldenburg, Germany
 1 NOTE Smallholder (Anbauer). Baptised 13 Aug 1790, buried 2 Mar 1837, both at Altenoythe. His youngest daughter was born seven months after he died.
-1 FAMS @F125@
-0 @I444@ INDI
+1 FAMS @F129@
+0 @I482@ INDI
 1 NAME Gesina Maria Margaretha Cloppenburg /Bauken/
 1 SEX F
 1 BIRT
@@ -3800,18 +4128,18 @@
 1 DEAT
 2 DATE bef 1868
 1 NOTE m. Johann Lucas Cloppenburg 13 Apr 1820, Altenoythe.
-1 FAMS @F125@
-0 @I445@ INDI
+1 FAMS @F129@
+0 @I483@ INDI
 1 NAME Johann Gerd /Timme/
 1 SEX M
 1 NOTE Father of Maria Catharina Timme. Dates unknown.
-1 FAMS @F126@
-0 @I446@ INDI
+1 FAMS @F130@
+0 @I484@ INDI
 1 NAME Maria Timme /Eulenbrink/
 1 SEX F
 1 NOTE Mother of Maria Catharina Timme. Dates unknown.
-1 FAMS @F126@
-0 @I447@ INDI
+1 FAMS @F130@
+0 @I485@ INDI
 1 NAME Johann Gerhard /Kloppenburg/
 1 SEX M
 1 BIRT
@@ -3821,37 +4149,37 @@
 2 DATE 24 JUN 1941
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Older brother of Henry. Crossed on the Neckar in 1877.
-1 FAMC @F120@
+1 FAMC @F124@
 2 NOTE evidence: likely
-0 @I448@ INDI
+0 @I486@ INDI
 1 NAME Johann Wilhelm /Kloppenburg/
 1 SEX M
 1 BIRT
 2 DATE 30 JUL 1875
 2 PLAC Heetberg, Markhausen, Friesoythe, Oldenburg, Germany
 1 NOTE Younger brother of Henry. Crossed on the Neckar in 1877, aged two.
-1 FAMC @F120@
+1 FAMC @F124@
 2 NOTE evidence: likely
-0 @I449@ INDI
+0 @I487@ INDI
 1 NAME Mary Korting /Wermes/
 1 SEX F
 1 NOTE Mother of Helen Korting, per the 1900 marriage index. Possibly the Mary Korting-Kreienbaum (1848-1892) buried at Old Monroe, Find A Grave #194649958; not confirmed.
-1 FAMS @F116@
-0 @I450@ INDI
+1 FAMS @F120@
+0 @I488@ INDI
 1 NAME Rosaria Stanfa /Azzarello/
 1 SEX F
 1 BIRT
 2 DATE abt 1843
 1 NOTE Aged 22 in September 1865. Living in Caccamo in October 1897.
-1 FAMS @F124@
-0 @I451@ INDI
+1 FAMS @F128@
+0 @I489@ INDI
 1 NAME Margherita Bova /Zuccaro/
 1 SEX F
 1 DEAT
 2 DATE bef 1887-10-15
 1 NOTE Recorded as dead ("fu") in her son’s 1887 marriage act. The 1897 act for Calogera omits the word.
-1 FAMS @F123@
-0 @I452@ INDI
+1 FAMS @F127@
+0 @I490@ INDI
 1 NAME Hermann /Derhake/
 1 SEX M
 1 BIRT
@@ -3859,8 +4187,8 @@
 1 DEAT
 2 DATE 9 APR 1877
 1 NOTE Buried at Sacred Heart, Florissant. German parish not known. Vitals from a compiled memorial.
-1 FAMS @F127@
-0 @I453@ INDI
+1 FAMS @F131@
+0 @I491@ INDI
 1 NAME Margaret Derhake /Senfeld/
 1 SEX F
 1 BIRT
@@ -3868,8 +4196,8 @@
 1 DEAT
 2 DATE 1863-03
 1 NOTE Surname written Senfeld and Sandfield. Buried 20 March 1863 by the Jesuit J. F. Van Assche, aged 72; the birth year is worked out from that age.
-1 FAMS @F127@
-0 @I454@ INDI
+1 FAMS @F131@
+0 @I492@ INDI
 1 NAME Joseph /Hollander/
 1 SEX M
 1 BIRT
@@ -3879,8 +4207,8 @@
 2 DATE 1885
 2 PLAC Weldon Spring, St. Charles County, Missouri, USA
 1 NOTE The birthplace Erwitte is a contributor's entry with no record cited. Burial Saint Joseph Cemetery, Cottleville.
-1 FAMS @F128@
-0 @I455@ INDI
+1 FAMS @F132@
+0 @I493@ INDI
 1 NAME Herman John /Kruessel/
 1 SEX M
 1 BIRT
@@ -3890,8 +4218,8 @@
 2 DATE 30 JAN 1919
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Funeral notice names his daughter Helena Derhake. The birthplace Wesuwe is a memorial entry, not a register reading.
-1 FAMS @F129@
-0 @I456@ INDI
+1 FAMS @F133@
+0 @I494@ INDI
 1 NAME Elizabeth Kruessel /Brueske/
 1 SEX F
 1 BIRT
@@ -3901,8 +4229,8 @@
 2 DATE 14 JUN 1928
 2 PLAC Florissant, St. Louis County, Missouri, USA
 1 NOTE Written Bruske in her husband's funeral notice.
-1 FAMS @F129@
-0 @I457@ INDI
+1 FAMS @F133@
+0 @I495@ INDI
 1 NAME Nicholas /Zell/
 1 SEX M
 1 BIRT
@@ -3910,8 +4238,8 @@
 1 DEAT
 2 DATE 8 JUN 1900
 1 NOTE Buried Prospect Hill Cemetery, Blue Rapids, Kansas. "N. Zell" is in the 1870 list of Blue Rapids residents. German birthplace not known.
-1 FAMS @F130@
-0 @I458@ INDI
+1 FAMS @F134@
+0 @I496@ INDI
 1 NAME Sophia Zell /Rheinhardt/
 1 SEX F
 1 BIRT
@@ -3919,8 +4247,8 @@
 1 DEAT
 2 DATE 16 MAR 1911
 1 NOTE Buried Prospect Hill Cemetery, Blue Rapids, Kansas.
-1 FAMS @F130@
-0 @I459@ INDI
+1 FAMS @F134@
+0 @I497@ INDI
 1 NAME Amos /Apgar/
 1 SEX M
 1 BIRT
@@ -3930,10 +4258,10 @@
 2 DATE 9 SEP 1920
 2 PLAC Chicago, Cook County, Illinois, USA
 1 NOTE Iron molder.
-1 FAMC @F132@
+1 FAMC @F136@
 2 NOTE evidence: likely
-1 FAMS @F131@
-0 @I460@ INDI
+1 FAMS @F135@
+0 @I498@ INDI
 1 NAME Thirza Emma Apgar /Green/
 1 SEX F
 1 BIRT
@@ -3943,8 +4271,8 @@
 2 DATE 21 NOV 1941
 2 PLAC Chicago, Cook County, Illinois, USA
 1 NOTE Daughter of a John Green; both parents born in England.
-1 FAMS @F131@
-0 @I461@ INDI
+1 FAMS @F135@
+0 @I499@ INDI
 1 NAME David /Apgar/
 1 SEX M
 1 BIRT
@@ -3954,8 +4282,8 @@
 2 DATE 24 OCT 1886
 2 PLAC Clermont County, Ohio, USA
 1 NOTE Buried Stonelick IOOF Cemetery, Clermont County, Ohio. No parents found; Chambers, Early Germans of New Jersey, has no David who fits.
-1 FAMS @F132@
-0 @I462@ INDI
+1 FAMS @F136@
+0 @I500@ INDI
 1 NAME Catherine H. /Apgar/
 1 SEX F
 1 BIRT
@@ -3965,18 +4293,18 @@
 2 DATE 24 JAN 1892
 2 PLAC Illinois, USA
 1 NOTE Maiden name uncertain: "Abgee" on her son's memorial, unknown on her husband's. "Abgee" may only be a form of Apgar.
-1 FAMS @F132@
-0 @I463@ INDI
+1 FAMS @F136@
+0 @I501@ INDI
 1 NAME Alonzo Arthur /Buck/
 1 SEX M
 1 BIRT
 2 DATE 23 DEC 1856
 1 DEAT
 2 DATE 23 DEC 1912
-1 FAMC @F134@
+1 FAMC @F138@
 2 NOTE evidence: tree-claim
-1 FAMS @F133@
-0 @I464@ INDI
+1 FAMS @F137@
+0 @I502@ INDI
 1 NAME Emma Joanah Buck /Schock/
 1 SEX F
 1 BIRT
@@ -3986,10 +4314,10 @@
 2 DATE 26 JUN 1945
 2 PLAC South Bend, St. Joseph County, Indiana, USA
 1 NOTE Named "Mrs. Emma Buck, Roseland" as a daughter of Joseph Schock in the South Bend Tribune, 16 Oct 1924.
-1 FAMC @F137@
+1 FAMC @F141@
 2 NOTE evidence: likely
-1 FAMS @F133@
-0 @I465@ INDI
+1 FAMS @F137@
+0 @I503@ INDI
 1 NAME Henry Horace /Buck/
 1 SEX M
 1 BIRT
@@ -3999,10 +4327,10 @@
 2 DATE 28 SEP 1884
 2 PLAC South Bend, St. Joseph County, Indiana, USA
 1 NOTE Civil War veteran per the memorial.
-1 FAMC @F135@
+1 FAMC @F139@
 2 NOTE evidence: likely
-1 FAMS @F134@
-0 @I466@ INDI
+1 FAMS @F138@
+0 @I504@ INDI
 1 NAME Sarah Cordelia Buck /Stuart/
 1 SEX F
 1 BIRT
@@ -4011,8 +4339,8 @@
 1 DEAT
 2 DATE 3 MAY 1878
 2 PLAC South Bend, St. Joseph County, Indiana, USA
-1 FAMS @F134@
-0 @I467@ INDI
+1 FAMS @F138@
+0 @I505@ INDI
 1 NAME Walter /Buck/
 1 SEX M
 1 BIRT
@@ -4021,10 +4349,10 @@
 1 DEAT
 2 DATE 1858
 2 PLAC St. Joseph County, Indiana, USA
-1 FAMC @F136@
+1 FAMC @F140@
 2 NOTE evidence: tree-claim
-1 FAMS @F135@
-0 @I468@ INDI
+1 FAMS @F139@
+0 @I506@ INDI
 1 NAME Chloe Flora /Buck/
 1 SEX F
 1 BIRT
@@ -4032,8 +4360,8 @@
 1 DEAT
 2 PLAC Madison Township, St. Joseph County, Indiana, USA
 1 NOTE Maiden name unknown. Her own page says born 1774, her husband's says about 1784/85; only the later date fits children born 1821-1826.
-1 FAMS @F135@
-0 @I469@ INDI
+1 FAMS @F139@
+0 @I507@ INDI
 1 NAME Jonathan /Buck/
 1 SEX M
 1 BIRT
@@ -4043,8 +4371,8 @@
 2 DATE 1840
 2 PLAC Elyria, Lorain County, Ohio, USA
 1 NOTE Revolutionary War pension S3108 per the memorial. Wife Irena, surname unknown. The Mary Breckenridge given in some trees is a different man's wife, per the memorial.
-1 FAMS @F136@
-0 @I470@ INDI
+1 FAMS @F140@
+0 @I508@ INDI
 1 NAME Joseph /Schock/
 1 SEX M
 1 BIRT
@@ -4054,8 +4382,8 @@
 2 DATE 20 SEP 1905
 2 PLAC Elkhart, Elkhart County, Indiana, USA
 1 NOTE Civil War soldier. The 1924 newspaper says he died about 1898; the memorial says 1905.
-1 FAMS @F137@
-0 @I471@ INDI
+1 FAMS @F141@
+0 @I509@ INDI
 1 NAME Sarah Schock /Chamberlain/
 1 SEX F
 1 BIRT
@@ -4065,10 +4393,10 @@
 2 DATE 26 MAY 1898
 2 PLAC South Bend, St. Joseph County, Indiana, USA
 1 NOTE Divorced 17 March 1884.
-1 FAMC @F138@
+1 FAMC @F142@
 2 NOTE evidence: tree-claim
-1 FAMS @F137@
-0 @I472@ INDI
+1 FAMS @F141@
+0 @I510@ INDI
 1 NAME Thomas J. /Chamberlain/
 1 SEX M
 1 BIRT
@@ -4077,10 +4405,10 @@
 1 DEAT
 2 DATE 19 APR 1873
 2 PLAC German Township, St. Joseph County, Indiana, USA
-1 FAMC @F139@
+1 FAMC @F143@
 2 NOTE evidence: likely
-1 FAMS @F138@
-0 @I473@ INDI
+1 FAMS @F142@
+0 @I511@ INDI
 1 NAME Rachel Chamberlain /Hatfield/
 1 SEX F
 1 BIRT
@@ -4089,8 +4417,8 @@
 1 DEAT
 2 DATE 16 APR 1882
 2 PLAC South Bend, St. Joseph County, Indiana, USA
-1 FAMS @F138@
-0 @I474@ INDI
+1 FAMS @F142@
+0 @I512@ INDI
 1 NAME Freegift /Chamberlain/
 1 SEX M
 1 BIRT
@@ -4099,12 +4427,12 @@
 2 DATE 1838-01
 2 PLAC South Bend, St. Joseph County, Indiana, USA
 1 NOTE Revolutionary War pensioner, file S. 3151. Born in London per the 1907 county history and the DAR roster; Find a Grave says East Amwell, New Jersey.
-1 FAMS @F139@
-0 @I475@ INDI
+1 FAMS @F143@
+0 @I513@ INDI
 1 NAME Elizabeth Chamberlain /Whitaker/
 1 SEX F
 1 NOTE Buried Mount Pleasant Cemetery, South Bend, per Howard. One sketch calls her family Irish, another in the same book calls her a native of Scotland.
-1 FAMS @F139@
+1 FAMS @F143@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I19@
@@ -4123,6 +4451,9 @@
 1 HUSB @I5@
 1 WIFE @I6@
 1 CHIL @I3@
+1 CHIL @I332@
+1 CHIL @I333@
+1 CHIL @I334@
 0 @F4@ FAM
 1 HUSB @I7@
 1 WIFE @I8@
@@ -4356,6 +4687,9 @@
 1 CHIL @I183@
 1 CHIL @I184@
 1 CHIL @I185@
+1 CHIL @I358@
+1 CHIL @I359@
+1 CHIL @I360@
 0 @F29@ FAM
 1 HUSB @I186@
 1 WIFE @I187@
@@ -4392,6 +4726,8 @@
 1 HUSB @I201@
 1 WIFE @I202@
 1 CHIL @I120@
+1 CHIL @I368@
+1 CHIL @I369@
 0 @F38@ FAM
 1 HUSB @I209@
 1 WIFE @I216@
@@ -4614,277 +4950,330 @@
 1 WIFE @I326@
 1 CHIL @I323@
 0 @F94@ FAM
-1 HUSB @I333@
-1 WIFE @I334@
-1 CHIL @I332@
+1 HUSB @I336@
+1 WIFE @I337@
 1 CHIL @I335@
-1 CHIL @I336@
-1 CHIL @I337@
-1 CHIL @I338@
-1 CHIL @I339@
-1 CHIL @I340@
 0 @F95@ FAM
-1 HUSB @I346@
-1 WIFE @I347@
-1 CHIL @I333@
-1 CHIL @I341@
-1 CHIL @I343@
-1 CHIL @I345@
+1 WIFE @I335@
+1 HUSB @I171@
+1 CHIL @I338@
 0 @F96@ FAM
-1 HUSB @I350@
-1 WIFE @I372@
+1 HUSB @I340@
+1 WIFE @I341@
+1 CHIL @I339@
+1 CHIL @I342@
+1 CHIL @I343@
+1 CHIL @I344@
+1 CHIL @I345@
 1 CHIL @I346@
-1 CHIL @I348@
-1 CHIL @I373@
-1 CHIL @I374@
-0 @F97@ FAM
-1 HUSB @I351@
-1 WIFE @I352@
 1 CHIL @I347@
+1 CHIL @I348@
+1 CHIL @I349@
+0 @F97@ FAM
+1 HUSB @I338@
+1 WIFE @I339@
+1 CHIL @I350@
+1 CHIL @I351@
+1 CHIL @I352@
 1 CHIL @I353@
 1 CHIL @I354@
-1 CHIL @I390@
-1 CHIL @I391@
-1 CHIL @I392@
-1 CHIL @I393@
-1 CHIL @I394@
-1 CHIL @I395@
-1 CHIL @I396@
-0 @F98@ FAM
-1 HUSB @I355@
-1 WIFE @I356@
-1 CHIL @I334@
-1 CHIL @I362@
-1 CHIL @I364@
-1 CHIL @I365@
-0 @F99@ FAM
-1 HUSB @I357@
-1 WIFE @I358@
 1 CHIL @I355@
-1 CHIL @I359@
-1 CHIL @I361@
-0 @F100@ FAM
-1 WIFE @I364@
-1 CHIL @I367@
-1 CHIL @I368@
-0 @F101@ FAM
-1 HUSB @I366@
-1 WIFE @I365@
-1 CHIL @I369@
-1 CHIL @I370@
-1 CHIL @I371@
-0 @F102@ FAM
-1 HUSB @I376@
+1 CHIL @I356@
+1 CHIL @I357@
+1 CHIL @I4@
+0 @F98@ FAM
+1 HUSB @I371@
 1 WIFE @I372@
+1 CHIL @I370@
+1 CHIL @I373@
+1 CHIL @I374@
+1 CHIL @I375@
+1 CHIL @I376@
 1 CHIL @I377@
-1 CHIL @I379@
-1 CHIL @I380@
-1 CHIL @I381@
-0 @F103@ FAM
-1 HUSB @I382@
-1 WIFE @I383@
-1 CHIL @I350@
-0 @F104@ FAM
+1 CHIL @I378@
+0 @F99@ FAM
 1 HUSB @I384@
 1 WIFE @I385@
-1 CHIL @I382@
-0 @F105@ FAM
-1 HUSB @I386@
-1 WIFE @I387@
-1 CHIL @I384@
-0 @F106@ FAM
+1 CHIL @I371@
+1 CHIL @I379@
+1 CHIL @I381@
+1 CHIL @I383@
+0 @F100@ FAM
 1 HUSB @I388@
-1 WIFE @I389@
-1 CHIL @I372@
-0 @F107@ FAM
-1 HUSB @I398@
-1 WIFE @I399@
-1 CHIL @I352@
-0 @F108@ FAM
-1 HUSB @I400@
-1 WIFE @I401@
-1 CHIL @I399@
-0 @F109@ FAM
-1 HUSB @I402@
-1 WIFE @I403@
-1 CHIL @I357@
-1 CHIL @I438@
-0 @F110@ FAM
-1 HUSB @I404@
-1 WIFE @I405@
-1 CHIL @I358@
-0 @F111@ FAM
-1 HUSB @I406@
-1 WIFE @I407@
-1 CHIL @I356@
-1 CHIL @I408@
-1 CHIL @I409@
-1 CHIL @I410@
-0 @F112@ FAM
-1 HUSB @I414@
-1 WIFE @I415@
-1 CHIL @I406@
-0 @F113@ FAM
-1 HUSB @I416@
-1 WIFE @I417@
-1 CHIL @I407@
+1 WIFE @I410@
+1 CHIL @I384@
+1 CHIL @I386@
+1 CHIL @I411@
+1 CHIL @I412@
+0 @F101@ FAM
+1 HUSB @I389@
+1 WIFE @I390@
+1 CHIL @I385@
+1 CHIL @I391@
+1 CHIL @I392@
 1 CHIL @I428@
 1 CHIL @I429@
 1 CHIL @I430@
 1 CHIL @I431@
-0 @F114@ FAM
-1 WIFE @I409@
-1 CHIL @I418@
-0 @F115@ FAM
-1 HUSB @I419@
-1 WIFE @I420@
-1 CHIL @I398@
-0 @F116@ FAM
-1 HUSB @I421@
-1 WIFE @I449@
+1 CHIL @I432@
+1 CHIL @I433@
+1 CHIL @I434@
+0 @F102@ FAM
+1 HUSB @I393@
+1 WIFE @I394@
+1 CHIL @I372@
+1 CHIL @I400@
+1 CHIL @I402@
+1 CHIL @I403@
+0 @F103@ FAM
+1 HUSB @I395@
+1 WIFE @I396@
+1 CHIL @I393@
+1 CHIL @I397@
+1 CHIL @I399@
+0 @F104@ FAM
+1 WIFE @I402@
+1 CHIL @I405@
+1 CHIL @I406@
+0 @F105@ FAM
+1 HUSB @I404@
+1 WIFE @I403@
+1 CHIL @I407@
+1 CHIL @I408@
+1 CHIL @I409@
+0 @F106@ FAM
+1 HUSB @I414@
+1 WIFE @I410@
+1 CHIL @I415@
 1 CHIL @I417@
-0 @F117@ FAM
+1 CHIL @I418@
+1 CHIL @I419@
+0 @F107@ FAM
+1 HUSB @I420@
+1 WIFE @I421@
+1 CHIL @I388@
+0 @F108@ FAM
 1 HUSB @I422@
 1 WIFE @I423@
-1 CHIL @I414@
-0 @F118@ FAM
+1 CHIL @I420@
+0 @F109@ FAM
 1 HUSB @I424@
-1 WIFE @I417@
-1 CHIL @I425@
-1 CHIL @I426@
-1 CHIL @I427@
-0 @F119@ FAM
-1 HUSB @I432@
-1 WIFE @I433@
-1 CHIL @I419@
-0 @F120@ FAM
-1 HUSB @I434@
-1 WIFE @I435@
-1 CHIL @I416@
-1 CHIL @I447@
-1 CHIL @I448@
-0 @F121@ FAM
+1 WIFE @I425@
+1 CHIL @I422@
+0 @F110@ FAM
+1 HUSB @I426@
+1 WIFE @I427@
+1 CHIL @I410@
+0 @F111@ FAM
 1 HUSB @I436@
 1 WIFE @I437@
-1 CHIL @I351@
-0 @F122@ FAM
-1 HUSB @I439@
-1 WIFE @I440@
-1 CHIL @I420@
-0 @F123@ FAM
-1 HUSB @I441@
-1 WIFE @I451@
-1 CHIL @I400@
+1 CHIL @I390@
+0 @F112@ FAM
+1 HUSB @I438@
+1 WIFE @I439@
 1 CHIL @I437@
-0 @F124@ FAM
+0 @F113@ FAM
+1 HUSB @I440@
+1 WIFE @I441@
+1 CHIL @I395@
+1 CHIL @I476@
+0 @F114@ FAM
 1 HUSB @I442@
-1 WIFE @I450@
-1 CHIL @I401@
-1 CHIL @I436@
-0 @F125@ FAM
-1 HUSB @I443@
-1 WIFE @I444@
-1 CHIL @I434@
-0 @F126@ FAM
-1 HUSB @I445@
-1 WIFE @I446@
-1 CHIL @I435@
-0 @F127@ FAM
+1 WIFE @I443@
+1 CHIL @I396@
+0 @F115@ FAM
+1 HUSB @I444@
+1 WIFE @I445@
+1 CHIL @I394@
+1 CHIL @I446@
+1 CHIL @I447@
+1 CHIL @I448@
+0 @F116@ FAM
 1 HUSB @I452@
 1 WIFE @I453@
-1 CHIL @I422@
-0 @F128@ FAM
+1 CHIL @I444@
+0 @F117@ FAM
 1 HUSB @I454@
-1 CHIL @I423@
-0 @F129@ FAM
-1 HUSB @I455@
-1 WIFE @I456@
-1 CHIL @I415@
-0 @F130@ FAM
+1 WIFE @I455@
+1 CHIL @I445@
+1 CHIL @I466@
+1 CHIL @I467@
+1 CHIL @I468@
+1 CHIL @I469@
+0 @F118@ FAM
+1 WIFE @I447@
+1 CHIL @I456@
+0 @F119@ FAM
 1 HUSB @I457@
 1 WIFE @I458@
-1 CHIL @I385@
-0 @F131@ FAM
+1 CHIL @I436@
+0 @F120@ FAM
 1 HUSB @I459@
-1 WIFE @I460@
-1 CHIL @I383@
-0 @F132@ FAM
-1 HUSB @I461@
-1 WIFE @I462@
-1 CHIL @I459@
-0 @F133@ FAM
-1 HUSB @I463@
-1 WIFE @I464@
-1 CHIL @I389@
-0 @F134@ FAM
-1 HUSB @I465@
-1 WIFE @I466@
+1 WIFE @I487@
+1 CHIL @I455@
+0 @F121@ FAM
+1 HUSB @I460@
+1 WIFE @I461@
+1 CHIL @I452@
+0 @F122@ FAM
+1 HUSB @I462@
+1 WIFE @I455@
 1 CHIL @I463@
-0 @F135@ FAM
-1 HUSB @I467@
-1 WIFE @I468@
+1 CHIL @I464@
 1 CHIL @I465@
-0 @F136@ FAM
-1 HUSB @I469@
-1 CHIL @I467@
-0 @F137@ FAM
+0 @F123@ FAM
 1 HUSB @I470@
 1 WIFE @I471@
-1 CHIL @I464@
-0 @F138@ FAM
+1 CHIL @I457@
+0 @F124@ FAM
 1 HUSB @I472@
 1 WIFE @I473@
-1 CHIL @I471@
-0 @F139@ FAM
+1 CHIL @I454@
+1 CHIL @I485@
+1 CHIL @I486@
+0 @F125@ FAM
 1 HUSB @I474@
 1 WIFE @I475@
+1 CHIL @I389@
+0 @F126@ FAM
+1 HUSB @I477@
+1 WIFE @I478@
+1 CHIL @I458@
+0 @F127@ FAM
+1 HUSB @I479@
+1 WIFE @I489@
+1 CHIL @I438@
+1 CHIL @I475@
+0 @F128@ FAM
+1 HUSB @I480@
+1 WIFE @I488@
+1 CHIL @I439@
+1 CHIL @I474@
+0 @F129@ FAM
+1 HUSB @I481@
+1 WIFE @I482@
 1 CHIL @I472@
+0 @F130@ FAM
+1 HUSB @I483@
+1 WIFE @I484@
+1 CHIL @I473@
+0 @F131@ FAM
+1 HUSB @I490@
+1 WIFE @I491@
+1 CHIL @I460@
+0 @F132@ FAM
+1 HUSB @I492@
+1 CHIL @I461@
+0 @F133@ FAM
+1 HUSB @I493@
+1 WIFE @I494@
+1 CHIL @I453@
+0 @F134@ FAM
+1 HUSB @I495@
+1 WIFE @I496@
+1 CHIL @I423@
+0 @F135@ FAM
+1 HUSB @I497@
+1 WIFE @I498@
+1 CHIL @I421@
+0 @F136@ FAM
+1 HUSB @I499@
+1 WIFE @I500@
+1 CHIL @I497@
+0 @F137@ FAM
+1 HUSB @I501@
+1 WIFE @I502@
+1 CHIL @I427@
+0 @F138@ FAM
+1 HUSB @I503@
+1 WIFE @I504@
+1 CHIL @I501@
+0 @F139@ FAM
+1 HUSB @I505@
+1 WIFE @I506@
+1 CHIL @I503@
 0 @F140@ FAM
+1 HUSB @I507@
+1 CHIL @I505@
+0 @F141@ FAM
+1 HUSB @I508@
+1 WIFE @I509@
+1 CHIL @I502@
+0 @F142@ FAM
+1 HUSB @I510@
+1 WIFE @I511@
+1 CHIL @I509@
+0 @F143@ FAM
+1 HUSB @I512@
+1 WIFE @I513@
+1 CHIL @I510@
+0 @F144@ FAM
 1 HUSB @I204@
 1 WIFE @I205@
-0 @F141@ FAM
+0 @F145@ FAM
 1 HUSB @I208@
 1 WIFE @I203@
-0 @F142@ FAM
+0 @F146@ FAM
 1 HUSB @I215@
 1 WIFE @I221@
-0 @F143@ FAM
+0 @F147@ FAM
 1 HUSB @I222@
 1 WIFE @I206@
-0 @F144@ FAM
+0 @F148@ FAM
 1 HUSB @I35@
 1 WIFE @I217@
-0 @F145@ FAM
-1 HUSB @I342@
-1 WIFE @I341@
-0 @F146@ FAM
-1 HUSB @I343@
-1 WIFE @I344@
-0 @F147@ FAM
-1 HUSB @I348@
-1 WIFE @I349@
-0 @F148@ FAM
-1 HUSB @I360@
-1 WIFE @I359@
 0 @F149@ FAM
-1 HUSB @I362@
-1 WIFE @I363@
+1 HUSB @I361@
+1 HUSB @I169@
 0 @F150@ FAM
-1 HUSB @I377@
-1 WIFE @I378@
+1 HUSB @I362@
+1 HUSB @I170@
 0 @F151@ FAM
-1 HUSB @I375@
-1 WIFE @I374@
+1 HUSB @I363@
+1 HUSB @I173@
 0 @F152@ FAM
-1 HUSB @I353@
-1 WIFE @I397@
+1 WIFE @I364@
+1 HUSB @I179@
 0 @F153@ FAM
-1 HUSB @I408@
-1 WIFE @I411@
+1 HUSB @I365@
+1 HUSB @I184@
 0 @F154@ FAM
-1 HUSB @I410@
-1 WIFE @I412@
+1 HUSB @I366@
+1 HUSB @I175@
 0 @F155@ FAM
+1 HUSB @I367@
+1 HUSB @I181@
+0 @F156@ FAM
+1 HUSB @I380@
+1 WIFE @I379@
+0 @F157@ FAM
+1 HUSB @I381@
+1 WIFE @I382@
+0 @F158@ FAM
+1 HUSB @I386@
+1 WIFE @I387@
+0 @F159@ FAM
+1 HUSB @I398@
+1 WIFE @I397@
+0 @F160@ FAM
+1 HUSB @I400@
+1 WIFE @I401@
+0 @F161@ FAM
+1 HUSB @I415@
+1 WIFE @I416@
+0 @F162@ FAM
 1 HUSB @I413@
-1 WIFE @I409@
+1 WIFE @I412@
+0 @F163@ FAM
+1 HUSB @I391@
+1 WIFE @I435@
+0 @F164@ FAM
+1 HUSB @I446@
+1 WIFE @I449@
+0 @F165@ FAM
+1 HUSB @I448@
+1 WIFE @I450@
+0 @F166@ FAM
+1 HUSB @I451@
+1 WIFE @I447@
 0 TRLR
